@@ -11,7 +11,7 @@ This page is generated from the doc comments of the package; the same text is on
 ## Index
 
 - [Overview](#overview)
-- [Functions](#functions): [`A`](#func-a) · [`Alt`](#func-alt) · [`AriaChecked`](#func-ariachecked) · [`AriaDescription`](#func-ariadescription) · [`AriaDisabled`](#func-ariadisabled) · [`AriaExpanded`](#func-ariaexpanded) · [`AriaHidden`](#func-ariahidden) · [`AriaLabel`](#func-arialabel) · [`AriaLabelledBy`](#func-arialabelledby) · [`AriaLevel`](#func-arialevel) · [`AriaPressed`](#func-ariapressed) · [`AriaSelected`](#func-ariaselected) · [`AriaValueMax`](#func-ariavaluemax) · [`AriaValueMin`](#func-ariavaluemin) · [`AriaValueNow`](#func-ariavaluenow) · [`AriaValueText`](#func-ariavaluetext) · [`AutoComplete`](#func-autocomplete) · [`AutoFocus`](#func-autofocus) · [`Bind`](#func-bind) · [`BindValue`](#func-bindvalue) · [`Button`](#func-button) · [`Class`](#func-class) · [`Code`](#func-code) · [`DefaultValue`](#func-defaultvalue) · [`Disabled`](#func-disabled) · [`Div`](#func-div) · [`Em`](#func-em) · [`For`](#func-for) · [`Form`](#func-form) · [`Fragment`](#func-fragment) · [`H1`](#func-h1) · [`H2`](#func-h2) · [`H3`](#func-h3) · [`H4`](#func-h4) · [`H5`](#func-h5) · [`H6`](#func-h6) · [`Href`](#func-href) · [`Id`](#func-id) · [`If`](#func-if) · [`IfElse`](#func-ifelse) · [`Img`](#func-img) · [`Input`](#func-input) · [`Key`](#func-key) · [`Label`](#func-label) · [`Map`](#func-map) · [`MapIndex`](#func-mapindex) · [`MaxLength`](#func-maxlength) · [`Name`](#func-name) · [`OnBeforeInput`](#func-onbeforeinput) · [`OnBlur`](#func-onblur) · [`OnChange`](#func-onchange) · [`OnClick`](#func-onclick) · [`OnCompositionEnd`](#func-oncompositionend) · [`OnCompositionStart`](#func-oncompositionstart) · [`OnCompositionUpdate`](#func-oncompositionupdate) · [`OnContextMenu`](#func-oncontextmenu) · [`OnDoubleClick`](#func-ondoubleclick) · [`OnDrag`](#func-ondrag) · [`OnDragEnd`](#func-ondragend) · [`OnDragStart`](#func-ondragstart) · [`OnFocus`](#func-onfocus) · [`OnKeyDown`](#func-onkeydown) · [`OnKeyUp`](#func-onkeyup) · [`OnLongPress`](#func-onlongpress) · [`OnMouseDown`](#func-onmousedown) · [`OnMouseEnter`](#func-onmouseenter) · [`OnMouseLeave`](#func-onmouseleave) · [`OnMouseMove`](#func-onmousemove) · [`OnMouseUp`](#func-onmouseup) · [`OnPointerCancel`](#func-onpointercancel) · [`OnPointerDown`](#func-onpointerdown) · [`OnPointerEnter`](#func-onpointerenter) · [`OnPointerLeave`](#func-onpointerleave) · [`OnPointerMove`](#func-onpointermove) · [`OnPointerUp`](#func-onpointerup) · [`OnScroll`](#func-onscroll) · [`OnSelect`](#func-onselect) · [`OnSubmit`](#func-onsubmit) · [`OnWheel`](#func-onwheel) · [`Overscan`](#func-overscan) · [`P`](#func-p) · [`Placeholder`](#func-placeholder) · [`ReadOnly`](#func-readonly) · [`Ref`](#func-ref) · [`Role`](#func-role) · [`Rows`](#func-rows) · [`Span`](#func-span) · [`SpellCheck`](#func-spellcheck) · [`Src`](#func-src) · [`Strong`](#func-strong) · [`Style`](#func-style) · [`TabIndex`](#func-tabindex) · [`Text`](#func-text) · [`TextFn`](#func-textfn) · [`Textarea`](#func-textarea) · [`Textf`](#func-textf) · [`Type`](#func-type) · [`Value`](#func-value) · [`VirtualList`](#func-virtuallist)
+- [Functions](#functions): [`A`](#func-a) · [`Alt`](#func-alt) · [`AnimateLayout`](#func-animatelayout) · [`AriaChecked`](#func-ariachecked) · [`AriaDescription`](#func-ariadescription) · [`AriaDisabled`](#func-ariadisabled) · [`AriaExpanded`](#func-ariaexpanded) · [`AriaHidden`](#func-ariahidden) · [`AriaLabel`](#func-arialabel) · [`AriaLabelledBy`](#func-arialabelledby) · [`AriaLevel`](#func-arialevel) · [`AriaPressed`](#func-ariapressed) · [`AriaSelected`](#func-ariaselected) · [`AriaValueMax`](#func-ariavaluemax) · [`AriaValueMin`](#func-ariavaluemin) · [`AriaValueNow`](#func-ariavaluenow) · [`AriaValueText`](#func-ariavaluetext) · [`AutoComplete`](#func-autocomplete) · [`AutoFocus`](#func-autofocus) · [`Bind`](#func-bind) · [`BindValue`](#func-bindvalue) · [`Button`](#func-button) · [`Class`](#func-class) · [`Code`](#func-code) · [`DefaultValue`](#func-defaultvalue) · [`Disabled`](#func-disabled) · [`Div`](#func-div) · [`Em`](#func-em) · [`Exit`](#func-exit) · [`For`](#func-for) · [`Form`](#func-form) · [`Fragment`](#func-fragment) · [`H1`](#func-h1) · [`H2`](#func-h2) · [`H3`](#func-h3) · [`H4`](#func-h4) · [`H5`](#func-h5) · [`H6`](#func-h6) · [`Href`](#func-href) · [`Id`](#func-id) · [`If`](#func-if) · [`IfElse`](#func-ifelse) · [`Img`](#func-img) · [`Input`](#func-input) · [`Key`](#func-key) · [`Label`](#func-label) · [`LayoutID`](#func-layoutid) · [`Map`](#func-map) · [`MapIndex`](#func-mapindex) · [`MaxLength`](#func-maxlength) · [`Name`](#func-name) · [`OnBeforeInput`](#func-onbeforeinput) · [`OnBlur`](#func-onblur) · [`OnChange`](#func-onchange) · [`OnClick`](#func-onclick) · [`OnCompositionEnd`](#func-oncompositionend) · [`OnCompositionStart`](#func-oncompositionstart) · [`OnCompositionUpdate`](#func-oncompositionupdate) · [`OnContextMenu`](#func-oncontextmenu) · [`OnDoubleClick`](#func-ondoubleclick) · [`OnDrag`](#func-ondrag) · [`OnDragEnd`](#func-ondragend) · [`OnDragStart`](#func-ondragstart) · [`OnFocus`](#func-onfocus) · [`OnKeyDown`](#func-onkeydown) · [`OnKeyUp`](#func-onkeyup) · [`OnLongPress`](#func-onlongpress) · [`OnMouseDown`](#func-onmousedown) · [`OnMouseEnter`](#func-onmouseenter) · [`OnMouseLeave`](#func-onmouseleave) · [`OnMouseMove`](#func-onmousemove) · [`OnMouseUp`](#func-onmouseup) · [`OnPointerCancel`](#func-onpointercancel) · [`OnPointerDown`](#func-onpointerdown) · [`OnPointerEnter`](#func-onpointerenter) · [`OnPointerLeave`](#func-onpointerleave) · [`OnPointerMove`](#func-onpointermove) · [`OnPointerUp`](#func-onpointerup) · [`OnScroll`](#func-onscroll) · [`OnSelect`](#func-onselect) · [`OnSubmit`](#func-onsubmit) · [`OnWheel`](#func-onwheel) · [`Overscan`](#func-overscan) · [`P`](#func-p) · [`Placeholder`](#func-placeholder) · [`Portal`](#func-portal) · [`Presence`](#func-presence) · [`ReadOnly`](#func-readonly) · [`Ref`](#func-ref) · [`Role`](#func-role) · [`Rows`](#func-rows) · [`Span`](#func-span) · [`SpellCheck`](#func-spellcheck) · [`Src`](#func-src) · [`Strong`](#func-strong) · [`Style`](#func-style) · [`TabIndex`](#func-tabindex) · [`Text`](#func-text) · [`TextFn`](#func-textfn) · [`Textarea`](#func-textarea) · [`Textf`](#func-textf) · [`Type`](#func-type) · [`Value`](#func-value) · [`VirtualList`](#func-virtuallist)
 
 ## Overview
 
@@ -31,7 +31,7 @@ func Greeting(name string) tela.Node {
 }
 ```
 
-To keep collisions with the importing package unlikely, h exports only element constructors (Div, Span, Text, H1 to H6, P, Button, Img, Strong, Em, Code, A, and the form elements Input, Textarea, Form and Label), props (Class, Style, Key, Disabled, Src, Alt, Href, Id, the focus props TabIndex, AutoFocus and Ref, the semantics props Role and Aria..., the field props Value, DefaultValue, Bind, BindValue, Type, Rows, Placeholder, ReadOnly, MaxLength, AutoComplete, SpellCheck, Name and For, and the event handlers OnClick, OnDoubleClick, OnContextMenu, OnMouse..., OnPointer..., OnDrag..., OnLongPress, OnKey..., OnFocus, OnBlur, OnWheel, OnScroll, OnChange, OnBeforeInput, OnComposition..., OnSelect and OnSubmit), the helpers If, IfElse (for nodes and props alike), Map, MapIndex, Fragment and TextFn (text that a Value changes without rebuilding the component), and VirtualList with its Overscan prop.
+To keep collisions with the importing package unlikely, h exports only element constructors (Div, Span, Text, H1 to H6, P, Button, Img, Strong, Em, Code, A, and the form elements Input, Textarea, Form and Label), props (Class, Style, Key, Disabled, Src, Alt, Href, Id, the focus props TabIndex, AutoFocus and Ref, the semantics props Role and Aria..., the field props Value, DefaultValue, Bind, BindValue, Type, Rows, Placeholder, ReadOnly, MaxLength, AutoComplete, SpellCheck, Name and For, and the event handlers OnClick, OnDoubleClick, OnContextMenu, OnMouse..., OnPointer..., OnDrag..., OnLongPress, OnKey..., OnFocus, OnBlur, OnWheel, OnScroll, OnChange, OnBeforeInput, OnComposition..., OnSelect and OnSubmit), the helpers If, IfElse (for nodes and props alike), Map, MapIndex, Fragment and TextFn (text that a Value changes without rebuilding the component), Portal (content shown above the window's content, for modals, menus and tooltips), VirtualList with its Overscan prop, and Presence with its Exit prop (enter and exit animations).
 
 Everything else (App, Run, hooks, events, colors, typed style props) lives in package tela.
 
@@ -78,6 +78,42 @@ Alt sets the alternative text of an Img: its accessible name. Use Alt("") for a 
 
 ```go
 Img(Src(avatar), Alt("Ada Lovelace"), Class("size-10 rounded-full"))
+```
+
+### func AnimateLayout
+
+```go
+func AnimateLayout() tela.Prop
+```
+
+AnimateLayout makes the element animate every change of its laid-out box (Motion's layout prop): when a reorder, an expand or collapse, a sibling inserted or removed, or a breakpoint moves or resizes it, it is laid out at its new place at once but drawn moving there from where it was, through a transform (FLIP). Layout is not run again during the animation, so its frames only composite.
+
+```go
+Map(items, func(it Item) tela.Node {
+    return Div(Key(it.ID), AnimateLayout(), Class("rounded-lg bg-white p-3 shadow-sm"),
+        Text(it.Title))
+})
+```
+
+The motion is a tween with the element's duration-\*, ease-\* (and delay-\*) classes when it has one of the first two, like a transition; otherwise a spring (stiffness 500, damping 25: Motion's spring for x and y). A change during the animation starts from where the element is drawn, keeping its speed.
+
+A size change is drawn as a scale toward the new size, as in Motion: the element's rounded corners and box shadows are corrected so they keep their look, but its text and children stretch for the duration of the animation, unless they have AnimateLayout too: a child with it keeps its own size and its place in the parent (put it on a card's content to keep the text crisp while the card grows). A clip-path and background images scale with the element, as under a CSS transform.
+
+Scrolling, transforms (hover:scale-105) and the display scale do not move an element's layout, so they never start an animation. While it animates, the element is hit by the pointer, and ElementRef.Bounds and tela.UseBounds report its box, where it is drawn (like getBoundingClientRect under a CSS transform); scrolling it into view uses its final place. With reduced motion, and without a frame clock (tela snapshot), it is drawn at its new place at once. telatest waits for layout animations like for other animations.
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+app := telatest.Mount(t, tela.C(fruitList))
+_, before, _, _ := app.Bounds(telatest.ByText("Apples"))
+app.Click(telatest.ByRole("button", "Reverse"))
+// The row is laid out at the bottom at once and drawn sliding there;
+// telatest waits for the animation before it measures.
+_, after, _, _ := app.Bounds(telatest.ByText("Apples"))
+fmt.Println(before, after)
+// Output: 48 144
 ```
 
 ### func AriaChecked
@@ -386,6 +422,48 @@ func Em(children ...tela.Child) tela.Node
 
 Em returns italic inline text.
 
+### func Exit
+
+```go
+func Exit(classes string) tela.Prop
+```
+
+Exit sets the classes an element takes when the child of a [`Presence`](#func-presence) it is in is removed: they apply on top of its classes, and its transitions (transition, duration-\*, ease-\*, delay-\*) run to them before the child unmounts. The usual exit is the reverse of the entrance:
+
+```go
+Div(Class("transition duration-150 starting:opacity-0 starting:translate-y-2"),
+    Exit("opacity-0 translate-y-2"), ...)
+```
+
+Any element of the removed child may have Exit classes (a dialog's backdrop and panel can fade differently); the child unmounts when all their transitions have ended. Outside a Presence, Exit does nothing. It may repeat; the strings concatenate. Unknown classes are reported in dev mode like those of Class.
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+var style string
+toast := func() tela.Node {
+    shown, setShown := tela.UseState(true)
+    return Div(
+        Button(OnClick(func(tela.MouseEvent) { setShown.Set(false) }), Text("Dismiss")),
+        // The backdrop and the card each have their own exit; the
+        // child unmounts when both transitions have ended.
+        Presence(If(shown, Div(Key("toast"),
+            Div(Class("pointer-events-none fixed inset-0 bg-black/20 transition-opacity duration-300"), Exit("opacity-0")),
+            Div(Role("status"), Class("rounded-lg bg-slate-900 p-3 text-white transition duration-150"),
+                Exit("opacity-0 translate-y-2"), Text("Saved"))))))
+}
+app := telatest.Mount(t, tela.C(toast))
+start := app.Now()
+app.Click(telatest.ByRole("button", "Dismiss")) // waits for the exit
+if app.Now()-start >= 300*time.Millisecond {
+    style = "waited for the slower exit"
+}
+fmt.Println(style, app.Count(telatest.ByRole("status", "")))
+// Output: waited for the slower exit 0
+```
+
 ### func For
 
 ```go
@@ -611,6 +689,38 @@ Label returns a label for a field: inline text that gives the field its accessib
 ```go
 Label(For("name"), Text("Name")), Input(Id("name"))
 Label(Text("Name "), Input())
+```
+
+### func LayoutID
+
+```go
+func LayoutID(id string) tela.Prop
+```
+
+LayoutID gives the element a shared layout identity (Motion's layoutId): when an element with a LayoutID mounts in the same commit in which another element with the same ID unmounts, or while one is exiting under a [`Presence`](#func-presence), the new element starts from the old one's box and animates to its own, as AnimateLayout does (a shared element transition). It is how a tab underline slides between tabs and a thumbnail grows into a detail view:
+
+```go
+Map(tabs, func(t Tab) tela.Node {
+    return Button(Key(t.ID), Class("relative px-3 py-2"), OnClick(...), Text(t.Label),
+        If(t.ID == active, Div(LayoutID("underline"),
+            Class("absolute inset-x-0 -bottom-px h-0.5 bg-indigo-500"))))
+})
+```
+
+An element with a LayoutID also animates its own layout changes, like AnimateLayout. IDs are global to the window: use distinct ones for unrelated transitions. The element that unmounts or exits is not moved: give an exiting one Exit classes (opacity-0) to fade it out while the new one grows from it.
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+app := telatest.Mount(t, tela.C(tabBar))
+underline := telatest.ByClass("bg-indigo-500")
+x0, _, _, _ := app.Bounds(underline)
+app.Click(telatest.ByRole("button", "Settings"))
+x1, _, _, _ := app.Bounds(underline)
+fmt.Println(x0 < x1)
+// Output: true
 ```
 
 ### func Map
@@ -1111,6 +1221,95 @@ func Placeholder(s string) tela.Prop
 ```
 
 Placeholder sets the text a text field shows while it is empty, in the field's color at half opacity unless placeholder: classes style it.
+
+### func Portal
+
+```go
+func Portal(children ...tela.Child) tela.Node
+```
+
+Portal shows its children in a layer above everything else in the window, like React's createPortal into document.body: use it for modals, drawers, menus, tooltips and toasts that must not be clipped or covered by the boxes around the component that renders them.
+
+The layer covers the window and is laid out against it, so fixed and absolute content inside it positions against the window (Div(Class("fixed inset-0 ..."))). It is a stacking context of its own above the window's content, whatever its z-index; portals mounted later are above earlier ones. The layer itself is never hit: clicks on its empty parts reach the content under it.
+
+Everything else follows the component tree, as in React: the children keep their component state, read the context of the Portal's ancestors, inherit their text style (color, font) from the Portal's parent element, and their events bubble to the Portal's ancestors (an OnClick on a Div around the Portal receives clicks from inside it). Tab order and the aria snapshot place the portal's content after the window's content, like content appended to the body.
+
+Portal takes children and a Key; other props panic (style its content).
+
+```go
+func Confirm(onClose func()) tela.Node {
+    return Portal(
+        Div(Class("fixed inset-0 flex items-center justify-center bg-black/40"),
+            Div(Role("dialog"), AriaLabel("Confirm"), Class("rounded-xl bg-white p-6 shadow-xl"),
+                Text("Delete this file?"),
+                Button(OnClick(func(tela.MouseEvent) { onClose() }), Text("Cancel")))))
+}
+```
+
+**Example**
+
+```go
+// The dialog is rendered by the card's component, but shown above
+// the page; its content comes after the page's, as if appended to the
+// body.
+page := Div(
+    Div(Class("relative z-10 overflow-hidden rounded-xl p-4"),
+        Text("Card"),
+        Portal(Div(Class("fixed inset-0 flex items-center justify-center bg-black/40"),
+            Div(Role("dialog"), AriaLabel("Confirm"), Class("rounded-xl bg-white p-6"),
+                Button(Text("OK"))))),
+    ),
+    Button(Text("Footer")),
+)
+yaml, _ := telatest.AriaSnapshot(page)
+fmt.Println(yaml)
+// Output:
+// - text: Card
+// - button "Footer"
+// - dialog "Confirm":
+//   - button "OK"
+```
+
+### func Presence
+
+```go
+func Presence(children ...tela.Child) tela.Node
+```
+
+Presence keeps a removed child mounted until its exit animation ends, then unmounts it (Motion's AnimatePresence). Children are matched by key (or by position, which h.If keeps): when a build no longer has a child, the child exits if it has something to animate, its [`Exit`](#func-exit) classes or a component that uses tela.UsePresence; a child without either goes at once.
+
+```go
+Presence(
+    If(open, Div(Key("dialog"), Role("dialog"),
+        Class("rounded-xl bg-white p-6 shadow-xl transition duration-200 ease-out "+
+            "opacity-100 scale-100 starting:opacity-0 starting:scale-95"),
+        Exit("opacity-0 scale-95"),
+        Text("Saved"))),
+)
+```
+
+The entrance is the starting: variant (CSS @starting-style), which works on any element that starts being rendered, inside a Presence or not: its first style is computed with the starting: classes, and its transitions run from it to its normal style. The exit applies the Exit classes on top of the element's classes, so the same transitions run to them; the child unmounts when they end (at once with reduced motion or without a transition).
+
+An exiting child keeps its place in the layout (Motion's default, not popLayout): position it absolutely, or inside an overlay, when the content around it should not wait. It shows its last build: the parent's builds do not update it, but its own components still build. It is inert while it exits: the pointer goes through it to what is below, it cannot take the focus (focus inside it is lost and its focus scopes end, as on unmount), and it is gone from the semantics tree, so aria snapshots and telatest locators no longer see it. Adding the child back while it exits cancels the exit: the transitions run back from where they are, as in Motion.
+
+Several children can exit at once, each at its old position. A Presence has no box: its children are children of its parent. It takes only Key as a prop. A nested Presence's children do not exit with an outer child; they unmount with it.
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+app := telatest.Mount(t, tela.C(dialogDemo), telatest.NoSettle())
+app.Click(telatest.ByRole("button", "Open"))
+app.Advance(300 * time.Millisecond) // the entrance is over
+app.Click(telatest.ByRole("button", "Close"))
+app.Advance(100 * time.Millisecond)
+// Halfway out the dialog is still drawn, but inert: gone for the
+// semantics tree, the pointer and the focus. (Count settles the app,
+// which ends the exit; the dialog then unmounts.)
+fmt.Println(app.Count(telatest.ByRole("dialog", "")))
+// Output: 0
+```
 
 ### func ReadOnly
 

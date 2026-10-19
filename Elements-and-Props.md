@@ -94,6 +94,7 @@ func Avatar() tela.Node {
 | [`Value`](https://pkg.go.dev/github.com/kuronosu/tela/h#Value), [`DefaultValue`](https://pkg.go.dev/github.com/kuronosu/tela/h#DefaultValue), [`Bind`](https://pkg.go.dev/github.com/kuronosu/tela/h#Bind), [`BindValue`](https://pkg.go.dev/github.com/kuronosu/tela/h#BindValue), [`Type`](https://pkg.go.dev/github.com/kuronosu/tela/h#Type), [`Rows`](https://pkg.go.dev/github.com/kuronosu/tela/h#Rows), [`Placeholder`](https://pkg.go.dev/github.com/kuronosu/tela/h#Placeholder), [`ReadOnly`](https://pkg.go.dev/github.com/kuronosu/tela/h#ReadOnly), [`MaxLength`](https://pkg.go.dev/github.com/kuronosu/tela/h#MaxLength), [`AutoComplete`](https://pkg.go.dev/github.com/kuronosu/tela/h#AutoComplete), [`SpellCheck`](https://pkg.go.dev/github.com/kuronosu/tela/h#SpellCheck) | Text fields: see [Forms and Text Input](Forms-and-Text-Input) |
 | `On...` handlers | See [Events](Events) |
 | [`Overscan`](https://pkg.go.dev/github.com/kuronosu/tela/h#Overscan) | How many extra items a `VirtualList` builds |
+| [`AnimateLayout`](https://pkg.go.dev/github.com/kuronosu/tela/h#AnimateLayout), [`LayoutID`](https://pkg.go.dev/github.com/kuronosu/tela/h#LayoutID), [`Exit`](https://pkg.go.dev/github.com/kuronosu/tela/h#Exit) | Layout animations, shared-element transitions and exit classes under a `Presence`: see [Animation](Animation) |
 
 ### Keys
 
@@ -168,6 +169,42 @@ func Elapsed(seconds *tela.Value[float64]) tela.Node {
 	}))
 }
 ```
+
+### Portals
+
+[`Portal`](https://pkg.go.dev/github.com/kuronosu/tela/h#Portal) shows its children in a layer above the whole window, like React's
+`createPortal` into `document.body`: the overlay is not clipped by
+`overflow-hidden` ancestors and not covered by their z-index. The layer is laid
+out against the window, so `fixed inset-0` covers it and `absolute` content
+positions against it; later portals are above earlier ones; clicks on the
+layer's empty parts reach what is under it.
+
+Everything else follows the component tree: the content keeps its state,
+reads the context of the Portal's ancestors, inherits their text color and
+font, and its events bubble to the Portal's ancestors. Tab order and the aria
+snapshot put it after the window's content.
+
+```go
+func Menu() tela.Node {
+	open, setOpen := tela.UseState(false)
+	return Div(Class("relative overflow-hidden"),
+		Button(OnClick(func(tela.MouseEvent) { setOpen.Set(!open) }), Text("Menu")),
+		If(open, Portal(
+			Div(Class("fixed inset-0"), OnClick(func(tela.MouseEvent) { setOpen.Set(false) })),
+			Div(Role("menu"), Class("fixed top-12 left-4 rounded-lg bg-white p-2 shadow-xl"),
+				Button(Role("menuitem"), Text("Rename"))),
+		)),
+	)
+}
+```
+
+### Presence
+
+[`Presence`](https://pkg.go.dev/github.com/kuronosu/tela/h#Presence) keeps a removed child mounted while it runs its
+exit (the classes of its [`Exit`](https://pkg.go.dev/github.com/kuronosu/tela/h#Exit) prop, or a component's own exit
+through `tela.UsePresence`), then unmounts it. Enter animations need no
+Presence: a `starting:` class gives a newly shown element the style it
+transitions from. See [Animation](Animation#exiting-presence-and-exit).
 
 ## See also
 

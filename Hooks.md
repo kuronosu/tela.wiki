@@ -314,7 +314,7 @@ it decides what a change redoes**:
 |---|---|
 | the component's body | the component's build, like `UseState` |
 | a layout closure ([`tela.WidthFn`](https://pkg.go.dev/github.com/kuronosu/tela#WidthFn), [`tela.HeightFn`](https://pkg.go.dev/github.com/kuronosu/tela#HeightFn)) | that element's layout only |
-| a paint closure ([`tela.TranslateFn`](https://pkg.go.dev/github.com/kuronosu/tela#TranslateFn), [`tela.OpacityFn`](https://pkg.go.dev/github.com/kuronosu/tela#OpacityFn)) | that element's paint only |
+| a paint closure ([`tela.TranslateFn`](https://pkg.go.dev/github.com/kuronosu/tela#TranslateFn), [`tela.OpacityFn`](https://pkg.go.dev/github.com/kuronosu/tela#OpacityFn), [`tela.BgFn`](https://pkg.go.dev/github.com/kuronosu/tela#BgFn), [`tela.TextColorFn`](https://pkg.go.dev/github.com/kuronosu/tela#TextColorFn)) | that element's paint only |
 | an event handler, effect or goroutine | nothing; `Get` just returns the value |
 
 A progress bar fed by a goroutine, which lays out the bar again without
@@ -371,6 +371,45 @@ func FadingHeader(rows tela.Node) tela.Node {
 		Div(Ref(list), Class("grow overflow-y-auto"), rows))
 }
 ```
+
+## Animation: UseSpring, UseTween, Animate and UsePresence
+
+Animations are Values that move on the frame clock, so they cost what a
+`UseValue` read costs: a `TranslateFn` read only repaints, a `WidthFn` read
+only lays out. [`tela.UseSpring`](https://pkg.go.dev/github.com/kuronosu/tela#UseSpring) and
+[`tela.UseTween`](https://pkg.go.dev/github.com/kuronosu/tela#UseTween) follow a target that can change on every
+build (a new target restarts the motion from where it is; a spring keeps its
+velocity), and [`tela.Animate`](https://pkg.go.dev/github.com/kuronosu/tela#Animate) moves any `Value` from a handler,
+an effect or a goroutine. Options such as `Stiffness`, `Duration`, `Ease`,
+`Velocity` and `OnDone` tune them, and [`tela.UsePresence`](https://pkg.go.dev/github.com/kuronosu/tela#UsePresence)
+lets a component run its own exit inside an `h.Presence`:
+
+```go
+func Drawer(open bool) tela.Node {
+	target := float32(-320) // off screen to the left
+	if open {
+		target = 0
+	}
+	x := tela.UseSpring(target, target) // starts where it is, then follows open
+	return Div(Class("fixed inset-y-0 left-0 w-80 bg-white shadow-xl"),
+		Style(tela.TranslateFn(func() (float32, float32) { return x.Get(), 0 })), // repaints only
+		Text("Menu"))
+}
+```
+
+The whole picture, with transitions, enter and exit and layout animations, is
+in [Animation](Animation).
+
+## Environment: UseColorScheme and UseReducedMotion
+
+[`tela.UseColorScheme`](https://pkg.go.dev/github.com/kuronosu/tela#UseColorScheme) returns the effective color scheme, `tela.Light` or
+`tela.Dark` (the app's choice or the system's preference), and
+[`tela.UseReducedMotion`](https://pkg.go.dev/github.com/kuronosu/tela#UseReducedMotion) whether the system asks for reduced motion. The component
+builds again when they change; nothing else does. Classes do not need them
+(`dark:` and `motion-reduce:` follow the same settings); use them for what
+classes cannot do, such as picking an image.
+[`tela.SetColorScheme`](https://pkg.go.dev/github.com/kuronosu/tela#SetColorScheme) changes the app's scheme from any goroutine; see
+[Styling](Styling#dark-mode).
 
 ## Background work: Post
 

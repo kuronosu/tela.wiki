@@ -23,11 +23,13 @@ func Card(title, body string) tela.Node {
 
 What is supported: spacing, sizing, colors (with opacity as `bg-white/15`),
 borders, radius, shadows, gradients (`bg-linear-to-br from-indigo-500
-to-fuchsia-600`), typography, block and flex layout, relative and absolute
-positioning, overflow, transforms, and arbitrary values (`w-[calc(50%-8px)]`,
+to-fuchsia-600`), typography, block, flex and grid layout, positioning
+(`relative`, `absolute`, `fixed`, `sticky`; see [Positioning](#positioning)),
+overflow, transforms, effects (filters, `mix-blend-*`,
+`[clip-path:…]`, see [Effects and background images](#effects-and-background-images)), background images, transitions (`transition`, `duration-*`, `ease-*`, `delay-*`, also with `hover:` and `dark:`), the `animate-spin`, `animate-ping`, `animate-pulse` and `animate-bounce` classes, and arbitrary values (`w-[calc(50%-8px)]`,
 `bg-[#1e1e2e]`). The vocabulary is generated from Tailwind v4's theme; the v3
-aliases that mean the same thing are accepted (`bg-gradient-to-br`). Grid,
-`fixed`/`sticky` positioning, transitions and animations are not implemented
+aliases that mean the same thing are accepted (`bg-gradient-to-br`). Custom
+keyframes are not implemented
 yet; check the [roadmap](https://github.com/kuronosu/tela/blob/main/docs/ROADMAP.md)
 before relying on them.
 
@@ -59,11 +61,11 @@ The props, by area:
 | Size | [`tela.Width`](https://pkg.go.dev/github.com/kuronosu/tela#Width), [`tela.Height`](https://pkg.go.dev/github.com/kuronosu/tela#Height), [`tela.MinWidth`](https://pkg.go.dev/github.com/kuronosu/tela#MinWidth), [`tela.MinHeight`](https://pkg.go.dev/github.com/kuronosu/tela#MinHeight), [`tela.MaxWidth`](https://pkg.go.dev/github.com/kuronosu/tela#MaxWidth), [`tela.MaxHeight`](https://pkg.go.dev/github.com/kuronosu/tela#MaxHeight) |
 | Spacing | [`tela.Padding`](https://pkg.go.dev/github.com/kuronosu/tela#Padding), [`tela.PaddingXY`](https://pkg.go.dev/github.com/kuronosu/tela#PaddingXY), [`tela.Margin`](https://pkg.go.dev/github.com/kuronosu/tela#Margin), [`tela.Gap`](https://pkg.go.dev/github.com/kuronosu/tela#Gap) |
 | Position | [`tela.Left`](https://pkg.go.dev/github.com/kuronosu/tela#Left), [`tela.Top`](https://pkg.go.dev/github.com/kuronosu/tela#Top), [`tela.Right`](https://pkg.go.dev/github.com/kuronosu/tela#Right), [`tela.Bottom`](https://pkg.go.dev/github.com/kuronosu/tela#Bottom), [`tela.ZIndex`](https://pkg.go.dev/github.com/kuronosu/tela#ZIndex) |
-| Color | [`tela.Bg`](https://pkg.go.dev/github.com/kuronosu/tela#Bg), [`tela.BackgroundGradient`](https://pkg.go.dev/github.com/kuronosu/tela#BackgroundGradient), [`tela.TextColor`](https://pkg.go.dev/github.com/kuronosu/tela#TextColor), [`tela.BorderColor`](https://pkg.go.dev/github.com/kuronosu/tela#BorderColor), [`tela.Opacity`](https://pkg.go.dev/github.com/kuronosu/tela#Opacity) |
+| Color | [`tela.Bg`](https://pkg.go.dev/github.com/kuronosu/tela#Bg), [`tela.BackgroundGradient`](https://pkg.go.dev/github.com/kuronosu/tela#BackgroundGradient), [`tela.BgImage`](https://pkg.go.dev/github.com/kuronosu/tela#BgImage), [`tela.TextColor`](https://pkg.go.dev/github.com/kuronosu/tela#TextColor), [`tela.BorderColor`](https://pkg.go.dev/github.com/kuronosu/tela#BorderColor), [`tela.Opacity`](https://pkg.go.dev/github.com/kuronosu/tela#Opacity) |
 | Border and shadow | [`tela.BorderWidth`](https://pkg.go.dev/github.com/kuronosu/tela#BorderWidth), [`tela.Radius`](https://pkg.go.dev/github.com/kuronosu/tela#Radius), [`tela.BoxShadow`](https://pkg.go.dev/github.com/kuronosu/tela#BoxShadow) |
 | Transform | [`tela.Translate`](https://pkg.go.dev/github.com/kuronosu/tela#Translate), [`tela.Scale`](https://pkg.go.dev/github.com/kuronosu/tela#Scale), [`tela.Rotate`](https://pkg.go.dev/github.com/kuronosu/tela#Rotate) |
 | Text | [`tela.FontSize`](https://pkg.go.dev/github.com/kuronosu/tela#FontSize), [`tela.FontWeight`](https://pkg.go.dev/github.com/kuronosu/tela#FontWeight) |
-| Deferred (see [Hooks](Hooks#observable-values-usevalue)) | [`tela.TranslateFn`](https://pkg.go.dev/github.com/kuronosu/tela#TranslateFn), [`tela.OpacityFn`](https://pkg.go.dev/github.com/kuronosu/tela#OpacityFn), [`tela.WidthFn`](https://pkg.go.dev/github.com/kuronosu/tela#WidthFn), [`tela.HeightFn`](https://pkg.go.dev/github.com/kuronosu/tela#HeightFn) |
+| Deferred (see [Hooks](Hooks#observable-values-usevalue)) | [`tela.TranslateFn`](https://pkg.go.dev/github.com/kuronosu/tela#TranslateFn), [`tela.OpacityFn`](https://pkg.go.dev/github.com/kuronosu/tela#OpacityFn), [`tela.BgFn`](https://pkg.go.dev/github.com/kuronosu/tela#BgFn), [`tela.TextColorFn`](https://pkg.go.dev/github.com/kuronosu/tela#TextColorFn), [`tela.WidthFn`](https://pkg.go.dev/github.com/kuronosu/tela#WidthFn), [`tela.HeightFn`](https://pkg.go.dev/github.com/kuronosu/tela#HeightFn) |
 
 ### Colors, gradients and shadows
 
@@ -92,6 +94,64 @@ down) and at least two stops from [`tela.Stop`](https://pkg.go.dev/github.com/ku
 [`tela.StopAt`](https://pkg.go.dev/github.com/kuronosu/tela#StopAt) (a percentage of the gradient line). Colors interpolate in Oklab,
 like Tailwind v4.
 
+## Effects and background images
+
+**Background images.** `bg-[url(img/hero.jpg)]` loads a file from the file
+systems registered with [`tela.Assets`](https://pkg.go.dev/github.com/kuronosu/tela#Assets), usually an embedded directory
+registered from `init`, so `tela.Run`, `tela snapshot`, `tela inspect` and
+`telatest` all find it:
+
+```go
+//go:embed img
+var images embed.FS
+
+func init() { tela.Assets(images) }
+
+func Hero() tela.Node {
+	return Div(Class("h-64 rounded-2xl bg-[url(img/hero.jpg)] bg-cover bg-center"),
+		H1(Class("p-8 text-4xl font-bold text-white"), Text("Welcome")))
+}
+```
+
+Paths are relative to the root of the file system (`/img/hero.jpg` and
+`./img/hero.jpg` are the same file). Several `Assets` calls are searched in
+the order they were made. PNG, JPEG, GIF (first frame) and WebP are decoded
+once and cached. A missing file paints nothing and is reported in dev mode
+with the path and the registered file systems. For an image you already
+decoded, use `Style(tela.BgImage(img))`; the background classes apply to it
+too. Sizes (`bg-cover`, `bg-contain`, `bg-auto`, `bg-[length:96px_auto]`),
+positions (`bg-center`, `bg-bottom-right`, `bg-[position:25%_75%]`), repeat
+modes (`bg-repeat`, `bg-no-repeat`, `bg-repeat-x`, `bg-repeat-y`,
+`bg-repeat-round`, `bg-repeat-space`), `bg-origin-*` and `bg-clip-*` work as
+in CSS, and `bg-[linear-gradient(to_bottom,transparent,rgb(0_0_0/0.6)),url(img/hero.jpg)]`
+stacks several layers, the first on top. `bg-blend-*` blends the layers with
+each other and with the background color.
+
+**Gradient text.** `bg-clip-text text-transparent` paints the background
+through the glyphs of the element's text, with gradients or images, over
+several lines and in inline spans:
+
+```go
+H1(Class("bg-linear-to-r from-indigo-500 to-pink-500 bg-clip-text text-5xl font-extrabold text-transparent"),
+	Text("Tela"))
+```
+
+**Blending.** `mix-blend-multiply`, `mix-blend-screen` and the other modes
+blend an element with what is painted under it in its stacking context; add
+`isolate` (or any other stacking context: `relative z-10`, opacity, a
+transform) to a parent to keep the blend inside it.
+
+**Clip paths.** Tailwind has no clip-path utility, so it is written as the
+arbitrary property, with underscores for spaces:
+`[clip-path:circle(50%)]`, `[clip-path:ellipse(50%_35%_at_50%_50%)]`,
+`[clip-path:inset(8px_round_1rem)]`,
+`[clip-path:polygon(0_0,100%_0,100%_80%,0_100%)]` (optionally
+`polygon(evenodd,…)`). Shapes are relative to the border box; the clip cuts
+everything the element paints (shadows and outline included) and its
+clicks. Variants work on it (`hover:[clip-path:circle(75%)]`), and
+`transition-[clip-path]` animates between shapes of the same kind. No other
+arbitrary property is accepted.
+
 ## Variants
 
 A variant prefix makes a class conditional, as in Tailwind: `hover:bg-white/25`.
@@ -116,11 +176,47 @@ func Row(name string) tela.Node {
 }
 ```
 
+## Positioning
+
+Positioning follows CSS, measured against Chromium:
+
+- `relative` offsets a box by its insets; `absolute` places it against its
+  nearest positioned ancestor (or one with a transform or a filter, which
+  contains positioned descendants in CSS).
+- `fixed` places a box against the window: scrolling the page or any
+  container does not move it, and the overflow clips of its ancestors do not
+  cut it. A transformed or filtered ancestor (`translate-x-4`, `blur-sm`,
+  `backdrop-blur`) becomes its containing block instead, as in browsers. With
+  auto insets it stays at its static position.
+- `sticky` keeps a box in flow and, while its scroll container scrolls,
+  pushes it inside the scrollport by its insets (`top-0`, `bottom-4`,
+  `left-0`...), never out of its parent: a section header sticks while its
+  section scrolls by and is pushed out by the section's end. It works in
+  `overflow-auto` boxes, in the window, and for the items of
+  [`h.VirtualList`](Scrolling-and-VirtualList).
+
+```go
+func Page() tela.Node {
+	return Div(
+		Div(Class("sticky top-0 z-10 h-12 bg-white/90 px-4 shadow"), Text("Header")),
+		Div(Class("h-[2000px] p-4"), Text("Content")),
+		Button(Class("fixed right-4 bottom-4 rounded-full bg-indigo-600 px-4 py-2 text-white"), Text("New")),
+	)
+}
+```
+
+For overlays that must cover everything (modals, menus, toasts), render
+them through [`h.Portal`](Elements-and-Props#portals), which also escapes the
+stacking contexts and z-index of the component that renders them.
+
 ## Dark mode
 
-`dark:` applies when the system prefers a dark color scheme. Write both looks
-with a class pair; the `dark:` class overrides the plain one when dark mode
-is on:
+`dark:` applies when the color scheme is dark: the system's preference,
+unless the app chooses one with `ColorScheme` on the [`tela.App`](https://pkg.go.dev/github.com/kuronosu/tela#App)
+(`tela.Light`, `tela.Dark`; the zero value `tela.System` follows the system)
+or switches at run time with [`tela.SetColorScheme`](https://pkg.go.dev/github.com/kuronosu/tela#SetColorScheme)
+(safe from any goroutine). Write both looks with a class pair; the `dark:`
+class overrides the plain one when dark mode is on:
 
 ```go
 func Panel() tela.Node {
@@ -152,6 +248,26 @@ func TestPanelDark(t *testing.T) {
 	}
 }
 ```
+
+A component that needs the scheme in Go (to pick an image, say) reads it with
+[`tela.UseColorScheme`](https://pkg.go.dev/github.com/kuronosu/tela#UseColorScheme),
+which rebuilds it when the scheme changes; [`tela.UseReducedMotion`](https://pkg.go.dev/github.com/kuronosu/tela#UseReducedMotion)
+does the same for the system's reduced-motion setting (`motion-reduce:`).
+A toggle:
+
+```go
+func ThemeToggle() tela.Node {
+	dark := tela.UseColorScheme() == tela.Dark
+	next, label := tela.Dark, "Dark mode"
+	if dark {
+		next, label = tela.Light, "Light mode"
+	}
+	return Button(OnClick(func(tela.MouseEvent) { tela.SetColorScheme(next) }), Text(label))
+}
+```
+
+In tests, `telatest.Dark()` makes the system prefer dark and
+`telatest.ColorScheme(tela.Dark)` sets the app's scheme.
 
 Set the window background with `RootClass` on the [`tela.App`](https://pkg.go.dev/github.com/kuronosu/tela#App), which styles the
 root box that fills the window: `RootClass: "bg-white dark:bg-zinc-950"`.
