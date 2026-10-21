@@ -1,8 +1,8 @@
 # Tela
 
 Tela is a desktop UI framework written in **pure Go**: no cgo, no webview, no
-native toolkits. You write function components with React-style hooks and
-style them with Tailwind v4 classes; Tela draws every pixel itself, on Linux
+native toolkits. You write components (structs with a `Build` method, or
+functions) with React-style hooks and style them with Tailwind v4 classes; Tela draws every pixel itself, on Linux
 (Wayland and X11) and Windows. The same tree also renders without a window, to
 a PNG and to a text tree, so both people and LLM agents can build and check
 interfaces without trial and error.
@@ -35,12 +35,14 @@ func Counter() tela.Node {
 |---|---|
 | [Getting Started](Getting-Started) | Install, write a counter, run it, render it without a window |
 | [Styling](Styling) | Tailwind classes, typed style props, variants, dark mode |
-| [Hooks](Hooks) | State, effects, memoization, context, refs, observable values |
+| [Theming](Theming) | Semantic colors (shadcn/ui names) that follow the color scheme, radius and fonts, `Scheme` for part of the window, `UseTheme`, class aliases |
+| [Hooks](Hooks) | State, effects, intervals and goroutines, memoization, context, refs, observable values |
 | [Events](Events) | Pointer, keyboard, focus, drag, long press, wheel |
 | [Elements and Props](Elements-and-Props) | Everything package `h` exports and how elements compose |
 | [Forms and Text Input](Forms-and-Text-Input) | `Input`, `Textarea`, `Form`, `Label`, IME |
 | [Scrolling and VirtualList](Scrolling-and-VirtualList) | Scroll containers, scroll APIs, 100,000-row lists |
 | [Animation](Animation) | Transitions, `starting:`, springs and tweens, enter and exit with `Presence`, layout animations |
+| [Internationalization](Internationalization) | Message catalogs (ICU), plurals, locale-aware numbers, dates and lists, switching the language at run time |
 | [Accessibility](Accessibility) | Roles, ARIA props, aria snapshots |
 | [Testing](Testing) | `telatest`: mount, click, expect, goldens, without a window |
 | [CLI](CLI) | `tela snapshot`, `tela inspect`, debug overlays, environment variables |

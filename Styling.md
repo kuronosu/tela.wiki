@@ -28,15 +28,43 @@ to-fuchsia-600`), typography, block, flex and grid layout, positioning
 overflow, transforms, effects (filters, `mix-blend-*`,
 `[clip-path:…]`, see [Effects and background images](#effects-and-background-images)), background images, transitions (`transition`, `duration-*`, `ease-*`, `delay-*`, also with `hover:` and `dark:`), the `animate-spin`, `animate-ping`, `animate-pulse` and `animate-bounce` classes, and arbitrary values (`w-[calc(50%-8px)]`,
 `bg-[#1e1e2e]`). The vocabulary is generated from Tailwind v4's theme; the v3
-aliases that mean the same thing are accepted (`bg-gradient-to-br`). Custom
+aliases that mean the same thing are accepted (`bg-gradient-to-br`). The
+theme's semantic colors (`bg-primary`, `text-muted-foreground`) and the app's
+class aliases are described in [Theming](Theming). Custom
 keyframes are not implemented
 yet; check the [roadmap](https://github.com/kuronosu/tela/blob/main/docs/ROADMAP.md)
 before relying on them.
 
-A class Tela does not know is not silently ignored: in dev mode
-(`TELA_DEV=1`, or `telatest.Dev()` in a test) it is reported with the closest
+A class Tela does not know is not silently ignored: in dev mode (on in every
+development build and every `telatest` test; see
+[Getting Started](Getting-Started#dev-mode)) it is reported with the closest
 valid class, for example `unknown class "rounded-xxl"; did you mean
-"rounded-2xl"?`.
+"rounded-2xl"?`, and in a test it fails the test.
+
+[`Class`](https://pkg.go.dev/github.com/kuronosu/tela/h#Class) takes several strings and joins them with one space, skipping
+the empty ones, so a class held in a variable needs no concatenation:
+
+```go
+tone := "text-slate-500"
+if active {
+	tone = "text-indigo-600 font-semibold"
+}
+Div(Class("flex items-center gap-2 rounded-lg px-3 py-1", tone))
+```
+
+### Classes that depend on state
+
+[`If`](https://pkg.go.dev/github.com/kuronosu/tela/h#If) takes props as well as nodes, so a class that depends on state is one
+more prop, without concatenating strings; [`IfElse`](https://pkg.go.dev/github.com/kuronosu/tela/h#IfElse) picks one of two:
+
+```go
+func Tab(label string, active bool) tela.Node {
+	return Button(Class("rounded-md px-3 py-1.5 text-sm"),
+		If(active, Class("bg-white shadow-sm")),
+		IfElse(active, Class("text-slate-900"), Class("text-slate-500 hover:text-slate-700")),
+		Text(label))
+}
+```
 
 ## Typed style props
 
@@ -53,6 +81,24 @@ func Meter(width float32, accent tela.Color) tela.Node {
 	)
 }
 ```
+
+A [`tela.StyleProp`](https://pkg.go.dev/github.com/kuronosu/tela#StyleProp) is also a child, so an element takes it
+directly and `If` takes it too: `Div(tela.Width(width), tela.Bg(accent),
+If(dim, tela.Opacity(0.5)))` is the same as the `Style(...)` form.
+[`tela.WH`](https://pkg.go.dev/github.com/kuronosu/tela#WH)`(w, h)` sets the width and the height, and
+[`tela.Box`](https://pkg.go.dev/github.com/kuronosu/tela#Box)`(x, y, w, h)` the left, top, width and height of a
+positioned element (a rectangle from `ElementRef.Bounds` fits it):
+
+```go
+Div(Class("absolute rounded-md ring-2 ring-indigo-500"), tela.Box(r.X, r.Y, r.Width, r.Height))
+```
+
+`WH` is not called `Size` because `tela.Size` is the type of animated sizes.
+
+For deferred props, [`h.Scale`](https://pkg.go.dev/github.com/kuronosu/tela/h#Scale)`(v, 36)` and
+[`tela.MapValue`](https://pkg.go.dev/github.com/kuronosu/tela#MapValue)`(v, f)` read a `Value` where the prop is
+evaluated, replacing the closure `func() float32 { return 36 * v.Get() }`:
+`Style(tela.HeightFn(Scale(open, 36)))`.
 
 The props, by area:
 
@@ -164,6 +210,7 @@ Variants combine (`dark:md:hover:bg-slate-700`); every part must hold.
 | Text fields | `read-only:` `placeholder-shown:` `invalid:` `placeholder:` (style the placeholder text) `selection:` (style the selected text) |
 | Ancestors and siblings | `group-hover:` and the other state variants after `group-`, on a descendant of an element with the class `group`; `peer-*` for the following siblings of an element with the class `peer` (named groups and peers are not supported) |
 | Environment | `dark:` `motion-reduce:` `motion-safe:` and the breakpoints `sm:` `md:` `lg:` `xl:` `2xl:` (by window width) |
+| Direction | `rtl:` `ltr:`: the element's direction, set with [`Dir`](https://pkg.go.dev/github.com/kuronosu/tela/h#Dir) on it or an ancestor (see [Right to left](#right-to-left)) |
 
 ```go
 func Row(name string) tela.Node {
@@ -215,8 +262,12 @@ stacking contexts and z-index of the component that renders them.
 unless the app chooses one with `ColorScheme` on the [`tela.App`](https://pkg.go.dev/github.com/kuronosu/tela#App)
 (`tela.Light`, `tela.Dark`; the zero value `tela.System` follows the system)
 or switches at run time with [`tela.SetColorScheme`](https://pkg.go.dev/github.com/kuronosu/tela#SetColorScheme)
-(safe from any goroutine). Write both looks with a class pair; the `dark:`
-class overrides the plain one when dark mode is on:
+(safe from any goroutine). The theme's semantic colors follow the scheme
+by themselves (`bg-card text-card-foreground border-border`, shadcn/ui's
+names), and [`h.Scheme`](https://pkg.go.dev/github.com/kuronosu/tela/h#Scheme)
+gives part of the window a scheme of its own; see [Theming](Theming). With
+palette colors, write both looks with a class pair; the `dark:` class
+overrides the plain one when dark mode is on:
 
 ```go
 func Panel() tela.Node {
@@ -284,6 +335,37 @@ func Gallery() tela.Node {
 	)
 }
 ```
+
+## Right to left
+
+`Dir("rtl")` on an element lays it and its subtree out right to left, like
+HTML's `dir` attribute: flex rows start at the right, grid column 1 is the
+rightmost, text aligns right, absolutely positioned boxes take their static
+position from the right and scroll containers scroll from the right. The
+logical classes follow the direction; the physical ones do not:
+
+| Logical (start is the right in `rtl`) | Physical (never mirrored) |
+|---|---|
+| `ms-*` `me-*` `ps-*` `pe-*` | `ml-*` `mr-*` `pl-*` `pr-*` |
+| `start-*` `end-*` `inset-s-*` `inset-e-*` | `left-*` `right-*` |
+| `border-s-*` `border-e-*` (widths and colors) | `border-l-*` `border-r-*` |
+| `rounded-s-*` `rounded-e-*` `rounded-ss-*` `rounded-se-*` `rounded-es-*` `rounded-ee-*` | `rounded-l-*` `rounded-tl-*` ... |
+| `text-start` `text-end` (and the default alignment) | `text-left` `text-right` |
+| `space-x-*` (margins on the inline end), `justify-start`, `justify-end`, `gap-*` | `translate-x-*`, `bg-linear-to-r`, `origin-left` |
+
+The block-direction classes `mbs-*` `mbe-*` `pbs-*` `pbe-*` `inset-bs-*`
+`inset-be-*` `border-bs-*` `border-be-*` are top and bottom. Use `rtl:` and
+`ltr:` for what has no logical class, such as turning an arrow:
+
+```go
+Button(Class("flex items-center gap-2"),
+	Div(Class("rtl:rotate-180"), Text("←")), // points back in both directions
+	Span(Text(t("back"))),
+)
+```
+
+With [`i18n`](Internationalization), the direction comes from the locale:
+`Dir(i18n.Dir(i18n.UseLocale()).String())`.
 
 ## See also
 

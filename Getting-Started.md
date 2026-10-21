@@ -21,7 +21,8 @@ go get github.com/kuronosu/tela@latest
 
 ## Write the app
 
-A Tela program is a tree of nodes built by function components. The elements
+A Tela program is a tree of nodes built by components: functions, like the one
+below, and structs with a `Build` method (next section). The elements
 (`Div`, `Button`, `Text`...) live in package `h`, which is meant to be
 dot-imported so markup reads like JSX; hooks, events and `Run` live in package
 `tela`.
@@ -50,20 +51,19 @@ func Counter() tela.Node {
 	)
 }
 
-// Preview lets `tela snapshot` and `tela inspect` render the screen.
+// Preview lets `tela snapshot` and `tela inspect` render the screen. It
+// returns what is mounted, and Counter has state, so it is wrapped in tela.C,
+// as in App.Root (a struct component needs no wrapper).
 func Preview() tela.Node { return tela.C(Counter) }
 
 func main() {
-	err := tela.Run(tela.App{
+	tela.Main(tela.App{
 		Title:     "Counter",
 		Width:     480,
 		Height:    320,
 		RootClass: "bg-slate-100",
-		Root:      Counter,
+		Root:      tela.C(Counter),
 	})
-	if err != nil {
-		panic(err)
-	}
 }
 ```
 
@@ -76,9 +76,47 @@ The pieces:
 - [`Class`](https://pkg.go.dev/github.com/kuronosu/tela/h#Class) takes [Tailwind v4](https://tailwindcss.com/docs) classes. Variants
   such as `hover:` and `active:` restyle the button under the pointer.
 - [`OnClick`](https://pkg.go.dev/github.com/kuronosu/tela/h#OnClick) receives a [`tela.MouseEvent`](https://pkg.go.dev/github.com/kuronosu/tela#MouseEvent) by value.
-- [`tela.App`](https://pkg.go.dev/github.com/kuronosu/tela#App) describes the window and [`tela.Run`](https://pkg.go.dev/github.com/kuronosu/tela#Run) opens it and runs the event loop
-  until it is closed. It returns an error when no display is available, and
-  panics when `Root` is nil.
+- [`tela.App`](https://pkg.go.dev/github.com/kuronosu/tela#App) describes the window and [`tela.Main`](https://pkg.go.dev/github.com/kuronosu/tela#Main) opens it and runs the event loop
+  until it is closed. When no display is available it prints the error and
+  exits with status 1 ([`tela.Run`](https://pkg.go.dev/github.com/kuronosu/tela#Run) returns the error instead). Both panic when
+  `Root` is nil.
+- `Preview` returns `tela.C(Counter)`, not `Counter()`: calling a component
+  with hooks directly would run its hooks inside `Preview`, and dev mode
+  stops you with the fix.
+
+## Components with props
+
+A component that takes props is a struct with a `Build` method. Its fields
+are the props, its children are a field of type `tela.Component`, and every
+value you put in a tree is a component of its own, with its own state:
+
+```go
+// Stat is a labeled number with a "details" toggle.
+type Stat struct {
+	Label    string
+	Value    int
+	Children tela.Component // shown when open; several nodes via Fragment
+}
+
+func (s Stat) Build() tela.Node {
+	open, setOpen := tela.UseState(false)
+	return Div(Class("rounded-xl bg-white p-4 shadow"),
+		P(Class("text-sm text-slate-500"), Text(s.Label)),
+		P(Class("text-3xl font-semibold"), Textf("%d", s.Value)),
+		Button(OnClick(func(tela.MouseEvent) { setOpen.Set(!open) }), Text("Details")),
+		If(open, s.Children))
+}
+
+func Dashboard() tela.Node {
+	return Div(Class("grid grid-cols-2 gap-4 p-6"),
+		Stat{Label: "Visitors", Value: 1284, Children: Text("+12% this week")},
+		Stat{Label: "Signups", Value: 87})
+}
+```
+
+`Build` has a value receiver. When `Dashboard` builds again and a `Stat`'s
+fields are equal to the previous ones, that `Stat` is not built again. See
+[Hooks](Hooks#components) for keys, skipping and function components.
 
 ## Run it
 
@@ -106,7 +144,8 @@ go run github.com/kuronosu/tela/cmd/tela inspect --size 480x320 .
 ```
 
 The commands render the package's `Preview` function (or a [`tela.Previews`](https://pkg.go.dev/github.com/kuronosu/tela#Previews)
-variable with several named screens). See [CLI](CLI).
+variable with several named screens, each started in the state you give it),
+in the window of its package-level `var App` when it has one. See [CLI](CLI).
 
 ## Test it
 
@@ -137,11 +176,26 @@ clock.
 
 ## Dev mode
 
-Set `TELA_DEV=1` while developing: Tela then reports mistakes it would
-otherwise let pass, with the fix: an unknown class (`unknown class
-"rounded-xxl"; did you mean "rounded-2xl"?`), a list without keys, a change in
-the order of hooks, and props that a [`tela.CP`](https://pkg.go.dev/github.com/kuronosu/tela#CP) component cannot compare.
-`telatest.Dev()` turns it on in a test and makes every message fail the test.
+While you develop, Tela reports the mistakes that compile, with the fix. Dev
+mode is on in every development build (`go run .`, `go build` in a source
+checkout) and in every `telatest` test, and off in release builds (built with
+`-trimpath`, or installed with `go install pkg@version`).
+[`App.Dev`](https://pkg.go.dev/github.com/kuronosu/tela#App) overrides that, and `TELA_DEV=1` or `TELA_DEV=0` overrides both.
+
+- An unknown class is printed with the closest one (`unknown class
+  "rounded-xxl"; did you mean "rounded-2xl"?`); in a test it fails the test.
+- An unknown role, input type or easing, a change in the order of hooks, a
+  hook called outside its component (`Counter()` where `tela.C(Counter)`
+  belongs, `Stat{}.Build()` where `Stat{}` belongs), a pointer given as a
+  component (`&Stat{}`) and a prop in a field of type `tela.Component` panic
+  with the fix.
+- Likely mistakes are warnings, printed once per call site (test log lines in
+  `telatest`): a list without keys, `UseEffect(f, nil)` (use `tela.Once` or `UseMount`), props
+  that a [`tela.CP`](https://pkg.go.dev/github.com/kuronosu/tela#CP) component cannot compare, a `Value.Get` that misses queued
+  changes (use `Latest`), a context without a Provider whose default would
+  panic, a `Label` that labels nothing.
+
+`telatest.NoDev()` tests what a release build does.
 
 ## Next steps
 

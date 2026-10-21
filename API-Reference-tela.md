@@ -13,56 +13,64 @@ This page is generated from the doc comments of the package; the same text is on
 - [Overview](#overview)
 - [Constants](#constants)
 - [Variables](#variables)
-- [Functions](#functions): [`Animate`](#func-animate) · [`Assets`](#func-assets) · [`BackgroundGradient`](#func-backgroundgradient) · [`Bg`](#func-bg) · [`BgFn`](#func-bgfn) · [`BgImage`](#func-bgimage) · [`BorderColor`](#func-bordercolor) · [`BorderWidth`](#func-borderwidth) · [`Bottom`](#func-bottom) · [`Bounce`](#func-bounce) · [`BoxShadow`](#func-boxshadow) · [`C`](#func-c) · [`CP`](#func-cp) · [`CreateContext`](#func-createcontext) · [`Damping`](#func-damping) · [`Duration`](#func-duration) · [`Ease`](#func-ease) · [`FontSize`](#func-fontsize) · [`FontWeight`](#func-fontweight) · [`Gap`](#func-gap) · [`Height`](#func-height) · [`HeightFn`](#func-heightfn) · [`Hex`](#func-hex) · [`Left`](#func-left) · [`LinearGradient`](#func-lineargradient) · [`Margin`](#func-margin) · [`MaxHeight`](#func-maxheight) · [`MaxWidth`](#func-maxwidth) · [`Memo`](#func-memo) · [`MinHeight`](#func-minheight) · [`MinWidth`](#func-minwidth) · [`OKLCH`](#func-oklch) · [`OnDone`](#func-ondone) · [`Opacity`](#func-opacity) · [`OpacityFn`](#func-opacityfn) · [`Padding`](#func-padding) · [`PaddingXY`](#func-paddingxy) · [`Post`](#func-post) · [`RGB`](#func-rgb) · [`RGBA`](#func-rgba) · [`Radius`](#func-radius) · [`Right`](#func-right) · [`Rotate`](#func-rotate) · [`Run`](#func-run) · [`Scale`](#func-scale) · [`SetColorScheme`](#func-setcolorscheme) · [`Spring`](#func-spring) · [`Stiffness`](#func-stiffness) · [`Stop`](#func-stop) · [`StopAt`](#func-stopat) · [`TextColor`](#func-textcolor) · [`TextColorFn`](#func-textcolorfn) · [`Top`](#func-top) · [`Translate`](#func-translate) · [`TranslateFn`](#func-translatefn) · [`UseBounds`](#func-usebounds) · [`UseCallback`](#func-usecallback) · [`UseColorScheme`](#func-usecolorscheme) · [`UseContext`](#func-usecontext) · [`UseEffect`](#func-useeffect) · [`UseElementRef`](#func-useelementref) · [`UseId`](#func-useid) · [`UseLayoutEffect`](#func-uselayouteffect) · [`UseMemo`](#func-usememo) · [`UsePresence`](#func-usepresence) · [`UseReducedMotion`](#func-usereducedmotion) · [`UseReducer`](#func-usereducer) · [`UseRef`](#func-useref) · [`UseScroll`](#func-usescroll) · [`UseSpring`](#func-usespring) · [`UseState`](#func-usestate) · [`UseStateSet`](#func-usestateset) · [`UseStateUpdate`](#func-usestateupdate) · [`UseTween`](#func-usetween) · [`UseValue`](#func-usevalue) · [`Velocity`](#func-velocity) · [`Width`](#func-width) · [`WidthFn`](#func-widthfn) · [`WithKey`](#func-withkey) · [`ZIndex`](#func-zindex)
+- [Functions](#functions): [`Animate`](#func-animate) · [`Assets`](#func-assets) · [`BackgroundGradient`](#func-backgroundgradient) · [`Bg`](#func-bg) · [`BgFn`](#func-bgfn) · [`BgImage`](#func-bgimage) · [`BorderColor`](#func-bordercolor) · [`BorderWidth`](#func-borderwidth) · [`Bottom`](#func-bottom) · [`Bounce`](#func-bounce) · [`Box`](#func-box) · [`BoxShadow`](#func-boxshadow) · [`C`](#func-c) · [`CP`](#func-cp) · [`CreateContext`](#func-createcontext) · [`CubicBezier`](#func-cubicbezier) · [`Damping`](#func-damping) · [`DefaultTheme`](#func-defaulttheme) · [`Duration`](#func-duration) · [`Ease`](#func-ease) · [`FontSize`](#func-fontsize) · [`FontWeight`](#func-fontweight) · [`Gap`](#func-gap) · [`Height`](#func-height) · [`HeightFn`](#func-heightfn) · [`Hex`](#func-hex) · [`Initial`](#func-initial) · [`Left`](#func-left) · [`LinearGradient`](#func-lineargradient) · [`Main`](#func-main) · [`MapValue`](#func-mapvalue) · [`Margin`](#func-margin) · [`MaxHeight`](#func-maxheight) · [`MaxWidth`](#func-maxwidth) · [`Memo`](#func-memo) · [`MinHeight`](#func-minheight) · [`MinWidth`](#func-minwidth) · [`OKLCH`](#func-oklch) · [`OnDone`](#func-ondone) · [`Opacity`](#func-opacity) · [`OpacityFn`](#func-opacityfn) · [`Padding`](#func-padding) · [`PaddingXY`](#func-paddingxy) · [`Post`](#func-post) · [`RGB`](#func-rgb) · [`RGBA`](#func-rgba) · [`Radius`](#func-radius) · [`Right`](#func-right) · [`Rotate`](#func-rotate) · [`Run`](#func-run) · [`Scale`](#func-scale) · [`SetColorScheme`](#func-setcolorscheme) · [`SetTheme`](#func-settheme) · [`Spring`](#func-spring) · [`Stiffness`](#func-stiffness) · [`Stop`](#func-stop) · [`StopAt`](#func-stopat) · [`TextColor`](#func-textcolor) · [`TextColorFn`](#func-textcolorfn) · [`Toggle`](#func-toggle) · [`Top`](#func-top) · [`Translate`](#func-translate) · [`TranslateFn`](#func-translatefn) · [`UseBounds`](#func-usebounds) · [`UseCallback`](#func-usecallback) · [`UseColorScheme`](#func-usecolorscheme) · [`UseContext`](#func-usecontext) · [`UseEffect`](#func-useeffect) · [`UseEffectDo`](#func-useeffectdo) · [`UseElementRef`](#func-useelementref) · [`UseGo`](#func-usego) · [`UseID`](#func-useid) · [`UseId`](#func-useid-deprecated) · [`UseInterval`](#func-useinterval) · [`UseLayoutEffect`](#func-uselayouteffect) · [`UseMemo`](#func-usememo) · [`UseMount`](#func-usemount) · [`UseOnce`](#func-useonce) · [`UsePresence`](#func-usepresence) · [`UsePresenceTween`](#func-usepresencetween) · [`UseReducedMotion`](#func-usereducedmotion) · [`UseReducer`](#func-usereducer) · [`UseRef`](#func-useref) · [`UseScroll`](#func-usescroll) · [`UseSpring`](#func-usespring) · [`UseState`](#func-usestate) · [`UseStateSet`](#func-usestateset) · [`UseStateUpdate`](#func-usestateupdate) · [`UseTheme`](#func-usetheme) · [`UseTween`](#func-usetween) · [`UseUpdateEffect`](#func-useupdateeffect) · [`UseValue`](#func-usevalue) · [`Velocity`](#func-velocity) · [`WH`](#func-wh) · [`Width`](#func-width) · [`WidthFn`](#func-widthfn) · [`WithKey`](#func-withkey) · [`ZIndex`](#func-zindex)
 - [Types](#types)
   - [`type Animatable`](#type-animatable)
-  - [`type AnimationOption`](#type-animationoption): [`Bounce`](#func-bounce) · [`Damping`](#func-damping) · [`Duration`](#func-duration) · [`Ease`](#func-ease) · [`OnDone`](#func-ondone) · [`Spring`](#func-spring) · [`Stiffness`](#func-stiffness) · [`Velocity`](#func-velocity)
+  - [`type AnimationOption`](#type-animationoption): [`Bounce`](#func-bounce) · [`Damping`](#func-damping) · [`Duration`](#func-duration) · [`Ease`](#func-ease) · [`Initial`](#func-initial) · [`OnDone`](#func-ondone) · [`Spring`](#func-spring) · [`Stiffness`](#func-stiffness) · [`Velocity`](#func-velocity)
   - [`type App`](#type-app)
-  - [`type Callback`](#type-callback): [`UseCallback`](#func-usecallback) · [`Fn`](#func-callback-fn)
+  - [`type Callback`](#type-callback): [`UseCallback`](#func-usecallback) · [`Fn`](#func-callback-fn) · [`IsZero`](#func-callback-iszero)
   - [`type ChangeEvent`](#type-changeevent): [`DefaultPrevented`](#func-changeevent-defaultprevented) · [`PreventDefault`](#func-changeevent-preventdefault) · [`StopPropagation`](#func-changeevent-stoppropagation)
   - [`type Child`](#type-child)
   - [`type Code`](#type-code)
   - [`type Color`](#type-color): [`Hex`](#func-hex) · [`OKLCH`](#func-oklch) · [`RGB`](#func-rgb) · [`RGBA`](#func-rgba) · [`Clamp`](#func-color-clamp) · [`IsFinite`](#func-color-isfinite) · [`IsOpaque`](#func-color-isopaque) · [`MulAlpha`](#func-color-mulalpha) · [`NRGBA8`](#func-color-nrgba8) · [`Premul8`](#func-color-premul8) · [`Premultiplied`](#func-color-premultiplied) · [`String`](#func-color-string) · [`ToOKLCH`](#func-color-tooklch) · [`ToOklab`](#func-color-tooklab) · [`WithAlpha`](#func-color-withalpha)
   - [`type ColorScheme`](#type-colorscheme): [`UseColorScheme`](#func-usecolorscheme) · [`String`](#func-colorscheme-string)
+  - [`type Component`](#type-component)
   - [`type CompositionEvent`](#type-compositionevent): [`DefaultPrevented`](#func-compositionevent-defaultprevented) · [`PreventDefault`](#func-compositionevent-preventdefault) · [`StopPropagation`](#func-compositionevent-stoppropagation)
   - [`type Context`](#type-context): [`CreateContext`](#func-createcontext) · [`Provider`](#func-context-provider)
   - [`type Dispatcher`](#type-dispatcher): [`UseReducer`](#func-usereducer) · [`Dispatch`](#func-dispatcher-dispatch)
   - [`type DragEvent`](#type-dragevent): [`DefaultPrevented`](#func-dragevent-defaultprevented) · [`PreventDefault`](#func-dragevent-preventdefault) · [`StopPropagation`](#func-dragevent-stoppropagation)
+  - [`type Easing`](#type-easing): [`CubicBezier`](#func-cubicbezier)
   - [`type ElementRef`](#type-elementref): [`UseElementRef`](#func-useelementref) · [`Blur`](#func-elementref-blur) · [`Bounds`](#func-elementref-bounds) · [`Focus`](#func-elementref-focus) · [`Focused`](#func-elementref-focused) · [`ScrollBy`](#func-elementref-scrollby) · [`ScrollIntoView`](#func-elementref-scrollintoview) · [`ScrollOffset`](#func-elementref-scrolloffset) · [`ScrollTo`](#func-elementref-scrollto) · [`ScrollToIndex`](#func-elementref-scrolltoindex) · [`Select`](#func-elementref-select) · [`SelectionRange`](#func-elementref-selectionrange) · [`SetSelectionRange`](#func-elementref-setselectionrange) · [`Value`](#func-elementref-value)
   - [`type FocusEvent`](#type-focusevent): [`DefaultPrevented`](#func-focusevent-defaultprevented) · [`PreventDefault`](#func-focusevent-preventdefault) · [`StopPropagation`](#func-focusevent-stoppropagation)
   - [`type Gradient`](#type-gradient): [`LinearGradient`](#func-lineargradient) · [`Paint`](#func-gradient-paint)
   - [`type GradientStop`](#type-gradientstop): [`Stop`](#func-stop) · [`StopAt`](#func-stopat)
   - [`type InputEvent`](#type-inputevent): [`DefaultPrevented`](#func-inputevent-defaultprevented) · [`PreventDefault`](#func-inputevent-preventdefault) · [`StopPropagation`](#func-inputevent-stoppropagation)
   - [`type Key`](#type-key)
+  - [`type KeyCode`](#type-keycode)
   - [`type KeyLocation`](#type-keylocation): [`String`](#func-keylocation-string)
+  - [`type KeyName`](#type-keyname)
   - [`type KeyboardEvent`](#type-keyboardevent): [`DefaultPrevented`](#func-keyboardevent-defaultprevented) · [`PreventDefault`](#func-keyboardevent-preventdefault) · [`StopPropagation`](#func-keyboardevent-stoppropagation)
   - [`type MouseButton`](#type-mousebutton): [`String`](#func-mousebutton-string)
   - [`type MouseButtons`](#type-mousebuttons): [`Has`](#func-mousebuttons-has)
   - [`type MouseEvent`](#type-mouseevent): [`DefaultPrevented`](#func-mouseevent-defaultprevented) · [`PreventDefault`](#func-mouseevent-preventdefault) · [`StopPropagation`](#func-mouseevent-stoppropagation)
-  - [`type Node`](#type-node): [`C`](#func-c) · [`CP`](#func-cp) · [`Memo`](#func-memo) · [`WithKey`](#func-withkey) · [`IsZero`](#func-node-iszero) · [`Key`](#func-node-key) · [`String`](#func-node-string)
+  - [`type Node`](#type-node): [`C`](#func-c) · [`CP`](#func-cp) · [`Memo`](#func-memo) · [`WithKey`](#func-withkey) · [`Build`](#func-node-build) · [`IsZero`](#func-node-iszero) · [`Key`](#func-node-key) · [`String`](#func-node-string)
   - [`type Point`](#type-point)
   - [`type PointerEvent`](#type-pointerevent): [`DefaultPrevented`](#func-pointerevent-defaultprevented) · [`PreventDefault`](#func-pointerevent-preventdefault) · [`StopPropagation`](#func-pointerevent-stoppropagation)
   - [`type PointerKind`](#type-pointerkind): [`String`](#func-pointerkind-string)
+  - [`type Preview`](#type-preview): [`Build`](#func-preview-build)
   - [`type Previews`](#type-previews): [`Names`](#func-previews-names)
-  - [`type Prop`](#type-prop)
+  - [`type Prop`](#type-prop): [`Build`](#func-prop-build)
   - [`type Rect`](#type-rect): [`Bottom`](#func-rect-bottom) · [`Contains`](#func-rect-contains) · [`Right`](#func-rect-right)
   - [`type Ref`](#type-ref): [`UseRef`](#func-useref)
+  - [`type SchemeColor`](#type-schemecolor)
   - [`type ScrollAlign`](#type-scrollalign): [`String`](#func-scrollalign-string)
   - [`type ScrollEvent`](#type-scrollevent): [`DefaultPrevented`](#func-scrollevent-defaultprevented) · [`PreventDefault`](#func-scrollevent-preventdefault) · [`StopPropagation`](#func-scrollevent-stoppropagation)
   - [`type SelectEvent`](#type-selectevent): [`DefaultPrevented`](#func-selectevent-defaultprevented) · [`PreventDefault`](#func-selectevent-preventdefault) · [`StopPropagation`](#func-selectevent-stoppropagation)
-  - [`type Setter`](#type-setter): [`UseState`](#func-usestate) · [`Set`](#func-setter-set) · [`Update`](#func-setter-update)
+  - [`type Setter`](#type-setter): [`UseState`](#func-usestate) · [`IsZero`](#func-setter-iszero) · [`Set`](#func-setter-set) · [`Update`](#func-setter-update)
   - [`type Shadow`](#type-shadow)
   - [`type Size`](#type-size)
-  - [`type StyleProp`](#type-styleprop): [`BackgroundGradient`](#func-backgroundgradient) · [`Bg`](#func-bg) · [`BgFn`](#func-bgfn) · [`BgImage`](#func-bgimage) · [`BorderColor`](#func-bordercolor) · [`BorderWidth`](#func-borderwidth) · [`Bottom`](#func-bottom) · [`BoxShadow`](#func-boxshadow) · [`FontSize`](#func-fontsize) · [`FontWeight`](#func-fontweight) · [`Gap`](#func-gap) · [`Height`](#func-height) · [`HeightFn`](#func-heightfn) · [`Left`](#func-left) · [`Margin`](#func-margin) · [`MaxHeight`](#func-maxheight) · [`MaxWidth`](#func-maxwidth) · [`MinHeight`](#func-minheight) · [`MinWidth`](#func-minwidth) · [`Opacity`](#func-opacity) · [`OpacityFn`](#func-opacityfn) · [`Padding`](#func-padding) · [`PaddingXY`](#func-paddingxy) · [`Radius`](#func-radius) · [`Right`](#func-right) · [`Rotate`](#func-rotate) · [`Scale`](#func-scale) · [`TextColor`](#func-textcolor) · [`TextColorFn`](#func-textcolorfn) · [`Top`](#func-top) · [`Translate`](#func-translate) · [`TranslateFn`](#func-translatefn) · [`Width`](#func-width) · [`WidthFn`](#func-widthfn) · [`ZIndex`](#func-zindex) · [`IsZero`](#func-styleprop-iszero) · [`Phase`](#func-styleprop-phase)
+  - [`type StyleProp`](#type-styleprop): [`BackgroundGradient`](#func-backgroundgradient) · [`Bg`](#func-bg) · [`BgFn`](#func-bgfn) · [`BgImage`](#func-bgimage) · [`BorderColor`](#func-bordercolor) · [`BorderWidth`](#func-borderwidth) · [`Bottom`](#func-bottom) · [`Box`](#func-box) · [`BoxShadow`](#func-boxshadow) · [`FontSize`](#func-fontsize) · [`FontWeight`](#func-fontweight) · [`Gap`](#func-gap) · [`Height`](#func-height) · [`HeightFn`](#func-heightfn) · [`Left`](#func-left) · [`Margin`](#func-margin) · [`MaxHeight`](#func-maxheight) · [`MaxWidth`](#func-maxwidth) · [`MinHeight`](#func-minheight) · [`MinWidth`](#func-minwidth) · [`Opacity`](#func-opacity) · [`OpacityFn`](#func-opacityfn) · [`Padding`](#func-padding) · [`PaddingXY`](#func-paddingxy) · [`Radius`](#func-radius) · [`Right`](#func-right) · [`Rotate`](#func-rotate) · [`Scale`](#func-scale) · [`TextColor`](#func-textcolor) · [`TextColorFn`](#func-textcolorfn) · [`Top`](#func-top) · [`Translate`](#func-translate) · [`TranslateFn`](#func-translatefn) · [`WH`](#func-wh) · [`Width`](#func-width) · [`WidthFn`](#func-widthfn) · [`ZIndex`](#func-zindex) · [`Build`](#func-styleprop-build) · [`Ops`](#func-styleprop-ops)
   - [`type SubmitEvent`](#type-submitevent): [`DefaultPrevented`](#func-submitevent-defaultprevented) · [`PreventDefault`](#func-submitevent-preventdefault) · [`StopPropagation`](#func-submitevent-stoppropagation)
-  - [`type Value`](#type-value): [`UseBounds`](#func-usebounds) · [`UseScroll`](#func-usescroll) · [`UseSpring`](#func-usespring) · [`UseTween`](#func-usetween) · [`UseValue`](#func-usevalue) · [`Get`](#func-value-get) · [`Latest`](#func-value-latest) · [`Set`](#func-value-set) · [`Update`](#func-value-update)
+  - [`type Theme`](#type-theme): [`DefaultTheme`](#func-defaulttheme)
+  - [`type ThemeValues`](#type-themevalues): [`UseTheme`](#func-usetheme) · [`Color`](#func-themevalues-color) · [`FontMono`](#func-themevalues-fontmono) · [`FontSans`](#func-themevalues-fontsans) · [`Lookup`](#func-themevalues-lookup) · [`Radius`](#func-themevalues-radius) · [`Scheme`](#func-themevalues-scheme) · [`Tokens`](#func-themevalues-tokens)
+  - [`type Value`](#type-value): [`UseBounds`](#func-usebounds) · [`UsePresenceTween`](#func-usepresencetween) · [`UseScroll`](#func-usescroll) · [`UseSpring`](#func-usespring) · [`UseTween`](#func-usetween) · [`UseValue`](#func-usevalue) · [`Get`](#func-value-get) · [`Latest`](#func-value-latest) · [`Set`](#func-value-set) · [`Update`](#func-value-update)
   - [`type WheelEvent`](#type-wheelevent): [`DefaultPrevented`](#func-wheelevent-defaultprevented) · [`PreventDefault`](#func-wheelevent-preventdefault) · [`StopPropagation`](#func-wheelevent-stoppropagation)
 
 ## Overview
 
 Package tela is the public API of Tela, a desktop UI framework written in pure Go: no cgo, no webview, a React-like component model and Tailwind CSS styling.
 
-A UI is a tree of [`Node`](#type-node) values built by function components. Elements (Div, Button, Text...) live in the companion package h, designed to be dot-imported; this package holds the application ([`App`](#type-app), [`Run`](#func-run)), hooks and component boundaries ([`UseState`](#func-usestate), [`C`](#func-c), [`CP`](#func-cp)...), events ([`MouseEvent`](#type-mouseevent), [`PointerEvent`](#type-pointerevent), [`DragEvent`](#type-dragevent), [`KeyboardEvent`](#type-keyboardevent) with the [`Key`](#type-key) and [`Code`](#type-code) constants, [`FocusEvent`](#type-focusevent), and the [`ChangeEvent`](#type-changeevent), [`InputEvent`](#type-inputevent), [`CompositionEvent`](#type-compositionevent), [`SelectEvent`](#type-selectevent) and [`SubmitEvent`](#type-submitevent) of text fields and forms), [`ElementRef`](#type-elementref), the typed style props for h.Style, colors, and the [`Previews`](#type-previews) that `tela snapshot` and `tela inspect` render.
+A UI is a tree of [`Node`](#type-node) values built by components: struct values with a Build method ([`Component`](#type-component)) and functions. Elements (Div, Button, Text...) live in the companion package h, designed to be dot-imported; this package holds the application ([`App`](#type-app), [`Main`](#func-main), [`Run`](#func-run)), hooks and component boundaries ([`Component`](#type-component), [`UseState`](#func-usestate), [`C`](#func-c), [`CP`](#func-cp)...), events ([`MouseEvent`](#type-mouseevent), [`PointerEvent`](#type-pointerevent), [`DragEvent`](#type-dragevent), [`KeyboardEvent`](#type-keyboardevent) with the [`KeyName`](#type-keyname) and [`KeyCode`](#type-keycode) constants, [`FocusEvent`](#type-focusevent), and the [`ChangeEvent`](#type-changeevent), [`InputEvent`](#type-inputevent), [`CompositionEvent`](#type-compositionevent), [`SelectEvent`](#type-selectevent) and [`SubmitEvent`](#type-submitevent) of text fields and forms), [`ElementRef`](#type-elementref), the typed style props for h.Style, colors, and the [`Previews`](#type-previews) that `tela snapshot` and `tela inspect` render.
 
 ```go
 import (
@@ -81,37 +89,77 @@ func Counter() tela.Node {
 }
 
 func main() {
-    tela.Run(tela.App{Title: "Demo", Width: 800, Height: 600, Root: Counter})
+    tela.Main(tela.App{Title: "Demo", Width: 800, Height: 600, Root: tela.C(Counter)})
 }
 ```
 
+[`Main`](#func-main) runs the app and, if no window can be opened, prints the error and exits with status 1; [`Run`](#func-run) returns the error instead.
+
 ### Styling
 
-Static styling uses Tailwind v4 classes (h.Class). Dynamic values go through typed props, which apply after the classes:
+Static styling uses Tailwind v4 classes (h.Class). A class that depends on state goes in h.If, which takes props as well as nodes, and dynamic values go through typed props, which apply after the classes:
 
 ```go
-Div(Class("rounded-xl p-4"), Style(tela.Width(w), tela.Bg(tela.Hex("#1e1e2e"))))
+Div(Class("rounded-xl p-4"), If(selected, Class("ring-2 ring-indigo-500")),
+    Style(tela.Width(w), tela.Bg(tela.Hex("#1e1e2e"))))
 ```
 
-Values that change every frame (a drag position, a progress bar) can be deferred to a later phase with [`TranslateFn`](#func-translatefn), [`OpacityFn`](#func-opacityfn), [`WidthFn`](#func-widthfn) and [`HeightFn`](#func-heightfn): a [`UseValue`](#func-usevalue) read inside them redoes only that element's layout or paint when it changes. Colors are extended sRGB; see [`Color`](#type-color).
+h.Class takes several strings and joins them with a space, and a [`StyleProp`](#type-styleprop) is also a child, so Div(Class("p-4", tone), tela.Width(w)) needs neither concatenation nor Style; [`WH`](#func-wh) and [`Box`](#func-box) set several at once.
+
+Values that change every frame (a drag position, a progress bar) can be deferred to a later phase with [`TranslateFn`](#func-translatefn), [`OpacityFn`](#func-opacityfn), [`WidthFn`](#func-widthfn) and [`HeightFn`](#func-heightfn): a [`UseValue`](#func-usevalue) read inside them redoes only that element's layout or paint when it changes ([`MapValue`](#func-mapvalue) and h.Scale compute from one). Colors are extended sRGB; see [`Color`](#type-color).
 
 ### Components
 
-A component is a function returning a [`Node`](#type-node). Wrapped in [`C`](#func-c) (no props) or [`CP`](#func-cp) (comparable props), it becomes a component boundary: an element with its own hook state, rebuilt on its own when that state changes. [`CP`](#func-cp) skips the build when its props are == to the previous ones and nothing it reads changed (automatic skipping, as in Jetpack Compose); [`Memo`](#func-memo) does the same with a comparison function. Calling a component function directly runs it inside the caller, as a custom hook.
+A component is a struct whose Build method returns a [`Node`](#type-node): its fields are its props, and children are an ordinary field of type [`Component`](#type-component) (several of them through h.Fragment). Every component value given to an element is a component boundary: an element with its own hook state, rebuilt on its own when that state changes, and skipped when its parent builds again with an equal value and nothing it reads changed (automatic skipping, as in Jetpack Compose).
 
 ```go
-Div(tela.C(Header), tela.CP(Card, CardProps{Title: "Inbox"}))
+type Card struct {
+    Title    string
+    OnOpen   tela.Callback[func()]
+    Children tela.Component
+}
+
+func (c Card) Build() tela.Node {
+    n, setN := tela.UseState(0)
+    return Div(Class("rounded-xl border p-4"),
+        H2(Text(c.Title)),
+        Button(OnClick(func(tela.MouseEvent) { setN.Set(n + 1) }), Textf("Opened %d times", n)),
+        c.Children)
+}
+
+Div(Card{Title: "Inbox", Children: Fragment(Text("a"), Span(Text("b")))})
 ```
+
+Build has a value receiver. The identity of a component among its siblings is its type and its key ([`WithKey`](#func-withkey)), and the comparison that skips its build never panics: see [`Component`](#type-component).
+
+A function returning a [`Node`](#type-node) is a component too when it is wrapped in [`C`](#func-c) (no props) or [`CP`](#func-cp) (comparable props); [`CP`](#func-cp) skips like a struct component, and [`Memo`](#func-memo) does the same with a comparison function.
+
+```go
+Div(tela.C(Header), tela.CP(Badge, BadgeProps{Count: 3}))
+```
+
+Calling Build, or a component function, directly runs it inside the caller, whose hook slots its hooks would take: in dev mode a hook called from a function that is neither the component being built (its Build, its function, or a function literal inside them) nor a custom hook panics with the fix. A custom hook is a function named UseXxx or useXxx that calls hooks for the component that calls it; a struct of [`Value`](#type-value) pointers is a good thing for one to return, since it is stable and comparable:
+
+```go
+type Drag struct{ X, Y *tela.Value[float32] }
+
+func UseDrag() Drag {
+    return Drag{X: tela.UseValue(float32(0)), Y: tela.UseValue(float32(0))}
+}
+```
+
+A plain function without hooks (a wrapper that styles its children) needs no boundary; h.Fragment(children...) passes the children it receives through.
 
 ### Hooks
 
 Hooks keep state and run code across builds, with React's names and semantics:
 
 - [`UseState`](#func-usestate) (and [`UseStateSet`](#func-usestateset), [`UseStateUpdate`](#func-usestateupdate)) and [`UseReducer`](#func-usereducer) hold state; their [`Setter`](#type-setter) and [`Dispatcher`](#type-dispatcher) are comparable, stable and safe from any goroutine.
-- [`UseEffect`](#func-useeffect) runs code after the frame is presented and [`UseLayoutEffect`](#func-uselayouteffect) after layout, with cleanups; UseEffect(f, nil) runs only on mount.
-- [`UseMemo`](#func-usememo) caches a computation; [`UseCallback`](#func-usecallback) gives a stable [`Callback`](#type-callback) that always calls the latest function; [`UseRef`](#func-useref) keeps a mutable box.
+- [`UseEffect`](#func-useeffect) runs code after the frame is presented and [`UseLayoutEffect`](#func-uselayouteffect) after layout, with cleanups, when their dependencies change; [`UseMount`](#func-usemount) runs once, on mount (with its cleanup on unmount), [`UseEffectDo`](#func-useeffectdo) has no cleanup and [`UseUpdateEffect`](#func-useupdateeffect) skips the first build.
+- [`UseInterval`](#func-useinterval) calls a function every period on the UI thread, and [`UseGo`](#func-usego) runs a function on its own goroutine with a context that is cancelled when its dependencies change or the component unmounts.
+- [`UseMemo`](#func-usememo) caches a computation and [`UseOnce`](#func-useonce) computes a value once; [`UseCallback`](#func-usecallback) gives a stable [`Callback`](#type-callback) that always calls the latest function; [`UseRef`](#func-useref) keeps a mutable box.
 - [`CreateContext`](#func-createcontext) and [`UseContext`](#func-usecontext) pass values down the tree.
-- [`UseId`](#func-useid) gives a stable unique ID.
+- [`UseID`](#func-useid) gives a stable unique ID.
 - [`UseElementRef`](#func-useelementref) gives an [`ElementRef`](#type-elementref) to attach with h.Ref, to focus or scroll an element from handlers and effects.
 - [`UseValue`](#func-usevalue) holds an observable [`Value`](#type-value) for what changes every frame: read in the component's body, a change builds it again; read inside a deferred style closure, a change only lays out or repaints that element.
 - [`UseScroll`](#func-usescroll) gives Values that follow an element's scroll offsets, for effects tied to scrolling that repaint without rebuilding.
@@ -139,13 +187,21 @@ Text can be deferred the same way with h.TextFn: a Value read inside it lays out
 A Value moved from a handler or a goroutine repaints only the element whose closure reads it:
 
 ```go
-pos := tela.UseValue(0.0)
+pos := tela.UseValue(float32(0)) // UseValue(0.0) would hold a float64
 Div(Class("size-8 rounded-full bg-indigo-500"),
-    Style(tela.TranslateFn(func() (x, y float32) { return float32(pos.Get()), 0 })))
+    Style(tela.TranslateFn(func() (x, y float32) { return pos.Get(), 0 })))
 // later, from anywhere: pos.Set(120)
 ```
 
-Hooks follow React's rules: call them at the top level of a component function, in the same order on every build, never inside conditions or loops. A hook called outside a component build panics with an explanation; in dev mode (TELA_DEV=1) a change of the hook order panics with both call sites. Everything runs on the UI thread except the Setter, Dispatcher and Value methods and [`Post`](#func-post), which are safe from any goroutine.
+Hooks follow React's rules: call them at the top level of a component's Build or function, in the same order on every build, never inside conditions or loops. A hook called outside a component build panics with an explanation (a component called where a node is expected is told to use [`C`](#func-c), or to pass the struct value); in dev mode a change of the hook order panics with both call sites. Everything runs on the UI thread except the Setter, Dispatcher and Value methods and [`Post`](#func-post), which are safe from any goroutine.
+
+### Dev mode
+
+Dev mode reports the mistakes that compile. It is on unless the program is a release build (built with -trimpath, or installed with go install pkg@version; go run and go build in a source checkout are development builds); [`App`](#type-app).Dev overrides that, and TELA_DEV=1 or TELA_DEV=0 overrides both. telatest runs in dev mode unless telatest.NoDev says otherwise. In dev mode:
+
+- unknown classes are printed on standard error with the closest class (in telatest they fail the test);
+- unknown roles, input types and easings, hook-order changes, hooks called outside their component, a pointer given as a [`Component`](#type-component) and a [`Prop`](#type-prop) in a field of type Component panic with the fix;
+- likely mistakes are printed as warnings, once per call site: lists without keys or with duplicate keys, UseEffect(f, nil) (deprecated: use [`Once`](#variables) or [`UseMount`](#func-usemount)), dependencies that cannot be compared, a [`Value`](#type-value) read with Get in a handler while changes are queued (use Latest), a context read without a Provider whose default is not safe to use, and an h.Label that labels no field.
 
 ### Text fields and forms
 
@@ -153,11 +209,11 @@ h.Input and h.Textarea are editable text fields with the editing, selection, cli
 
 ### Snapshots and inspection
 
-A package that defines `func Preview() tela.Node`, or a [`Previews`](#type-previews) variable, can be rendered headlessly with `tela snapshot`, and `tela inspect` prints its semantics tree as a Playwright aria snapshot (roles, names and states set by the h.Role and h.Aria... props or implied by the elements) or, with --layout, its layout tree. See the documentation of cmd/tela.
+A package that defines `func Preview() tela.Node` (or tela.Component), or a [`Previews`](#type-previews) variable of [`Preview`](#type-preview) values, can be rendered headlessly with `tela snapshot`, and `tela inspect` prints its semantics tree as a Playwright aria snapshot (roles, names and states set by the h.Role and h.Aria... props or implied by the elements) or, with --layout, its layout tree. A package-level `var App = tela.App{...}` gives both the window's size, root class, color scheme, theme and class aliases, so the image matches the window; telatest.MountApp mounts the same App in a test. See the documentation of cmd/tela.
 
 ### Stability
 
-[`Node`](#type-node), [`Child`](#type-child), [`Prop`](#type-prop), [`StyleProp`](#type-styleprop), [`Color`](#type-color), [`Shadow`](#type-shadow), [`Gradient`](#type-gradient), [`GradientStop`](#type-gradientstop), [`Setter`](#type-setter), [`Dispatcher`](#type-dispatcher), [`Callback`](#type-callback), [`Ref`](#type-ref), [`Context`](#type-context), [`Value`](#type-value), [`ElementRef`](#type-elementref), [`Rect`](#type-rect), [`ScrollAlign`](#type-scrollalign), [`MouseEvent`](#type-mouseevent), [`PointerEvent`](#type-pointerevent), [`DragEvent`](#type-dragevent), [`KeyboardEvent`](#type-keyboardevent), [`FocusEvent`](#type-focusevent), [`WheelEvent`](#type-wheelevent), [`ScrollEvent`](#type-scrollevent), [`InputEvent`](#type-inputevent), [`ChangeEvent`](#type-changeevent), [`CompositionEvent`](#type-compositionevent), [`SelectEvent`](#type-selectevent), [`SubmitEvent`](#type-submitevent), [`Key`](#type-key), [`Code`](#type-code), [`KeyLocation`](#type-keylocation), [`MouseButton`](#type-mousebutton), [`MouseButtons`](#type-mousebuttons) and [`PointerKind`](#type-pointerkind) are aliases of types defined in Tela's internal packages (the packages cannot be imported, but their exported fields and methods are part of the API shown here). Construct them with the functions of this package rather than with composite literals where one exists.
+[`Node`](#type-node), [`Component`](#type-component), [`Child`](#type-child), [`Prop`](#type-prop), [`StyleProp`](#type-styleprop), [`Color`](#type-color), [`Shadow`](#type-shadow), [`Gradient`](#type-gradient), [`GradientStop`](#type-gradientstop), [`Setter`](#type-setter), [`Dispatcher`](#type-dispatcher), [`Callback`](#type-callback), [`Ref`](#type-ref), [`Context`](#type-context), [`Value`](#type-value), [`ElementRef`](#type-elementref), [`Rect`](#type-rect), [`ScrollAlign`](#type-scrollalign), [`MouseEvent`](#type-mouseevent), [`PointerEvent`](#type-pointerevent), [`DragEvent`](#type-dragevent), [`KeyboardEvent`](#type-keyboardevent), [`FocusEvent`](#type-focusevent), [`WheelEvent`](#type-wheelevent), [`ScrollEvent`](#type-scrollevent), [`InputEvent`](#type-inputevent), [`ChangeEvent`](#type-changeevent), [`CompositionEvent`](#type-compositionevent), [`SelectEvent`](#type-selectevent), [`SubmitEvent`](#type-submitevent), [`KeyName`](#type-keyname), [`KeyCode`](#type-keycode), [`KeyLocation`](#type-keylocation), [`MouseButton`](#type-mousebutton), [`MouseButtons`](#type-mousebuttons) and [`PointerKind`](#type-pointerkind) are aliases of types defined in Tela's internal packages (the packages cannot be imported, but their exported fields and methods are part of the API shown here). Construct them with the functions of this package rather than with composite literals where one exists.
 
 ## Constants
 
@@ -237,6 +293,21 @@ var (
 ```
 
 Common colors.
+
+```go
+var Once = core.Once
+```
+
+Once is the dependency of a hook that runs or computes only on the first build (React's empty dependency list \[\]):
+
+```go
+tela.UseEffect(f, tela.Once)       // after the first build; cleanup on unmount
+tela.UseLayoutEffect(f, tela.Once) // the same, before the first paint
+tela.UseGo(f, tela.Once)           // one goroutine for the component's lifetime
+tela.UseMemo(f, tela.Once)         // computed once
+```
+
+Its type is unexported, so it is equal to itself on every build and is never confused with a value of yours. [`UseMount`](#func-usemount) and [`UseOnce`](#func-useonce) are the shorthands for effects and values. It replaces a single nil dependency (UseEffect(f, nil)), which still means "only on mount" but is deprecated: React reads a null list as "after every render", and a later version will reject it. With [`UseUpdateEffect`](#func-useupdateeffect), which skips the first build, Once never runs (dev mode warns).
 
 ## Functions
 
@@ -321,6 +392,72 @@ fmt.Println(img.RGBAAt(16, 16))
 // Output: {255 0 0 255}
 ```
 
+### func Main
+
+```go
+func Main(app App)
+```
+
+Main runs app with [`Run`](#func-run) and, when Run returns an error (no display, for example), prints it on standard error and exits with status 1. It is the usual body of main:
+
+```go
+func main() {
+    tela.Main(tela.App{Title: "Demo", Width: 800, Height: 600, Root: tela.C(Counter)})
+}
+```
+
+Main returns when the window is closed. Like Run, it must be called from the main goroutine, and it panics when app.Root is nil.
+
+**Example**
+
+```go
+counter := func() tela.Node {
+    count, setCount := tela.UseState(0)
+    return Button(OnClick(func(tela.MouseEvent) { setCount.Set(count + 1) }), Textf("Clicked %d times", count))
+}
+// In package main. Main returns when the window is closed; without a
+// display it prints the error and exits with status 1.
+tela.Main(tela.App{Title: "Demo", Width: 400, Height: 300, Root: tela.C(counter)})
+```
+
+### func MapValue
+
+```go
+func MapValue[T, U any](v *Value[T], f func(T) U) func() U
+```
+
+MapValue returns a function that reads v and applies f, for the deferred style props ([`WidthFn`](#func-widthfn), [`HeightFn`](#func-heightfn), [`OpacityFn`](#func-opacityfn), [`BgFn`](#func-bgfn), [`TextColorFn`](#func-textcolorfn)), which take a func with one result: v is read, and tracked, when the prop is evaluated in a later phase, not when the component builds.
+
+```go
+Style(tela.HeightFn(tela.MapValue(open, func(t float32) float32 { return 36 + 120*t })))
+Style(tela.BgFn(tela.MapValue(progress, func(p float32) tela.Color { return mix(from, to, p) })))
+```
+
+h.Scale is MapValue for a float32 times a constant.
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+var open *tela.Value[float32]
+panel := func() tela.Node {
+    open = tela.UseValue(float32(0))
+    // 36 px closed, 156 px open: only the box is laid out again when
+    // open changes, the component does not build.
+    return Div(TestID("panel"), Class("w-40 overflow-hidden bg-slate-100"),
+        Style(tela.HeightFn(tela.MapValue(open, func(t float32) float32 { return 36 + 120*t }))))
+}
+app := telatest.Mount(t, tela.C(panel))
+fmt.Println(app.Bounds(telatest.ByTestID("panel")).Height)
+tela.Animate(open, 1, tela.Duration(100*time.Millisecond))
+app.Advance(time.Second)
+fmt.Println(app.Bounds(telatest.ByTestID("panel")).Height)
+// Output:
+// 36
+// 156
+```
+
 ### func Post
 
 ```go
@@ -346,7 +483,7 @@ func Run(app App) error
 
 Run opens a window, shows app.Root and runs the event loop until the window is closed. It must be called from the main goroutine, normally from main. The window is drawn by Tela's own renderer on the native backend: Wayland or X11 on Linux, Win32 and Cocoa elsewhere.
 
-Run returns an error when the platform cannot open a window (for example, no display is available). It panics when app.Root is nil.
+Run returns an error when the platform cannot open a window (for example, no display is available). It panics when app.Root is nil. [`Main`](#func-main) runs it and handles the error.
 
 ### func SetColorScheme
 
@@ -382,6 +519,48 @@ fmt.Println(app.AriaSnapshot())
 // - button "Light mode"
 ```
 
+### func SetTheme
+
+```go
+func SetTheme(t Theme)
+```
+
+SetTheme replaces the theme of the running app: classes are compiled again against it (with the app's ClassAliases), every element is styled again and the components that call [`UseTheme`](#func-usetheme) build again. Like [`SetColorScheme`](#func-setcolorscheme) it is safe from any goroutine, applies on the UI thread before the next frame, goes to the app that receives posted functions, and called before [`Run`](#func-run) applies when the window opens (it wins over [`App`](#type-app).Theme). It panics for a token name classes cannot use.
+
+### func Toggle
+
+```go
+func Toggle(set Setter[bool]) func()
+```
+
+Toggle returns a function that flips set's state, for a handler: OnClick(tela.Toggle(setOpen)). It uses [`Setter`](#type-setter).Update, so two clicks that land in one frame both count and the state ends where it started, which setOpen.Set(!open) does not give (both clicks read the same open).
+
+```go
+open, setOpen := tela.UseState(false)
+Button(OnClick(tela.Toggle(setOpen)), Text("Menu"))
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+menu := func() tela.Node {
+    open, setOpen := tela.UseState(false)
+    return Div(
+        Button(OnClick(tela.Toggle(setOpen)), Text("Menu")),
+        If(open, P(Text("Settings"))))
+}
+app := telatest.Mount(t, tela.C(menu))
+app.Click(telatest.ByRole("button", "Menu"))
+fmt.Println(app.Count(telatest.ByText("Settings")))
+app.Click(telatest.ByRole("button", "Menu"))
+fmt.Println(app.Count(telatest.ByText("Settings")))
+// Output:
+// 1
+// 0
+```
+
 ### func UseContext
 
 ```go
@@ -394,6 +573,8 @@ UseContext returns the value of the nearest Provider of ctx above the component,
 theme := tela.UseContext(Theme)
 ```
 
+In dev mode, reading a context without a Provider above warns (once per context) when its default is not safe to use: nil, or holding a nil function, pointer, map, channel or interface, or a zero [`Setter`](#type-setter) or [`Callback`](#type-callback), in an exported field. Either provide the context above every reader, or give CreateContext a default that works; IsZero tells a zero Setter or Callback apart where a missing Provider is expected.
+
 ### func UseEffect
 
 ```go
@@ -405,45 +586,160 @@ UseEffect runs effect after the frame is presented, when its dependencies change
 The dependencies follow React:
 
 ```go
-tela.UseEffect(f)          // after every build
-tela.UseEffect(f, nil)     // only after the first build (React's [])
-tela.UseEffect(f, id, n)   // when id or n changed (compared with ==)
+tela.UseEffect(f)            // after every build
+tela.UseEffect(f, id, n)     // when id or n changed (compared with ==)
+tela.UseEffect(f, tela.Once) // only after the first build (React's [])
+tela.UseMount(f)             // the same
 ```
 
-A single nil is a constant dependency, so the effect runs only on mount and its cleanup only on unmount: the idiom for subscriptions and timers.
+For an effect that runs once, on mount, with its cleanup on unmount (a subscription), use [`UseMount`](#func-usemount) or [`Once`](#variables); [`UseEffectDo`](#func-useeffectdo) takes an effect without a cleanup, [`UseUpdateEffect`](#func-useupdateeffect) skips the first build, and periodic and background work have [`UseInterval`](#func-useinterval) and [`UseGo`](#func-usego). A single nil dependency, UseEffect(f, nil), still means "only on mount", but it is deprecated in favor of [`Once`](#variables) (React reads a null list as "after every render"): dev mode warns about it, and a later version will reject it.
 
-```go
-tela.UseEffect(func() func() {
-    tick := time.NewTicker(time.Second)
-    done := make(chan struct{})
-    go func() {
-        for {
-            select {
-            case now := <-tick.C:
-                setNow.Set(now) // safe from any goroutine
-            case <-done:
-                return
-            }
-        }
-    }()
-    return func() { tick.Stop(); close(done) }
-}, nil)
-```
-
-Values that cannot be compared (functions, slices, maps) count as changed on every build; dev mode (TELA_DEV=1) reports them, and a dependency count that changes between builds. Pass an ID, a comparable value or a [`Callback`](#type-callback) instead.
+Values that cannot be compared (functions, slices, maps) count as changed on every build; dev mode reports them, and a dependency count that changes between builds. Pass an ID, a comparable value or a [`Callback`](#type-callback) instead.
 
 Within a frame, the effects of children run before their parents', and every cleanup runs before the effects that follow it. Effects of a component whose build was skipped do not run. State set by an effect is applied in a later frame.
 
-### func UseId
+### func UseEffectDo
+
+```go
+func UseEffectDo(f func(), deps ...any)
+```
+
+UseEffectDo is [`UseEffect`](#func-useeffect) for an effect without a cleanup: f runs after the frame is presented when the dependencies changed.
+
+```go
+tela.UseEffectDo(func() { title.Set(fmt.Sprintf("%d unread", n)) }, n)
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+var title string
+inbox := func() tela.Node {
+    unread, setUnread := tela.UseState(3)
+    tela.UseEffectDo(func() { title = fmt.Sprintf("Inbox (%d)", unread) }, unread)
+    return Button(OnClick(func(tela.MouseEvent) { setUnread.Set(0) }), Text("Mark all read"))
+}
+app := telatest.Mount(t, tela.C(inbox))
+fmt.Println(title)
+app.Click(telatest.ByRole("button", "Mark all read"))
+fmt.Println(title)
+// Output:
+// Inbox (3)
+// Inbox (0)
+```
+
+### func UseGo
+
+```go
+func UseGo(f func(ctx context.Context), deps ...any)
+```
+
+UseGo runs f on a goroutine of its own after the frame is presented, when its dependencies changed, like [`UseEffect`](#func-useeffect); ctx is cancelled at cleanup, when the dependencies change again or the component unmounts, before the next run starts. f must return soon after ctx is done (it is not waited for) and must change the UI only through what is safe from any goroutine: a [`Setter`](#type-setter), a [`Value`](#type-value), [`Post`](#func-post).
+
+```go
+tela.UseGo(func(ctx context.Context) {
+    for page := range fetchPages(ctx, query) {
+        setResults.Update(func(r []Result) []Result { return append(r, page...) })
+    }
+}, query) // restarts, cancelling the old fetch, when query changes
+```
+
+The dependencies follow UseEffect's: none restarts f after every build, and [`Once`](#variables) runs one goroutine for the lifetime of the component.
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+search := func(ctx context.Context, q string) []string {
+    return []string{q + " one", q + " two"} // a slow call that honors ctx
+}
+results := func() tela.Node {
+    query, setQuery := tela.UseState("tela")
+    found, setFound := tela.UseState([]string(nil))
+    tela.UseGo(func(ctx context.Context) {
+        r := search(ctx, query)
+        if ctx.Err() == nil { // a newer query cancelled this one
+            setFound.Set(r) // safe from any goroutine
+        }
+    }, query)
+    return Div(
+        Button(OnClick(func(tela.MouseEvent) { setQuery.Set("go") }), Text("Search go")),
+        Map(found, func(s string) tela.Node { return P(Key(s), Text(s)) }),
+    )
+}
+app := telatest.Mount(t, tela.C(results))
+app.ExpectText("tela two") // expectations wait for the goroutine
+app.Click(telatest.ByRole("button", "Search go"))
+app.ExpectText("go one")
+fmt.Println("ok")
+// Output: ok
+```
+
+### func UseID
+
+```go
+func UseID() string
+```
+
+UseID returns a string that identifies this hook slot, for accessibility relations between elements (a label and its input). It is the same on every build, unique within the process, and the same for the same mount order (snapshots are deterministic).
+
+```go
+id := tela.UseID()
+return Div(Label(For(id), Text("Email")), Input(ID(id)))
+```
+
+### func UseId (deprecated)
 
 ```go
 func UseId() string
 ```
 
-UseId returns a string that identifies this hook slot, for accessibility relations between elements (a label and its input). It is the same on every build, unique within the process, and the same for the same mount order (snapshots are deterministic).
+UseId is the former name of [`UseID`](#func-useid).
+
+Deprecated: use UseID. UseId will be removed in phase 8.
+
+### func UseInterval
 
 ```go
-id := tela.UseId()
+func UseInterval(d time.Duration, f func())
+```
+
+UseInterval calls f on the UI thread every d, the first time d after the frame that first shows the component, until it unmounts. d \<= 0 pauses it, and a new d restarts it. f is always the latest build's function, so it sees the latest state and needs no dependencies. It runs on the window's frame clock, like the long-press timer, with no goroutine: telatest's App.Advance moves it, and a headless Render never runs it.
+
+```go
+now, setNow := tela.UseState(time.Now())
+tela.UseInterval(time.Second, func() { setNow.Set(time.Now()) })
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+timer := func() tela.Node {
+    seconds, setSeconds := tela.UseState(0)
+    running, setRunning := tela.UseState(true)
+    period := time.Second
+    if !running {
+        period = 0 // paused
+    }
+    tela.UseInterval(period, func() { setSeconds.Set(seconds + 1) })
+    return Div(
+        P(Textf("%d s", seconds)),
+        Button(OnClick(func(tela.MouseEvent) { setRunning.Set(!running) }), Text("Pause")),
+    )
+}
+app := telatest.Mount(t, tela.C(timer))
+app.Advance(3 * time.Second) // the interval runs on the app's clock
+app.ExpectText("3 s")
+app.Click(telatest.ByRole("button", "Pause"))
+app.Advance(5 * time.Second)
+app.ExpectText("3 s")
+fmt.Println("ok")
+// Output: ok
 ```
 
 ### func UseLayoutEffect
@@ -456,9 +752,9 @@ UseLayoutEffect is [`UseEffect`](#func-useeffect), but the effect runs in the fr
 
 ```go
 tela.UseLayoutEffect(func() func() {
-    log.Println("laid out")
+    list.ScrollIntoView() // before the frame with the new item is painted
     return nil
-}, nil)
+}, len(items))
 ```
 
 ### func UseMemo
@@ -467,10 +763,84 @@ tela.UseLayoutEffect(func() func() {
 func UseMemo[T any](compute func() T, deps ...any) T
 ```
 
-UseMemo returns compute(), computed on the first build and again only when the dependencies changed (compared like [`UseEffect`](#func-useeffect)'s: none recomputes on every build, a single nil never).
+UseMemo returns compute(), computed on the first build and again only when the dependencies changed (compared like [`UseEffect`](#func-useeffect)'s: none recomputes on every build). For a value computed once, use [`UseOnce`](#func-useonce) (or UseMemo(compute, tela.Once)).
 
 ```go
 visible := tela.UseMemo(func() []Todo { return filter(todos, query) }, len(todos), query)
+```
+
+### func UseMount
+
+```go
+func UseMount(effect func() func())
+```
+
+UseMount runs effect once, after the frame that first shows the component, and the cleanup it returns (nil for none) when the component unmounts: the idiom for subscriptions, listeners and other setup that lives as long as the component (React's useEffect(f, \[\])).
+
+```go
+tela.UseMount(func() func() {
+    unsubscribe := store.Subscribe(func(s State) { setState.Set(s) })
+    return unsubscribe
+})
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+var events []string
+panel := func() tela.Node {
+    tela.UseMount(func() func() {
+        events = append(events, "subscribe")
+        return func() { events = append(events, "unsubscribe") }
+    })
+    return Text("Panel")
+}
+page := func() tela.Node {
+    open, setOpen := tela.UseState(true)
+    return Div(
+        Button(OnClick(func(tela.MouseEvent) { setOpen.Set(!open) }), Text("Toggle")),
+        If(open, tela.C(panel)),
+    )
+}
+app := telatest.Mount(t, tela.C(page))
+app.Click(telatest.ByRole("button", "Toggle")) // unmounts the panel
+app.Click(telatest.ByRole("button", "Toggle")) // mounts it again
+fmt.Println(events)
+// Output: [subscribe unsubscribe subscribe]
+```
+
+### func UseOnce
+
+```go
+func UseOnce[T any](init func() T) T
+```
+
+UseOnce returns init(), called on the first build only; later builds return the same value. Use it for what a component creates once and keeps: a client, a buffer, the state struct of a custom hook. It is [`UseMemo`](#func-usememo) without dependencies; the value is not reactive (store what changes in [`UseState`](#func-usestate) or [`UseValue`](#func-usevalue)).
+
+```go
+cache := tela.UseOnce(func() map[string]Image { return map[string]Image{} })
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+created := 0
+type cache struct{ hits map[string]int }
+page := func() tela.Node {
+    c := tela.UseOnce(func() *cache { created++; return &cache{hits: map[string]int{}} })
+    n, setN := tela.UseState(0)
+    c.hits["build"]++
+    return Button(OnClick(func(tela.MouseEvent) { setN.Set(n + 1) }), Textf("Add %d", n))
+}
+app := telatest.Mount(t, tela.C(page))
+app.Click(telatest.ByText("Add"))
+app.Click(telatest.ByText("Add"))
+fmt.Println("created", created, "times")
+// Output: created 1 times
 ```
 
 ### func UsePresence
@@ -490,7 +860,7 @@ func Toast(msg string) tela.Node {
     if !present {
         target = 1
     }
-    out := tela.UseTween(float32(0), target, tela.Duration(200*time.Millisecond), tela.OnDone(done))
+    out := tela.UseTween(target, tela.Duration(200*time.Millisecond), tela.OnDone(done))
     return Div(Class("rounded-lg bg-slate-900 px-4 py-2 text-white"),
         Style(tela.TranslateFn(func() (float32, float32) { return 0, 40 * out.Get() }),
             tela.OpacityFn(func() float32 { return 1 - out.Get() })),
@@ -512,7 +882,7 @@ toast := func() tela.Node {
         target = 1
     }
     // The tween out ends the exit: done does nothing while present.
-    out := tela.UseTween(float32(0), target, tela.Duration(200*time.Millisecond), tela.OnDone(done))
+    out := tela.UseTween(target, tela.Duration(200*time.Millisecond), tela.OnDone(done))
     return Div(Role("status"), Class("rounded-lg bg-slate-900 px-4 py-2 text-white"),
         Style(tela.OpacityFn(func() float32 { return 1 - out.Get() })), Text("Saved"))
 }
@@ -565,17 +935,57 @@ name, setName := tela.UseStateSet("")
 setName("Ada")
 ```
 
+It exists for code that wants React's shape, a setter that is a function: to pass it where a func(T) is expected (a callback of a library, a field's handler) without wrapping it, and to keep code ported from React reading the same. The function is the same on every build, but funcs are not comparable in Go, so a props struct holding one makes [`CP`](#func-cp) rebuild its component every time; pass the [`Setter`](#type-setter) of UseState in props instead.
+
 ### func UseStateUpdate
 
 ```go
 func UseStateUpdate[T any](initial T) (T, func(func(T) T))
 ```
 
-UseStateUpdate is [`UseState`](#func-usestate) for those who only update from the previous state: it returns the Setter's Update method as a plain function, made once per slot.
+UseStateUpdate is [`UseState`](#func-usestate) for those who only update from the previous state: it returns the Setter's Update method as a plain function, made once per slot, for the same reasons as [`UseStateSet`](#func-usestateset).
 
 ```go
 count, update := tela.UseStateUpdate(0)
 update(func(n int) int { return n + 1 })
+```
+
+### func UseUpdateEffect
+
+```go
+func UseUpdateEffect(effect func() func(), deps ...any)
+```
+
+UseUpdateEffect is [`UseEffect`](#func-useeffect) without the run of the first build: the effect runs after the later builds whose dependencies changed (react-use's useUpdateEffect), and its cleanup before it runs again and on unmount. Use it to react to changes, not to the initial value.
+
+```go
+tela.UseUpdateEffect(func() func() {
+    save(settings) // not on mount, only when settings change
+    return nil
+}, settings)
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+var saved []string
+editor := func() tela.Node {
+    theme, setTheme := tela.UseState("light")
+    tela.UseUpdateEffect(func() func() {
+        saved = append(saved, theme) // not on mount: only changes are saved
+        return nil
+    }, theme)
+    return Button(OnClick(func(tela.MouseEvent) { setTheme.Set("dark") }), Text("Dark"))
+}
+app := telatest.Mount(t, tela.C(editor))
+fmt.Println(saved)
+app.Click(telatest.ByRole("button", "Dark"))
+fmt.Println(saved)
+// Output:
+// []
+// [dark]
 ```
 
 ## Types
@@ -624,7 +1034,7 @@ fmt.Println(bg.Get())
 type AnimationOption = core.AnimOption
 ```
 
-AnimationOption configures an animation of [`UseSpring`](#func-usespring), [`UseTween`](#func-usetween) or [`Animate`](#func-animate): [`Stiffness`](#func-stiffness), [`Damping`](#func-damping), [`Bounce`](#func-bounce), [`Duration`](#func-duration), [`Ease`](#func-ease), [`Velocity`](#func-velocity) and [`Spring`](#func-spring), which groups spring options, and [`OnDone`](#func-ondone). The zero AnimationOption changes nothing.
+AnimationOption configures an animation of [`UseSpring`](#func-usespring), [`UseTween`](#func-usetween) or [`Animate`](#func-animate): [`Stiffness`](#func-stiffness), [`Damping`](#func-damping), [`Bounce`](#func-bounce), [`Duration`](#func-duration), [`Ease`](#func-ease), [`Velocity`](#func-velocity) and [`Spring`](#func-spring), which groups spring options, [`OnDone`](#func-ondone), and [`Initial`](#func-initial) for the start value of UseSpring and UseTween. The zero AnimationOption changes nothing.
 
 Springs (Motion's model) are defined either by their physics or by how long they take:
 
@@ -635,7 +1045,7 @@ tela.Spring(tela.Duration(500*time.Millisecond), tela.Bounce(0.25))
 
 Without options a spring has stiffness 100 and damping 10 (Motion's default, slightly bouncy); Bounce without a Duration takes 800 ms, and a Duration without Bounce a bounce of 0.3. Tweens take a [`Duration`](#func-duration) (default 300 ms) and an [`Ease`](#func-ease) (default CSS's "ease").
 
-Options that contradict each other or the hook (Ease on a spring, Stiffness and Duration together, spring options on UseTween), invalid numbers and invalid easing strings panic in dev mode (TELA_DEV=1) with what to write instead; otherwise they are ignored.
+Options that contradict each other or the hook (Ease on a spring, Stiffness and Duration together, spring options on UseTween), invalid numbers and invalid easing strings panic in dev mode (see [`App`](#type-app).Dev) with what to write instead; otherwise they are ignored.
 
 `AnimationOption` is an alias of `core.AnimOption`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
 
@@ -717,10 +1127,10 @@ fmt.Println("spring:", springEnd(tela.Spring(tela.Duration(250*time.Millisecond)
 #### func Ease
 
 ```go
-func Ease(css string) AnimationOption
+func Ease(e Easing) AnimationOption
 ```
 
-Ease sets the easing curve of a tween, a CSS \<easing-function\>: one of the keywords linear, ease, ease-in, ease-out, ease-in-out, step-start and step-end, cubic-bezier(x1, y1, x2, y2) or steps(n\[, position\]). The keywords are CSS's curves: Tailwind's ease-out utility is Ease("cubic-bezier(0, 0, 0.2, 1)"). An invalid string panics in dev mode with a suggestion (Ease("ease-out-cubic"): did you mean "ease-out"?); otherwise the tween uses "ease".
+Ease sets the easing curve of a tween, an [`Easing`](#type-easing): a CSS \<easing-function\>, one of the keywords linear, ease, ease-in, ease-out, ease-in-out, step-start and step-end, [`CubicBezier`](#func-cubicbezier) or steps(n\[, position\]). The keywords are CSS's curves: Tailwind's ease-out utility is Ease(CubicBezier(0, 0, 0.2, 1)). An invalid string panics in dev mode with a suggestion (Ease("ease-out-cubic"): did you mean "ease-out"?); otherwise the tween uses "ease".
 
 **Example**
 
@@ -731,6 +1141,20 @@ fmt.Println("steps:", springEnd(tela.Duration(time.Second), tela.Ease("steps(4, 
 // ease-out: 320ms
 // steps: 1.03s
 ```
+
+#### func Initial
+
+```go
+func Initial[T Animatable](v T) AnimationOption
+```
+
+Initial sets the value [`UseSpring`](#func-usespring) and [`UseTween`](#func-usetween) hold on their first build, from which they move to their target: an entrance animation. Without it they start at the target, and nothing moves until the target changes. Later builds ignore it.
+
+```go
+scale := tela.UseSpring(float32(1), tela.Initial(float32(0.8))) // pops in
+```
+
+Its type must be the target's. AnimationOption is not generic, so the compiler cannot check that: a mismatch, such as tela.UseSpring(tela.Point{}, tela.Initial(float32(0))), panics in dev mode (see [`App`](#type-app).Dev) and is ignored otherwise (the value starts at the target). It does not apply to [`Animate`](#func-animate), which starts where the Value is (dev mode panics), nor inside [`Spring`](#func-spring).
 
 #### func OnDone
 
@@ -867,9 +1291,11 @@ type App struct {
     // scrolls, unless RootClass sets an overflow ("overflow-hidden" keeps
     // the window from scrolling; CSS's overflow propagation).
     RootClass string
-    // Root is the root component. It is built as a component of its own,
-    // so it may use hooks.
-    Root func() Node
+    // Root is the root component: a struct component value (Root: Notes{})
+    // or a function component made with [C] (Root: tela.C(Notes)). It is a
+    // component of its own, so it may use hooks. A [Node] works too, but a
+    // root that uses hooks must be a component.
+    Root Component
     // ClassicScrollbars draws always-visible classic scrollbars (a
     // Windows look) that take space next to the content, instead of the
     // default thin overlay bars that appear while scrolling. The classes
@@ -886,6 +1312,46 @@ type App struct {
     // value, System, follows it. SetColorScheme changes it while the app
     // runs.
     ColorScheme ColorScheme
+    // Theme holds the color tokens (bg-primary, text-muted-foreground),
+    // the base radius and the fonts of the app; nil means DefaultTheme,
+    // so the shadcn/ui tokens always resolve. SetTheme changes it while
+    // the app runs. See [Theme].
+    Theme *Theme
+    // ClassAliases are class names that stand for class strings, for the
+    // combinations an app repeats:
+    //
+    //	ClassAliases: map[string]string{
+    //	    "text-muted": "text-sm text-muted-foreground",
+    //	    "card-title": "text-lg font-semibold dark:text-white",
+    //	}
+    //
+    // An alias expands where it appears, so later classes still win over
+    // its classes and its classes over earlier ones. Its variants apply
+    // to every class of the expansion: "hover:card-title" is "hover:text-lg
+    // hover:font-semibold hover:dark:text-white". An alias may use other
+    // aliases; a cycle is reported like an unknown class. An alias wins
+    // over a class of the same name ("text-muted" is also the muted token
+    // as a text color). A key is one class name without variants, spaces
+    // or brackets; Run panics otherwise. Aliases are also suggested for
+    // misspelled classes.
+    ClassAliases map[string]string
+    // Dev turns dev mode on or off. Dev mode reports the mistakes that
+    // compile: unknown classes are printed on standard error; unknown
+    // roles, input types and easings panic with the closest valid name;
+    // hooks called in another order or outside their component panic
+    // with the fix; likely mistakes (lists without keys, nil
+    // dependencies, a Value read while changes are queued...) are printed
+    // as warnings. It costs some speed.
+    //
+    // Nil, the default, means on unless the program is a release build:
+    // go run and go build in a source checkout give development builds,
+    // while a binary built with -trimpath, or installed with go install
+    // pkg@version, is a release build. The environment variable
+    // TELA_DEV=1 or TELA_DEV=0 overrides both Dev and the default.
+    //
+    //	off := false
+    //	tela.Main(tela.App{Title: "Notes", Root: tela.C(Notes), Dev: &off})
+    Dev *bool
 }
 ```
 
@@ -894,7 +1360,7 @@ App describes an application window for [`Run`](#func-run).
 ```go
 tela.Run(tela.App{
     Title:             "Files",
-    Root:              Root,
+    Root:              Files{},          // a struct component; tela.C(Files) for a function
     ClassicScrollbars: true, // always-visible classic bars (a Windows look)
     InstantScroll:     true, // no scroll animation, no inertia
 })
@@ -906,7 +1372,13 @@ tela.Run(tela.App{
 type Callback[F any] = core.Callback[F]
 ```
 
-Callback is a stable handle on the latest function given to [`UseCallback`](#func-usecallback): cb.Fn() returns one forwarding function, the same on every build, that calls the latest function. It is comparable, so a props struct holding one stays comparable and [`CP`](#func-cp) can skip the component that receives it.
+Callback is a stable handle on the latest function given to [`UseCallback`](#func-usecallback): cb.Fn() returns one forwarding function, the same on every build, that calls the latest function. It is comparable, so a props struct holding one stays comparable and [`CP`](#func-cp) can skip the component that receives it. The zero Callback is tied to no slot: Fn panics, and IsZero reports it, for optional callbacks in props:
+
+```go
+if !p.OnClose.IsZero() {
+    p.OnClose.Fn()()
+}
+```
 
 `Callback` is an alias of `core.Callback`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
 
@@ -941,6 +1413,14 @@ func (c Callback[F]) Fn() F
 ```
 
 Fn returns the slot's forwarding function: one function of type F, the same on every build, that calls the latest function given to UseCallback at the time it is called. Call it on the UI thread (event handlers and effects run there); from other goroutines, use Post.
+
+#### func (Callback) IsZero
+
+```go
+func (c Callback[F]) IsZero() bool
+```
+
+IsZero reports whether c is the zero Callback, which is not tied to any UseCallback slot: Fn panics. A Callback left unset in a props struct, or read from a context default without a Provider, is zero.
 
 ### type ChangeEvent
 
@@ -998,242 +1478,33 @@ StopPropagation stops the event from bubbling (see MouseEvent).
 type Child = core.Child
 ```
 
-Child is what an element takes: a [`Node`](#type-node) (a child) or a [`Prop`](#type-prop) (h.Class, h.Style, h.Key, h.OnClick...). Props and children may be mixed in any order. The interface is sealed: passing a string or any other value is a compile error; wrap text in h.Text.
+Child is what an element takes: a [`Node`](#type-node) (a child), a [`Prop`](#type-prop) (h.Class, h.Style, h.Key, h.OnClick...) or any other [`Component`](#type-component), which becomes a component with its own state. Props and children may be mixed in any order. It has the method set of Component but is a type of its own: a field or parameter of type Child takes props too, one of type Component is for what renders. Passing a string or a number is a compile error; wrap text in h.Text. The compiler names the internal type behind the alias:
+
+```go
+cannot use "hello" (constant of type string) as tela.Child value in
+argument to Div: string does not implement core.Child (missing method
+Build)
+```
+
+means Div("hello") should be Div(Text("hello")).
 
 `Child` is an alias of `core.Child`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
 
 ```go
 type Child interface {
-    // contains filtered or unexported methods
+    Build() Node
 }
 ```
 
 ### type Code
 
 ```go
-type Code = core.CodeValue
+type Code = KeyCode
 ```
 
-Code is a physical key: its position on the keyboard whatever the layout (a W3C KeyboardEvent code value), one of the Code constants. Use it for shortcuts that depend on the position (WASD), and Key for those that depend on the meaning (Ctrl+Z):
+Code is the former name of [`KeyCode`](#type-keycode). It collides with the element h.Code when both packages are dot-imported.
 
-```go
-if e.Code == tela.CodeKeyW || e.Code == "ArrowUp" { moveUp() }
-```
-
-`Code` is an alias of `core.CodeValue`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
-
-```go
-type CodeValue string
-```
-
-```go
-const (
-    // CodeUnidentified is a key without a W3C code value.
-    CodeUnidentified Code = "Unidentified"
-
-    // Writing system keys (alphanumeric section). The comments give the
-    // US layout label.
-    CodeBackquote     Code = "Backquote"     // `~ (半角/全角 on Japanese keyboards)
-    CodeBackslash     Code = "Backslash"     // \| (# on UK layouts, row C)
-    CodeBracketLeft   Code = "BracketLeft"   // [{
-    CodeBracketRight  Code = "BracketRight"  // ]}
-    CodeComma         Code = "Comma"         // ,<
-    CodeDigit0        Code = "Digit0"        // 0)
-    CodeDigit1        Code = "Digit1"        // 1!
-    CodeDigit2        Code = "Digit2"        // 2@
-    CodeDigit3        Code = "Digit3"        // 3#
-    CodeDigit4        Code = "Digit4"        // 4$
-    CodeDigit5        Code = "Digit5"        // 5%
-    CodeDigit6        Code = "Digit6"        // 6^
-    CodeDigit7        Code = "Digit7"        // 7&
-    CodeDigit8        Code = "Digit8"        // 8*
-    CodeDigit9        Code = "Digit9"        // 9(
-    CodeEqual         Code = "Equal"         // =+
-    CodeIntlBackslash Code = "IntlBackslash" // between left Shift and Z on ISO keyboards
-    CodeIntlRo        Code = "IntlRo"        // ろ, between / and right Shift (Japanese)
-    CodeIntlYen       Code = "IntlYen"       // ¥, between = and Backspace (Japanese)
-    CodeKeyA          Code = "KeyA"
-    CodeKeyB          Code = "KeyB"
-    CodeKeyC          Code = "KeyC"
-    CodeKeyD          Code = "KeyD"
-    CodeKeyE          Code = "KeyE"
-    CodeKeyF          Code = "KeyF"
-    CodeKeyG          Code = "KeyG"
-    CodeKeyH          Code = "KeyH"
-    CodeKeyI          Code = "KeyI"
-    CodeKeyJ          Code = "KeyJ"
-    CodeKeyK          Code = "KeyK"
-    CodeKeyL          Code = "KeyL"
-    CodeKeyM          Code = "KeyM"
-    CodeKeyN          Code = "KeyN"
-    CodeKeyO          Code = "KeyO"
-    CodeKeyP          Code = "KeyP"
-    CodeKeyQ          Code = "KeyQ"
-    CodeKeyR          Code = "KeyR"
-    CodeKeyS          Code = "KeyS"
-    CodeKeyT          Code = "KeyT"
-    CodeKeyU          Code = "KeyU"
-    CodeKeyV          Code = "KeyV"
-    CodeKeyW          Code = "KeyW"
-    CodeKeyX          Code = "KeyX"
-    CodeKeyY          Code = "KeyY"
-    CodeKeyZ          Code = "KeyZ"
-    CodeMinus         Code = "Minus"     // -_
-    CodePeriod        Code = "Period"    // .>
-    CodeQuote         Code = "Quote"     // '"
-    CodeSemicolon     Code = "Semicolon" // ;:
-    CodeSlash         Code = "Slash"     // /?
-
-    // Functional keys of the alphanumeric section.
-    CodeAltLeft      Code = "AltLeft"
-    CodeAltRight     Code = "AltRight" // AltGr on many layouts
-    CodeBackspace    Code = "Backspace"
-    CodeCapsLock     Code = "CapsLock"
-    CodeContextMenu  Code = "ContextMenu"
-    CodeControlLeft  Code = "ControlLeft"
-    CodeControlRight Code = "ControlRight"
-    CodeEnter        Code = "Enter"
-    CodeMetaLeft     Code = "MetaLeft"  // Windows, Command (⌘) or Super key
-    CodeMetaRight    Code = "MetaRight" // Windows, Command (⌘) or Super key
-    CodeShiftLeft    Code = "ShiftLeft"
-    CodeShiftRight   Code = "ShiftRight"
-    CodeSpace        Code = "Space"
-    CodeTab          Code = "Tab"
-    CodeConvert      Code = "Convert"    // 変換 (Japanese)
-    CodeKanaMode     Code = "KanaMode"   // カタカナ/ひらがな/ローマ字 (Japanese)
-    CodeLang1        Code = "Lang1"      // 한/영 (Korean), かな (Apple Japanese)
-    CodeLang2        Code = "Lang2"      // 한자 (Korean), 英数 (Apple Japanese)
-    CodeLang3        Code = "Lang3"      // カタカナ (Japanese)
-    CodeLang4        Code = "Lang4"      // ひらがな (Japanese)
-    CodeLang5        Code = "Lang5"      // 半角/全角 (Japanese)
-    CodeNonConvert   Code = "NonConvert" // 無変換 (Japanese)
-
-    // Control pad.
-    CodeDelete   Code = "Delete"
-    CodeEnd      Code = "End"
-    CodeHelp     Code = "Help"
-    CodeHome     Code = "Home"
-    CodeInsert   Code = "Insert"
-    CodePageDown Code = "PageDown"
-    CodePageUp   Code = "PageUp"
-
-    // Arrow pad.
-    CodeArrowDown  Code = "ArrowDown"
-    CodeArrowLeft  Code = "ArrowLeft"
-    CodeArrowRight Code = "ArrowRight"
-    CodeArrowUp    Code = "ArrowUp"
-
-    // Numpad section.
-    CodeNumLock              Code = "NumLock"
-    CodeNumpad0              Code = "Numpad0"
-    CodeNumpad1              Code = "Numpad1"
-    CodeNumpad2              Code = "Numpad2"
-    CodeNumpad3              Code = "Numpad3"
-    CodeNumpad4              Code = "Numpad4"
-    CodeNumpad5              Code = "Numpad5"
-    CodeNumpad6              Code = "Numpad6"
-    CodeNumpad7              Code = "Numpad7"
-    CodeNumpad8              Code = "Numpad8"
-    CodeNumpad9              Code = "Numpad9"
-    CodeNumpadAdd            Code = "NumpadAdd"
-    CodeNumpadBackspace      Code = "NumpadBackspace"
-    CodeNumpadClear          Code = "NumpadClear"
-    CodeNumpadClearEntry     Code = "NumpadClearEntry"
-    CodeNumpadComma          Code = "NumpadComma"
-    CodeNumpadDecimal        Code = "NumpadDecimal"
-    CodeNumpadDivide         Code = "NumpadDivide"
-    CodeNumpadEnter          Code = "NumpadEnter"
-    CodeNumpadEqual          Code = "NumpadEqual"
-    CodeNumpadHash           Code = "NumpadHash"
-    CodeNumpadMemoryAdd      Code = "NumpadMemoryAdd"
-    CodeNumpadMemoryClear    Code = "NumpadMemoryClear"
-    CodeNumpadMemoryRecall   Code = "NumpadMemoryRecall"
-    CodeNumpadMemoryStore    Code = "NumpadMemoryStore"
-    CodeNumpadMemorySubtract Code = "NumpadMemorySubtract"
-    CodeNumpadMultiply       Code = "NumpadMultiply"
-    CodeNumpadParenLeft      Code = "NumpadParenLeft"
-    CodeNumpadParenRight     Code = "NumpadParenRight"
-    CodeNumpadStar           Code = "NumpadStar"
-    CodeNumpadSubtract       Code = "NumpadSubtract"
-
-    // Function section.
-    CodeEscape      Code = "Escape"
-    CodeF1          Code = "F1"
-    CodeF2          Code = "F2"
-    CodeF3          Code = "F3"
-    CodeF4          Code = "F4"
-    CodeF5          Code = "F5"
-    CodeF6          Code = "F6"
-    CodeF7          Code = "F7"
-    CodeF8          Code = "F8"
-    CodeF9          Code = "F9"
-    CodeF10         Code = "F10"
-    CodeF11         Code = "F11"
-    CodeF12         Code = "F12"
-    CodeF13         Code = "F13"
-    CodeF14         Code = "F14"
-    CodeF15         Code = "F15"
-    CodeF16         Code = "F16"
-    CodeF17         Code = "F17"
-    CodeF18         Code = "F18"
-    CodeF19         Code = "F19"
-    CodeF20         Code = "F20"
-    CodeF21         Code = "F21"
-    CodeF22         Code = "F22"
-    CodeF23         Code = "F23"
-    CodeF24         Code = "F24"
-    CodeFn          Code = "Fn"
-    CodeFnLock      Code = "FnLock"
-    CodePrintScreen Code = "PrintScreen"
-    CodeScrollLock  Code = "ScrollLock"
-    CodePause       Code = "Pause"
-
-    // Media keys.
-    CodeBrowserBack        Code = "BrowserBack"
-    CodeBrowserFavorites   Code = "BrowserFavorites"
-    CodeBrowserForward     Code = "BrowserForward"
-    CodeBrowserHome        Code = "BrowserHome"
-    CodeBrowserRefresh     Code = "BrowserRefresh"
-    CodeBrowserSearch      Code = "BrowserSearch"
-    CodeBrowserStop        Code = "BrowserStop"
-    CodeEject              Code = "Eject"
-    CodeLaunchApp1         Code = "LaunchApp1" // often "My Computer"
-    CodeLaunchApp2         Code = "LaunchApp2" // often "Calculator"
-    CodeLaunchMail         Code = "LaunchMail"
-    CodeMediaPlayPause     Code = "MediaPlayPause"
-    CodeMediaSelect        Code = "MediaSelect"
-    CodeMediaStop          Code = "MediaStop"
-    CodeMediaTrackNext     Code = "MediaTrackNext"
-    CodeMediaTrackPrevious Code = "MediaTrackPrevious"
-    CodePower              Code = "Power"
-    CodeSleep              Code = "Sleep"
-    CodeAudioVolumeDown    Code = "AudioVolumeDown"
-    CodeAudioVolumeMute    Code = "AudioVolumeMute"
-    CodeAudioVolumeUp      Code = "AudioVolumeUp"
-    CodeWakeUp             Code = "WakeUp"
-
-    // Legacy, non-standard and special keys.
-    CodeHyper    Code = "Hyper"
-    CodeSuper    Code = "Super"
-    CodeTurbo    Code = "Turbo"
-    CodeAbort    Code = "Abort"
-    CodeResume   Code = "Resume"
-    CodeSuspend  Code = "Suspend"
-    CodeAgain    Code = "Again"
-    CodeCopy     Code = "Copy"
-    CodeCut      Code = "Cut"
-    CodeFind     Code = "Find"
-    CodeOpen     Code = "Open"
-    CodePaste    Code = "Paste"
-    CodeProps    Code = "Props"
-    CodeSelect   Code = "Select"
-    CodeUndo     Code = "Undo"
-    CodeHiragana Code = "Hiragana"
-    CodeKatakana Code = "Katakana"
-)
-```
-
-Physical key codes: the values of KeyboardEvent.Code (W3C UI Events KeyboardEvent code values, <https://www.w3.org/TR/uievents-code/>), the position of the key whatever the layout: CodeKeyA is the key labeled A on a US keyboard (it types "q" on AZERTY). Code is a string type: e.Code == "KeyS" and e.Code == tela.CodeKeyS mean the same.
+Deprecated: use KeyCode. Code will be removed in phase 8.
 
 ### type Color
 
@@ -1426,7 +1697,7 @@ const (
 func UseColorScheme() ColorScheme
 ```
 
-UseColorScheme returns the effective color scheme, [`Light`](#type-colorscheme) or [`Dark`](#type-colorscheme): the one the app set ([`App`](#type-app).ColorScheme, [`SetColorScheme`](#func-setcolorscheme)) or, with [`System`](#type-colorscheme), the system's preference. The component builds again when it changes, like with a state hook. It is a hook: call it at the top level of a component.
+UseColorScheme returns the color scheme at the component's position, [`Light`](#type-colorscheme) or [`Dark`](#type-colorscheme): the one the nearest element above it with an h.Scheme prop gives, else the app's, the one the app set ([`App`](#type-app).ColorScheme, [`SetColorScheme`](#func-setcolorscheme)) or, with [`System`](#type-colorscheme), the system's preference. The component builds again when it changes, like with a state hook. It is a hook: call it at the top level of a component.
 
 ```go
 func Logo() tela.Node {
@@ -1465,6 +1736,86 @@ fmt.Println(yaml)
 
 ```go
 func (s ColorScheme) String() string
+```
+
+### type Component
+
+```go
+type Component = core.Comp
+```
+
+Component is a unit of UI with its own state boundary: a value whose Build method returns what it renders. Build must use a value receiver.
+
+```go
+type Card struct {
+    Title    string
+    OnOpen   tela.Callback[func()]
+    Children tela.Component // children are an ordinary field
+}
+
+func (c Card) Build() tela.Node {
+    open, setOpen := tela.UseState(false)
+    return Div(Class("rounded-xl border p-4"),
+        H2(OnClick(func(tela.MouseEvent) { setOpen.Set(!open) }), Text(c.Title)),
+        If(open, c.Children))
+}
+
+Div(Card{Title: "Inbox", Children: Fragment(Text("a"), Span(Text("b")))})
+```
+
+Every Component value given to an element as a child is a component of its own, with its own hook state: hooks called in Build (and in the function literals inside it) belong to it. Its identity among its siblings is its type and its key ([`WithKey`](#func-withkey)), so at one position a value of the same type keeps the state of the previous build and a value of another type mounts anew. When its parent builds again, its build is skipped if the new value equals the previous one and no state, Value or context it read changed, as with [`CP`](#func-cp). The comparison is ==, field by field, and never panics: a value that cannot be compared (a struct holding a slice, a map or a func, or a field of interface type holding one) counts as changed, so it always builds. A [`Node`](#type-node) in a field compares by identity: a fresh h.Div(...) is a change, a node kept in a [`UseMemo`](#func-usememo) is not. Pass [`Callback`](#type-callback) values instead of funcs to keep a component skippable.
+
+Calling Build directly (Card{}.Build() inside another component) runs it inside the caller, whose hook slots it would take: dev mode panics and says to pass Card{...} as a child instead. Where a [`Node`](#type-node) is expected (the result of a function component, an h.Map item), give the value to h.Fragment, or key it with [`WithKey`](#func-withkey). h.If takes a struct component as is, If(loading, Spinner{}), and renders nothing when the condition is false; it returns a [`Child`](#type-child), so a function that returns a [`Node`](#type-node) wraps it: Fragment(If(...)).
+
+In dev mode (see [`App`](#type-app).Dev) a pointer (Div(\&Card{})) panics, since a component is a value that Tela compares, and so does a [`Prop`](#type-prop) held by a field of type Component (Card{Children: Class("p-4")}): Go cannot tell it from a component at compile time, and given to an element it would apply to that element. A field that is meant to take props too is declared as [`Child`](#type-child).
+
+[`Node`](#type-node) and [`Prop`](#type-prop) implement Component as well; a function component becomes one with [`C`](#func-c), [`CP`](#func-cp) or [`Memo`](#func-memo).
+
+`Component` is an alias of `core.Comp`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
+
+```go
+type Comp interface {
+    Build() Node
+}
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+app := telatest.Mount(t, Div(Class("flex flex-col gap-2"),
+    Panel{Title: "Inbox", Children: Fragment(P(Text("2 new")), P(Text("from Ada")))},
+    Panel{Title: "Archive", Children: P(Text("empty"))}))
+// Each Panel has its own state: this closes the first one only.
+app.Click(telatest.ByRole("button", "Inbox"))
+fmt.Println(app.AriaSnapshot())
+// Output:
+// - button "Inbox"
+// - button "Archive" [expanded]
+// - paragraph: empty
+```
+
+**Example (skipping)**
+
+```go
+t := &exampleT{}
+defer t.close()
+counts := map[string]int{}
+builds := &counts
+page := func() tela.Node {
+    clicks, setClicks := tela.UseState(0)
+    return Div(
+        Button(OnClick(func(tela.MouseEvent) { setClicks.Set(clicks + 1) }), Text("Click")),
+        Badge{Label: "Inbox", Count: 3, builds: builds},       // equal on every build: skipped
+        Badge{Label: "Clicks", Count: clicks, builds: builds}, // changes: built again
+    )
+}
+app := telatest.Mount(t, tela.C(page))
+app.Click(telatest.ByRole("button", "Click"))
+app.Click(telatest.ByRole("button", "Click"))
+fmt.Println(counts["Inbox"], counts["Clicks"])
+// Output: 1 3
 ```
 
 ### type CompositionEvent
@@ -1658,6 +2009,68 @@ func (e DragEvent) StopPropagation()
 
 StopPropagation does nothing for drags, which go to one element; it exists for symmetry with the other events.
 
+### type Easing
+
+```go
+type Easing string
+```
+
+Easing is a CSS \<easing-function\> as a string: one of the constants [`EaseLinear`](#type-easing), [`EaseIn`](#type-easing), [`EaseOut`](#type-easing) and [`EaseInOut`](#type-easing), the keywords "ease", "step-start" and "step-end", [`CubicBezier`](#func-cubicbezier), or "steps(n\[, position\])". It is a string type, so a literal such as "ease-out" keeps compiling where an Easing is wanted.
+
+```go
+const (
+    // EaseLinear is "linear": constant speed.
+    EaseLinear Easing = "linear"
+    // EaseIn is "ease-in", cubic-bezier(0.42, 0, 1, 1): starts slow.
+    EaseIn Easing = "ease-in"
+    // EaseOut is "ease-out", cubic-bezier(0, 0, 0.58, 1): ends slow.
+    EaseOut Easing = "ease-out"
+    // EaseInOut is "ease-in-out", cubic-bezier(0.42, 0, 0.58, 1): slow at
+    // both ends.
+    EaseInOut Easing = "ease-in-out"
+)
+```
+
+The easing keywords of CSS Easing Functions Level 1 that Tailwind and Motion also name. They are CSS's curves: Tailwind's ease-out utility is CubicBezier(0, 0, 0.2, 1), which is not EaseOut. The default of a tween is CSS's "ease", which has no constant.
+
+**Example**
+
+```go
+// The constants and string literals are both Easings; a variable
+// that holds a CSS easing converts with tela.Easing(s).
+opts := []tela.AnimationOption{
+    tela.Ease(tela.EaseInOut),
+    tela.Ease("ease-out"),
+    tela.Ease(tela.Easing("steps(4, jump-end)")),
+}
+fmt.Println(len(opts), tela.EaseLinear, tela.EaseIn, tela.EaseOut, tela.EaseInOut)
+// Output: 3 linear ease-in ease-out ease-in-out
+```
+
+#### func CubicBezier
+
+```go
+func CubicBezier(x1, y1, x2, y2 float32) Easing
+```
+
+CubicBezier returns the easing cubic-bezier(x1, y1, x2, y2): a Bezier curve from (0, 0) to (1, 1) with those control points. x1 and x2 must be from 0 to 1 (y1 and y2 may overshoot, for a bounce); [`Ease`](#func-ease) panics in dev mode otherwise.
+
+```go
+tela.Ease(tela.CubicBezier(0, 0, 0.2, 1)) // Tailwind's ease-out
+```
+
+**Example**
+
+```go
+// Tailwind's ease-out utility, and a curve that overshoots.
+fmt.Println(tela.CubicBezier(0, 0, 0.2, 1))
+fmt.Println(tela.CubicBezier(0.34, 1.56, 0.64, 1))
+_ = tela.Ease(tela.CubicBezier(0, 0, 0.2, 1))
+// Output:
+// cubic-bezier(0, 0, 0.2, 1)
+// cubic-bezier(0.34, 1.56, 0.64, 1)
+```
+
 ### type ElementRef
 
 ```go
@@ -1669,7 +2082,7 @@ ElementRef is a handle on the element it is attached to with h.Ref, returned by 
 - Focus focuses the element, if it is focusable (a Button, an h.Input or h.Textarea, or an element with h.TabIndex, not disabled or hidden).
 - Blur removes the focus from the element if it has it.
 - Focused reports whether the element has the focus of its window.
-- ScrollTo(x, y) and ScrollBy(dx, dy) scroll a scrolling element (overflow auto, scroll or hidden) to or by offsets, clamped to its content; ScrollOffset returns its offsets (the DOM's scrollLeft and scrollTop). They jump, or animate when the element has scroll-smooth, and do nothing (or return 0) for other elements.
+- ScrollTo(x, y) and ScrollBy(dx, dy) scroll a scrolling element (overflow auto, scroll or hidden) to or by offsets, clamped to its content; ScrollOffset returns its offsets (the DOM's scrollLeft and scrollTop; in a right-to-left element x is 0 at the right and negative toward the left). They jump, or animate when the element has scroll-smooth, and do nothing (or return 0) for other elements.
 - ScrollIntoView scrolls every scrolling ancestor of the element so that it is visible, each as little as possible (block and inline "nearest").
 - Bounds returns the element's border box in window coordinates as a [`Rect`](#type-rect), moved by scrolling and transforms (getBoundingClientRect); the zero Rect before it is laid out. [`UseBounds`](#func-usebounds) follows it in a [`Value`](#type-value).
 - ScrollToIndex(i, align) scrolls an h.VirtualList to item i, placed as [`ScrollAlign`](#type-scrollalign) says, and keeps it there while the items around it are measured; it does nothing for other elements.
@@ -1718,10 +2131,10 @@ UseElementRef returns the [`ElementRef`](#type-elementref) of this hook slot, th
 ```go
 func Search() tela.Node {
     input := tela.UseElementRef()
-    tela.UseEffect(func() func() {
+    tela.UseMount(func() func() {
         input.Focus()
         return nil
-    }, nil)
+    })
     return Div(Ref(input), TabIndex(0), Class("rounded-md p-2 focus:ring-2"), Text("Search"))
 }
 ```
@@ -1780,7 +2193,7 @@ ScrollIntoView scrolls every scroll container around the element so that it is v
 func (r ElementRef) ScrollOffset() (x, y float32)
 ```
 
-ScrollOffset returns the element's scroll offsets (the DOM's scrollLeft and scrollTop): zero when it is not a scroll container or not mounted. During a smooth scroll it is the current, animated position.
+ScrollOffset returns the element's scroll offsets (the DOM's scrollLeft and scrollTop): zero when it is not a scroll container or not mounted. During a smooth scroll it is the current, animated position. In a right-to-left container x is 0 at the right and negative toward the left.
 
 #### func (ElementRef) ScrollTo
 
@@ -1788,7 +2201,7 @@ ScrollOffset returns the element's scroll offsets (the DOM's scrollLeft and scro
 func (r ElementRef) ScrollTo(x, y float32)
 ```
 
-ScrollTo scrolls the element to offsets (x, y), clamped to its extents (CSSOM View's scrollTo): at once, or animated when it has scroll-smooth. It does nothing for an element that is not a scroll container (overflow auto, scroll or hidden) or not mounted.
+ScrollTo scrolls the element to offsets (x, y), clamped to its extents (CSSOM View's scrollTo): at once, or animated when it has scroll-smooth. It does nothing for an element that is not a scroll container (overflow auto, scroll or hidden) or not mounted. In a right-to-left container x is 0 at the right and negative toward the left, like the DOM's scrollLeft.
 
 #### func (ElementRef) ScrollToIndex
 
@@ -2017,213 +2430,239 @@ StopPropagation stops the event from bubbling (see MouseEvent).
 ### type Key
 
 ```go
-type Key = core.KeyValue
+type Key = KeyName
 ```
 
-Key is a logical key: what the key means with the active layout and modifiers (a W3C KeyboardEvent key value). It is a named key, one of the Key constants ("Enter", "Escape", "ArrowLeft", "Shift"), or the character the key types ("a", "A", "é", " " for the space bar). Ctrl does not change it: Ctrl+S has Key "s". Compare it with a constant or a string literal:
+Key is the former name of [`KeyName`](#type-keyname). It collides with h.Key when both packages are dot-imported.
+
+Deprecated: use KeyName. Key will be removed in phase 8.
+
+### type KeyCode
 
 ```go
-if e.Key == tela.KeyEnter || e.Key == "+" { ... }
+type KeyCode = core.CodeValue
 ```
 
-`Key` is an alias of `core.KeyValue`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
+KeyCode is a physical key, the type of [`KeyboardEvent`](#type-keyboardevent).Code: its position on the keyboard whatever the layout (a W3C KeyboardEvent code value), one of the Code constants. Use it for shortcuts that depend on the position (WASD), and Key for those that depend on the meaning (Ctrl+Z):
 
 ```go
-type KeyValue string
+if e.Code == tela.CodeKeyW || e.Code == "ArrowUp" { moveUp() }
+```
+
+`KeyCode` is an alias of `core.CodeValue`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
+
+```go
+type CodeValue string
 ```
 
 ```go
 const (
-    // KeyUnidentified is a key with neither a name nor a character.
-    KeyUnidentified Key = "Unidentified"
+    // CodeUnidentified is a key without a W3C code value.
+    CodeUnidentified KeyCode = "Unidentified"
 
-    // Modifier keys. AltGraph is AltGr (ISO_Level3_Shift); Meta is the
-    // Windows, Command (⌘) or Super key, as browsers report it on every
-    // OS.
-    KeyAlt        Key = "Alt"
-    KeyAltGraph   Key = "AltGraph"
-    KeyCapsLock   Key = "CapsLock"
-    KeyControl    Key = "Control"
-    KeyFn         Key = "Fn"
-    KeyFnLock     Key = "FnLock"
-    KeyMeta       Key = "Meta"
-    KeyNumLock    Key = "NumLock"
-    KeyScrollLock Key = "ScrollLock"
-    KeyShift      Key = "Shift"
-    KeySymbol     Key = "Symbol"
-    KeySymbolLock Key = "SymbolLock"
-    KeyHyper      Key = "Hyper"
-    KeySuper      Key = "Super"
+    // Writing system keys (alphanumeric section). The comments give the
+    // US layout label.
+    CodeBackquote     KeyCode = "Backquote"     // `~ (半角/全角 on Japanese keyboards)
+    CodeBackslash     KeyCode = "Backslash"     // \| (# on UK layouts, row C)
+    CodeBracketLeft   KeyCode = "BracketLeft"   // [{
+    CodeBracketRight  KeyCode = "BracketRight"  // ]}
+    CodeComma         KeyCode = "Comma"         // ,<
+    CodeDigit0        KeyCode = "Digit0"        // 0)
+    CodeDigit1        KeyCode = "Digit1"        // 1!
+    CodeDigit2        KeyCode = "Digit2"        // 2@
+    CodeDigit3        KeyCode = "Digit3"        // 3#
+    CodeDigit4        KeyCode = "Digit4"        // 4$
+    CodeDigit5        KeyCode = "Digit5"        // 5%
+    CodeDigit6        KeyCode = "Digit6"        // 6^
+    CodeDigit7        KeyCode = "Digit7"        // 7&
+    CodeDigit8        KeyCode = "Digit8"        // 8*
+    CodeDigit9        KeyCode = "Digit9"        // 9(
+    CodeEqual         KeyCode = "Equal"         // =+
+    CodeIntlBackslash KeyCode = "IntlBackslash" // between left Shift and Z on ISO keyboards
+    CodeIntlRo        KeyCode = "IntlRo"        // ろ, between / and right Shift (Japanese)
+    CodeIntlYen       KeyCode = "IntlYen"       // ¥, between = and Backspace (Japanese)
+    CodeKeyA          KeyCode = "KeyA"
+    CodeKeyB          KeyCode = "KeyB"
+    CodeKeyC          KeyCode = "KeyC"
+    CodeKeyD          KeyCode = "KeyD"
+    CodeKeyE          KeyCode = "KeyE"
+    CodeKeyF          KeyCode = "KeyF"
+    CodeKeyG          KeyCode = "KeyG"
+    CodeKeyH          KeyCode = "KeyH"
+    CodeKeyI          KeyCode = "KeyI"
+    CodeKeyJ          KeyCode = "KeyJ"
+    CodeKeyK          KeyCode = "KeyK"
+    CodeKeyL          KeyCode = "KeyL"
+    CodeKeyM          KeyCode = "KeyM"
+    CodeKeyN          KeyCode = "KeyN"
+    CodeKeyO          KeyCode = "KeyO"
+    CodeKeyP          KeyCode = "KeyP"
+    CodeKeyQ          KeyCode = "KeyQ"
+    CodeKeyR          KeyCode = "KeyR"
+    CodeKeyS          KeyCode = "KeyS"
+    CodeKeyT          KeyCode = "KeyT"
+    CodeKeyU          KeyCode = "KeyU"
+    CodeKeyV          KeyCode = "KeyV"
+    CodeKeyW          KeyCode = "KeyW"
+    CodeKeyX          KeyCode = "KeyX"
+    CodeKeyY          KeyCode = "KeyY"
+    CodeKeyZ          KeyCode = "KeyZ"
+    CodeMinus         KeyCode = "Minus"     // -_
+    CodePeriod        KeyCode = "Period"    // .>
+    CodeQuote         KeyCode = "Quote"     // '"
+    CodeSemicolon     KeyCode = "Semicolon" // ;:
+    CodeSlash         KeyCode = "Slash"     // /?
 
-    // Whitespace keys (the space bar is the character " ").
-    KeyEnter Key = "Enter"
-    KeyTab   Key = "Tab"
+    // Functional keys of the alphanumeric section.
+    CodeAltLeft      KeyCode = "AltLeft"
+    CodeAltRight     KeyCode = "AltRight" // AltGr on many layouts
+    CodeBackspace    KeyCode = "Backspace"
+    CodeCapsLock     KeyCode = "CapsLock"
+    CodeContextMenu  KeyCode = "ContextMenu"
+    CodeControlLeft  KeyCode = "ControlLeft"
+    CodeControlRight KeyCode = "ControlRight"
+    CodeEnter        KeyCode = "Enter"
+    CodeMetaLeft     KeyCode = "MetaLeft"  // Windows, Command (⌘) or Super key
+    CodeMetaRight    KeyCode = "MetaRight" // Windows, Command (⌘) or Super key
+    CodeShiftLeft    KeyCode = "ShiftLeft"
+    CodeShiftRight   KeyCode = "ShiftRight"
+    CodeSpace        KeyCode = "Space"
+    CodeTab          KeyCode = "Tab"
+    CodeConvert      KeyCode = "Convert"    // 変換 (Japanese)
+    CodeKanaMode     KeyCode = "KanaMode"   // カタカナ/ひらがな/ローマ字 (Japanese)
+    CodeLang1        KeyCode = "Lang1"      // 한/영 (Korean), かな (Apple Japanese)
+    CodeLang2        KeyCode = "Lang2"      // 한자 (Korean), 英数 (Apple Japanese)
+    CodeLang3        KeyCode = "Lang3"      // カタカナ (Japanese)
+    CodeLang4        KeyCode = "Lang4"      // ひらがな (Japanese)
+    CodeLang5        KeyCode = "Lang5"      // 半角/全角 (Japanese)
+    CodeNonConvert   KeyCode = "NonConvert" // 無変換 (Japanese)
 
-    // Navigation keys.
-    KeyArrowDown  Key = "ArrowDown"
-    KeyArrowLeft  Key = "ArrowLeft"
-    KeyArrowRight Key = "ArrowRight"
-    KeyArrowUp    Key = "ArrowUp"
-    KeyEnd        Key = "End"
-    KeyHome       Key = "Home"
-    KeyPageDown   Key = "PageDown"
-    KeyPageUp     Key = "PageUp"
+    // Control pad.
+    CodeDelete   KeyCode = "Delete"
+    CodeEnd      KeyCode = "End"
+    CodeHelp     KeyCode = "Help"
+    CodeHome     KeyCode = "Home"
+    CodeInsert   KeyCode = "Insert"
+    CodePageDown KeyCode = "PageDown"
+    CodePageUp   KeyCode = "PageUp"
 
-    // Editing keys.
-    KeyBackspace Key = "Backspace"
-    KeyClear     Key = "Clear"
-    KeyCopy      Key = "Copy"
-    KeyCrSel     Key = "CrSel"
-    KeyCut       Key = "Cut"
-    KeyDelete    Key = "Delete"
-    KeyEraseEof  Key = "EraseEof"
-    KeyExSel     Key = "ExSel"
-    KeyInsert    Key = "Insert"
-    KeyPaste     Key = "Paste"
-    KeyRedo      Key = "Redo"
-    KeyUndo      Key = "Undo"
+    // Arrow pad.
+    CodeArrowDown  KeyCode = "ArrowDown"
+    CodeArrowLeft  KeyCode = "ArrowLeft"
+    CodeArrowRight KeyCode = "ArrowRight"
+    CodeArrowUp    KeyCode = "ArrowUp"
 
-    // UI keys.
-    KeyAccept      Key = "Accept"
-    KeyAgain       Key = "Again"
-    KeyAttn        Key = "Attn"
-    KeyCancel      Key = "Cancel"
-    KeyContextMenu Key = "ContextMenu"
-    KeyEscape      Key = "Escape"
-    KeyExecute     Key = "Execute"
-    KeyFind        Key = "Find"
-    KeyHelp        Key = "Help"
-    KeyPause       Key = "Pause"
-    KeyPlay        Key = "Play"
-    KeyProps       Key = "Props"
-    KeySelect      Key = "Select"
-    KeyZoomIn      Key = "ZoomIn"
-    KeyZoomOut     Key = "ZoomOut"
+    // Numpad section.
+    CodeNumLock              KeyCode = "NumLock"
+    CodeNumpad0              KeyCode = "Numpad0"
+    CodeNumpad1              KeyCode = "Numpad1"
+    CodeNumpad2              KeyCode = "Numpad2"
+    CodeNumpad3              KeyCode = "Numpad3"
+    CodeNumpad4              KeyCode = "Numpad4"
+    CodeNumpad5              KeyCode = "Numpad5"
+    CodeNumpad6              KeyCode = "Numpad6"
+    CodeNumpad7              KeyCode = "Numpad7"
+    CodeNumpad8              KeyCode = "Numpad8"
+    CodeNumpad9              KeyCode = "Numpad9"
+    CodeNumpadAdd            KeyCode = "NumpadAdd"
+    CodeNumpadBackspace      KeyCode = "NumpadBackspace"
+    CodeNumpadClear          KeyCode = "NumpadClear"
+    CodeNumpadClearEntry     KeyCode = "NumpadClearEntry"
+    CodeNumpadComma          KeyCode = "NumpadComma"
+    CodeNumpadDecimal        KeyCode = "NumpadDecimal"
+    CodeNumpadDivide         KeyCode = "NumpadDivide"
+    CodeNumpadEnter          KeyCode = "NumpadEnter"
+    CodeNumpadEqual          KeyCode = "NumpadEqual"
+    CodeNumpadHash           KeyCode = "NumpadHash"
+    CodeNumpadMemoryAdd      KeyCode = "NumpadMemoryAdd"
+    CodeNumpadMemoryClear    KeyCode = "NumpadMemoryClear"
+    CodeNumpadMemoryRecall   KeyCode = "NumpadMemoryRecall"
+    CodeNumpadMemoryStore    KeyCode = "NumpadMemoryStore"
+    CodeNumpadMemorySubtract KeyCode = "NumpadMemorySubtract"
+    CodeNumpadMultiply       KeyCode = "NumpadMultiply"
+    CodeNumpadParenLeft      KeyCode = "NumpadParenLeft"
+    CodeNumpadParenRight     KeyCode = "NumpadParenRight"
+    CodeNumpadStar           KeyCode = "NumpadStar"
+    CodeNumpadSubtract       KeyCode = "NumpadSubtract"
 
-    // Device keys.
-    KeyBrightnessDown Key = "BrightnessDown"
-    KeyBrightnessUp   Key = "BrightnessUp"
-    KeyEject          Key = "Eject"
-    KeyLogOff         Key = "LogOff"
-    KeyPower          Key = "Power"
-    KeyPowerOff       Key = "PowerOff"
-    KeyPrintScreen    Key = "PrintScreen"
-    KeyHibernate      Key = "Hibernate"
-    KeyStandby        Key = "Standby"
-    KeyWakeUp         Key = "WakeUp"
+    // Function section.
+    CodeEscape      KeyCode = "Escape"
+    CodeF1          KeyCode = "F1"
+    CodeF2          KeyCode = "F2"
+    CodeF3          KeyCode = "F3"
+    CodeF4          KeyCode = "F4"
+    CodeF5          KeyCode = "F5"
+    CodeF6          KeyCode = "F6"
+    CodeF7          KeyCode = "F7"
+    CodeF8          KeyCode = "F8"
+    CodeF9          KeyCode = "F9"
+    CodeF10         KeyCode = "F10"
+    CodeF11         KeyCode = "F11"
+    CodeF12         KeyCode = "F12"
+    CodeF13         KeyCode = "F13"
+    CodeF14         KeyCode = "F14"
+    CodeF15         KeyCode = "F15"
+    CodeF16         KeyCode = "F16"
+    CodeF17         KeyCode = "F17"
+    CodeF18         KeyCode = "F18"
+    CodeF19         KeyCode = "F19"
+    CodeF20         KeyCode = "F20"
+    CodeF21         KeyCode = "F21"
+    CodeF22         KeyCode = "F22"
+    CodeF23         KeyCode = "F23"
+    CodeF24         KeyCode = "F24"
+    CodeFn          KeyCode = "Fn"
+    CodeFnLock      KeyCode = "FnLock"
+    CodePrintScreen KeyCode = "PrintScreen"
+    CodeScrollLock  KeyCode = "ScrollLock"
+    CodePause       KeyCode = "Pause"
 
-    // IME and composition keys. Dead is a dead key (a pending accent or
-    // other combining mark; the next key types the result).
-    KeyAllCandidates     Key = "AllCandidates"
-    KeyAlphanumeric      Key = "Alphanumeric"
-    KeyCodeInput         Key = "CodeInput"
-    KeyCompose           Key = "Compose"
-    KeyConvert           Key = "Convert"
-    KeyDead              Key = "Dead"
-    KeyFinalMode         Key = "FinalMode"
-    KeyGroupFirst        Key = "GroupFirst"
-    KeyGroupLast         Key = "GroupLast"
-    KeyGroupNext         Key = "GroupNext"
-    KeyGroupPrevious     Key = "GroupPrevious"
-    KeyModeChange        Key = "ModeChange"
-    KeyNextCandidate     Key = "NextCandidate"
-    KeyNonConvert        Key = "NonConvert"
-    KeyPreviousCandidate Key = "PreviousCandidate"
-    KeyProcess           Key = "Process"
-    KeySingleCandidate   Key = "SingleCandidate"
-    KeyHangulMode        Key = "HangulMode"
-    KeyHanjaMode         Key = "HanjaMode"
-    KeyJunjaMode         Key = "JunjaMode"
-    KeyEisu              Key = "Eisu"
-    KeyHankaku           Key = "Hankaku"
-    KeyHiragana          Key = "Hiragana"
-    KeyHiraganaKatakana  Key = "HiraganaKatakana"
-    KeyKanaMode          Key = "KanaMode"
-    KeyKanjiMode         Key = "KanjiMode"
-    KeyKatakana          Key = "Katakana"
-    KeyRomaji            Key = "Romaji"
-    KeyZenkaku           Key = "Zenkaku"
-    KeyZenkakuHankaku    Key = "ZenkakuHankaku"
+    // Media keys.
+    CodeBrowserBack        KeyCode = "BrowserBack"
+    CodeBrowserFavorites   KeyCode = "BrowserFavorites"
+    CodeBrowserForward     KeyCode = "BrowserForward"
+    CodeBrowserHome        KeyCode = "BrowserHome"
+    CodeBrowserRefresh     KeyCode = "BrowserRefresh"
+    CodeBrowserSearch      KeyCode = "BrowserSearch"
+    CodeBrowserStop        KeyCode = "BrowserStop"
+    CodeEject              KeyCode = "Eject"
+    CodeLaunchApp1         KeyCode = "LaunchApp1" // often "My Computer"
+    CodeLaunchApp2         KeyCode = "LaunchApp2" // often "Calculator"
+    CodeLaunchMail         KeyCode = "LaunchMail"
+    CodeMediaPlayPause     KeyCode = "MediaPlayPause"
+    CodeMediaSelect        KeyCode = "MediaSelect"
+    CodeMediaStop          KeyCode = "MediaStop"
+    CodeMediaTrackNext     KeyCode = "MediaTrackNext"
+    CodeMediaTrackPrevious KeyCode = "MediaTrackPrevious"
+    CodePower              KeyCode = "Power"
+    CodeSleep              KeyCode = "Sleep"
+    CodeAudioVolumeDown    KeyCode = "AudioVolumeDown"
+    CodeAudioVolumeMute    KeyCode = "AudioVolumeMute"
+    CodeAudioVolumeUp      KeyCode = "AudioVolumeUp"
+    CodeWakeUp             KeyCode = "WakeUp"
 
-    // General-purpose function keys.
-    KeyF1  Key = "F1"
-    KeyF2  Key = "F2"
-    KeyF3  Key = "F3"
-    KeyF4  Key = "F4"
-    KeyF5  Key = "F5"
-    KeyF6  Key = "F6"
-    KeyF7  Key = "F7"
-    KeyF8  Key = "F8"
-    KeyF9  Key = "F9"
-    KeyF10 Key = "F10"
-    KeyF11 Key = "F11"
-    KeyF12 Key = "F12"
-    KeyF13 Key = "F13"
-    KeyF14 Key = "F14"
-    KeyF15 Key = "F15"
-    KeyF16 Key = "F16"
-    KeyF17 Key = "F17"
-    KeyF18 Key = "F18"
-    KeyF19 Key = "F19"
-    KeyF20 Key = "F20"
-    KeyF21 Key = "F21"
-    KeyF22 Key = "F22"
-    KeyF23 Key = "F23"
-    KeyF24 Key = "F24"
-
-    // Multimedia keys.
-    KeyClose              Key = "Close"
-    KeyMailForward        Key = "MailForward"
-    KeyMailReply          Key = "MailReply"
-    KeyMailSend           Key = "MailSend"
-    KeyMediaClose         Key = "MediaClose"
-    KeyMediaFastForward   Key = "MediaFastForward"
-    KeyMediaPause         Key = "MediaPause"
-    KeyMediaPlay          Key = "MediaPlay"
-    KeyMediaPlayPause     Key = "MediaPlayPause"
-    KeyMediaRecord        Key = "MediaRecord"
-    KeyMediaRewind        Key = "MediaRewind"
-    KeyMediaStop          Key = "MediaStop"
-    KeyMediaTrackNext     Key = "MediaTrackNext"
-    KeyMediaTrackPrevious Key = "MediaTrackPrevious"
-    KeyNew                Key = "New"
-    KeyOpen               Key = "Open"
-    KeyPrint              Key = "Print"
-    KeySave               Key = "Save"
-    KeySpellCheck         Key = "SpellCheck"
-
-    // Audio keys.
-    KeyAudioVolumeDown      Key = "AudioVolumeDown"
-    KeyAudioVolumeUp        Key = "AudioVolumeUp"
-    KeyAudioVolumeMute      Key = "AudioVolumeMute"
-    KeyMicrophoneVolumeMute Key = "MicrophoneVolumeMute"
-
-    // Application launch keys.
-    KeyLaunchApplication1  Key = "LaunchApplication1"
-    KeyLaunchApplication2  Key = "LaunchApplication2"
-    KeyLaunchCalendar      Key = "LaunchCalendar"
-    KeyLaunchMail          Key = "LaunchMail"
-    KeyLaunchMediaPlayer   Key = "LaunchMediaPlayer"
-    KeyLaunchMusicPlayer   Key = "LaunchMusicPlayer"
-    KeyLaunchPhone         Key = "LaunchPhone"
-    KeyLaunchScreenSaver   Key = "LaunchScreenSaver"
-    KeyLaunchSpreadsheet   Key = "LaunchSpreadsheet"
-    KeyLaunchWebBrowser    Key = "LaunchWebBrowser"
-    KeyLaunchWebCam        Key = "LaunchWebCam"
-    KeyLaunchWordProcessor Key = "LaunchWordProcessor"
-
-    // Browser keys.
-    KeyBrowserBack      Key = "BrowserBack"
-    KeyBrowserFavorites Key = "BrowserFavorites"
-    KeyBrowserForward   Key = "BrowserForward"
-    KeyBrowserHome      Key = "BrowserHome"
-    KeyBrowserRefresh   Key = "BrowserRefresh"
-    KeyBrowserSearch    Key = "BrowserSearch"
-    KeyBrowserStop      Key = "BrowserStop"
+    // Legacy, non-standard and special keys.
+    CodeHyper    KeyCode = "Hyper"
+    CodeSuper    KeyCode = "Super"
+    CodeTurbo    KeyCode = "Turbo"
+    CodeAbort    KeyCode = "Abort"
+    CodeResume   KeyCode = "Resume"
+    CodeSuspend  KeyCode = "Suspend"
+    CodeAgain    KeyCode = "Again"
+    CodeCopy     KeyCode = "Copy"
+    CodeCut      KeyCode = "Cut"
+    CodeFind     KeyCode = "Find"
+    CodeOpen     KeyCode = "Open"
+    CodePaste    KeyCode = "Paste"
+    CodeProps    KeyCode = "Props"
+    CodeSelect   KeyCode = "Select"
+    CodeUndo     KeyCode = "Undo"
+    CodeHiragana KeyCode = "Hiragana"
+    CodeKatakana KeyCode = "Katakana"
 )
 ```
 
-Named keys: the values of KeyboardEvent.Key that are not characters (W3C UI Events KeyboardEvent key values, <https://www.w3.org/TR/uievents-key/>). A key that produces a character has that character as its Key ("a", "A", "1", "é", and " " for the space bar), so compare with a string literal: e.Key == "z". Key is a string type: e.Key == "Enter" and e.Key == tela.KeyEnter mean the same.
+Physical key codes: the values of KeyboardEvent.Code (W3C UI Events KeyboardEvent code values, <https://www.w3.org/TR/uievents-code/>), the position of the key whatever the layout: CodeKeyA is the key labeled A on a US keyboard (it types "q" on AZERTY). KeyCode is a string type: e.Code == "KeyS" and e.Code == tela.CodeKeyS mean the same.
 
 ### type KeyLocation
 
@@ -2258,6 +2697,217 @@ func (l KeyLocation) String() string
 ```
 
 String returns "standard", "left", "right" or "numpad".
+
+### type KeyName
+
+```go
+type KeyName = core.KeyValue
+```
+
+KeyName is a logical key, the type of [`KeyboardEvent`](#type-keyboardevent).Key: what the key means with the active layout and modifiers (a W3C KeyboardEvent key value). It is a named key, one of the Key constants ("Enter", "Escape", "ArrowLeft", "Shift"), or the character the key types ("a", "A", "é", " " for the space bar). Ctrl does not change it: Ctrl+S has Key "s". Compare it with a constant or a string literal:
+
+```go
+if e.Key == tela.KeyEnter || e.Key == "+" { ... }
+```
+
+`KeyName` is an alias of `core.KeyValue`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
+
+```go
+type KeyValue string
+```
+
+```go
+const (
+    // KeyUnidentified is a key with neither a name nor a character.
+    KeyUnidentified KeyName = "Unidentified"
+
+    // Modifier keys. AltGraph is AltGr (ISO_Level3_Shift); Meta is the
+    // Windows, Command (⌘) or Super key, as browsers report it on every
+    // OS.
+    KeyAlt        KeyName = "Alt"
+    KeyAltGraph   KeyName = "AltGraph"
+    KeyCapsLock   KeyName = "CapsLock"
+    KeyControl    KeyName = "Control"
+    KeyFn         KeyName = "Fn"
+    KeyFnLock     KeyName = "FnLock"
+    KeyMeta       KeyName = "Meta"
+    KeyNumLock    KeyName = "NumLock"
+    KeyScrollLock KeyName = "ScrollLock"
+    KeyShift      KeyName = "Shift"
+    KeySymbol     KeyName = "Symbol"
+    KeySymbolLock KeyName = "SymbolLock"
+    KeyHyper      KeyName = "Hyper"
+    KeySuper      KeyName = "Super"
+
+    // Whitespace keys (the space bar is the character " ").
+    KeyEnter KeyName = "Enter"
+    KeyTab   KeyName = "Tab"
+
+    // Navigation keys.
+    KeyArrowDown  KeyName = "ArrowDown"
+    KeyArrowLeft  KeyName = "ArrowLeft"
+    KeyArrowRight KeyName = "ArrowRight"
+    KeyArrowUp    KeyName = "ArrowUp"
+    KeyEnd        KeyName = "End"
+    KeyHome       KeyName = "Home"
+    KeyPageDown   KeyName = "PageDown"
+    KeyPageUp     KeyName = "PageUp"
+
+    // Editing keys.
+    KeyBackspace KeyName = "Backspace"
+    KeyClear     KeyName = "Clear"
+    KeyCopy      KeyName = "Copy"
+    KeyCrSel     KeyName = "CrSel"
+    KeyCut       KeyName = "Cut"
+    KeyDelete    KeyName = "Delete"
+    KeyEraseEof  KeyName = "EraseEof"
+    KeyExSel     KeyName = "ExSel"
+    KeyInsert    KeyName = "Insert"
+    KeyPaste     KeyName = "Paste"
+    KeyRedo      KeyName = "Redo"
+    KeyUndo      KeyName = "Undo"
+
+    // UI keys.
+    KeyAccept      KeyName = "Accept"
+    KeyAgain       KeyName = "Again"
+    KeyAttn        KeyName = "Attn"
+    KeyCancel      KeyName = "Cancel"
+    KeyContextMenu KeyName = "ContextMenu"
+    KeyEscape      KeyName = "Escape"
+    KeyExecute     KeyName = "Execute"
+    KeyFind        KeyName = "Find"
+    KeyHelp        KeyName = "Help"
+    KeyPause       KeyName = "Pause"
+    KeyPlay        KeyName = "Play"
+    KeyProps       KeyName = "Props"
+    KeySelect      KeyName = "Select"
+    KeyZoomIn      KeyName = "ZoomIn"
+    KeyZoomOut     KeyName = "ZoomOut"
+
+    // Device keys.
+    KeyBrightnessDown KeyName = "BrightnessDown"
+    KeyBrightnessUp   KeyName = "BrightnessUp"
+    KeyEject          KeyName = "Eject"
+    KeyLogOff         KeyName = "LogOff"
+    KeyPower          KeyName = "Power"
+    KeyPowerOff       KeyName = "PowerOff"
+    KeyPrintScreen    KeyName = "PrintScreen"
+    KeyHibernate      KeyName = "Hibernate"
+    KeyStandby        KeyName = "Standby"
+    KeyWakeUp         KeyName = "WakeUp"
+
+    // IME and composition keys. Dead is a dead key (a pending accent or
+    // other combining mark; the next key types the result).
+    KeyAllCandidates     KeyName = "AllCandidates"
+    KeyAlphanumeric      KeyName = "Alphanumeric"
+    KeyCodeInput         KeyName = "CodeInput"
+    KeyCompose           KeyName = "Compose"
+    KeyConvert           KeyName = "Convert"
+    KeyDead              KeyName = "Dead"
+    KeyFinalMode         KeyName = "FinalMode"
+    KeyGroupFirst        KeyName = "GroupFirst"
+    KeyGroupLast         KeyName = "GroupLast"
+    KeyGroupNext         KeyName = "GroupNext"
+    KeyGroupPrevious     KeyName = "GroupPrevious"
+    KeyModeChange        KeyName = "ModeChange"
+    KeyNextCandidate     KeyName = "NextCandidate"
+    KeyNonConvert        KeyName = "NonConvert"
+    KeyPreviousCandidate KeyName = "PreviousCandidate"
+    KeyProcess           KeyName = "Process"
+    KeySingleCandidate   KeyName = "SingleCandidate"
+    KeyHangulMode        KeyName = "HangulMode"
+    KeyHanjaMode         KeyName = "HanjaMode"
+    KeyJunjaMode         KeyName = "JunjaMode"
+    KeyEisu              KeyName = "Eisu"
+    KeyHankaku           KeyName = "Hankaku"
+    KeyHiragana          KeyName = "Hiragana"
+    KeyHiraganaKatakana  KeyName = "HiraganaKatakana"
+    KeyKanaMode          KeyName = "KanaMode"
+    KeyKanjiMode         KeyName = "KanjiMode"
+    KeyKatakana          KeyName = "Katakana"
+    KeyRomaji            KeyName = "Romaji"
+    KeyZenkaku           KeyName = "Zenkaku"
+    KeyZenkakuHankaku    KeyName = "ZenkakuHankaku"
+
+    // General-purpose function keys.
+    KeyF1  KeyName = "F1"
+    KeyF2  KeyName = "F2"
+    KeyF3  KeyName = "F3"
+    KeyF4  KeyName = "F4"
+    KeyF5  KeyName = "F5"
+    KeyF6  KeyName = "F6"
+    KeyF7  KeyName = "F7"
+    KeyF8  KeyName = "F8"
+    KeyF9  KeyName = "F9"
+    KeyF10 KeyName = "F10"
+    KeyF11 KeyName = "F11"
+    KeyF12 KeyName = "F12"
+    KeyF13 KeyName = "F13"
+    KeyF14 KeyName = "F14"
+    KeyF15 KeyName = "F15"
+    KeyF16 KeyName = "F16"
+    KeyF17 KeyName = "F17"
+    KeyF18 KeyName = "F18"
+    KeyF19 KeyName = "F19"
+    KeyF20 KeyName = "F20"
+    KeyF21 KeyName = "F21"
+    KeyF22 KeyName = "F22"
+    KeyF23 KeyName = "F23"
+    KeyF24 KeyName = "F24"
+
+    // Multimedia keys.
+    KeyClose              KeyName = "Close"
+    KeyMailForward        KeyName = "MailForward"
+    KeyMailReply          KeyName = "MailReply"
+    KeyMailSend           KeyName = "MailSend"
+    KeyMediaClose         KeyName = "MediaClose"
+    KeyMediaFastForward   KeyName = "MediaFastForward"
+    KeyMediaPause         KeyName = "MediaPause"
+    KeyMediaPlay          KeyName = "MediaPlay"
+    KeyMediaPlayPause     KeyName = "MediaPlayPause"
+    KeyMediaRecord        KeyName = "MediaRecord"
+    KeyMediaRewind        KeyName = "MediaRewind"
+    KeyMediaStop          KeyName = "MediaStop"
+    KeyMediaTrackNext     KeyName = "MediaTrackNext"
+    KeyMediaTrackPrevious KeyName = "MediaTrackPrevious"
+    KeyNew                KeyName = "New"
+    KeyOpen               KeyName = "Open"
+    KeyPrint              KeyName = "Print"
+    KeySave               KeyName = "Save"
+    KeySpellCheck         KeyName = "SpellCheck"
+
+    // Audio keys.
+    KeyAudioVolumeDown      KeyName = "AudioVolumeDown"
+    KeyAudioVolumeUp        KeyName = "AudioVolumeUp"
+    KeyAudioVolumeMute      KeyName = "AudioVolumeMute"
+    KeyMicrophoneVolumeMute KeyName = "MicrophoneVolumeMute"
+
+    // Application launch keys.
+    KeyLaunchApplication1  KeyName = "LaunchApplication1"
+    KeyLaunchApplication2  KeyName = "LaunchApplication2"
+    KeyLaunchCalendar      KeyName = "LaunchCalendar"
+    KeyLaunchMail          KeyName = "LaunchMail"
+    KeyLaunchMediaPlayer   KeyName = "LaunchMediaPlayer"
+    KeyLaunchMusicPlayer   KeyName = "LaunchMusicPlayer"
+    KeyLaunchPhone         KeyName = "LaunchPhone"
+    KeyLaunchScreenSaver   KeyName = "LaunchScreenSaver"
+    KeyLaunchSpreadsheet   KeyName = "LaunchSpreadsheet"
+    KeyLaunchWebBrowser    KeyName = "LaunchWebBrowser"
+    KeyLaunchWebCam        KeyName = "LaunchWebCam"
+    KeyLaunchWordProcessor KeyName = "LaunchWordProcessor"
+
+    // Browser keys.
+    KeyBrowserBack      KeyName = "BrowserBack"
+    KeyBrowserFavorites KeyName = "BrowserFavorites"
+    KeyBrowserForward   KeyName = "BrowserForward"
+    KeyBrowserHome      KeyName = "BrowserHome"
+    KeyBrowserRefresh   KeyName = "BrowserRefresh"
+    KeyBrowserSearch    KeyName = "BrowserSearch"
+    KeyBrowserStop      KeyName = "BrowserStop"
+)
+```
+
+Named keys: the values of KeyboardEvent.Key that are not characters (W3C UI Events KeyboardEvent key values, <https://www.w3.org/TR/uievents-key/>). A key that produces a character has that character as its Key ("a", "A", "1", "é", and " " for the space bar), so compare with a string literal: e.Key == "z". KeyName is a string type: e.Key == "Enter" and e.Key == tela.KeyEnter mean the same.
 
 ### type KeyboardEvent
 
@@ -2454,7 +3104,7 @@ type Node = core.Node
 
 Node is an immutable, cheap description of a piece of UI: an element (h.Div), a text (h.Text), a component or a fragment. Function components return one, and every build creates new ones; the persistent state lives elsewhere, keyed by position and key (ARCHITECTURE section 6).
 
-The zero Node renders nothing. As a child of an element it keeps the positions of its siblings, so h.If(cond, node) does not remount the siblings when cond changes.
+The zero Node renders nothing. As a child of an element it keeps the positions of its siblings, so h.If(cond, node) does not remount the siblings when cond changes. A Node is a [`Component`](#type-component) whose Build returns the node itself.
 
 `Node` is an alias of `core.Node`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
 
@@ -2467,21 +3117,23 @@ type Node struct {
 #### func C
 
 ```go
-func C(fn func() Node) Node
+func C(fn func() Node, key ...Child) Node
 ```
 
-C returns a node that builds fn as a component with its own state: a component boundary (ARCHITECTURE section 7). Calling fn() directly instead runs it inside the caller's build, as a custom hook whose hooks belong to the caller.
+C returns a node that builds fn as a component with its own state: a component boundary (ARCHITECTURE section 7). Calling fn() directly instead runs it inside the caller's build, so its hooks would take the caller's slots: dev mode panics when a hook is called from a function that is neither the component being built (or a function literal inside it) nor a custom hook named UseXxx or useXxx, and says to wrap it.
 
 ```go
 Div(tela.C(Header), tela.C(Body))
 ```
+
+The optional last argument is the component's key, h.Key(id), for a component in a list: tela.C(Row, Key(id)) is tela.WithKey(tela.C(Row), id). Anything else but Key panics.
 
 A C component builds whenever its parent builds, since fn may capture values that changed; use [`CP`](#func-cp) for automatic skipping. Only the very same node (one kept in a variable or a [`UseMemo`](#func-usememo)) is not built again.
 
 #### func CP
 
 ```go
-func CP[P comparable](fn func(P) Node, props P) Node
+func CP[P comparable](fn func(P) Node, props P, key ...Child) Node
 ```
 
 CP returns a node that builds fn(props) as a component with its own state. When its parent builds again with props == to the previous ones, and neither its state nor a context it reads changed, the build is skipped (Jetpack Compose's automatic skipping): free memoization.
@@ -2497,12 +3149,39 @@ func Card(p CardProps) tela.Node { ... }
 tela.CP(Card, CardProps{Title: "Inbox", OnOpen: onOpen})
 ```
 
-Give CP a named function and pass everything it uses in its props: variables captured by a closure are not compared, so dev mode (TELA_DEV=1) reports anonymous functions once per call site. Keep props comparable by passing [`Callback`](#type-callback) values instead of funcs, and IDs instead of slices or maps; a props value whose == panics counts as changed.
+Give CP a named function and pass everything it uses in its props: variables captured by a closure are not compared, so dev mode reports anonymous functions once per call site. Keep props comparable by passing [`Callback`](#type-callback) values instead of funcs, and IDs instead of slices or maps; a props value whose == panics counts as changed.
+
+The optional last argument is the component's key, h.Key(id), for the items of a list: tela.CP(Row, RowProps{...}, Key(row.ID)) is tela.WithKey(tela.CP(Row, RowProps{...}), row.ID). Anything else but Key panics; the key is not a prop of the component and is not compared with the props.
+
+**Example (key)**
+
+```go
+t := &exampleT{}
+defer t.close()
+var set tela.Setter[[]exampleRowProps]
+list := func() tela.Node {
+    rows, s := tela.UseState([]exampleRowProps{{1, "Ada"}, {2, "Grace"}})
+    set = s
+    nodes := make([]tela.Node, len(rows))
+    for i, r := range rows {
+        // The key goes last: it is not a prop of the row.
+        nodes[i] = tela.CP(exampleRow, r, Key(r.ID))
+    }
+    return Div(Nodes(nodes))
+}
+app := telatest.Mount(t, tela.C(list))
+app.Click(telatest.ByText("Grace 0")) // Grace has been clicked once
+set.Set([]exampleRowProps{{2, "Grace"}, {1, "Ada"}})
+fmt.Println(app.AriaSnapshot())
+// Output:
+// - button "Grace 1"
+// - button "Ada 0"
+```
 
 #### func Memo
 
 ```go
-func Memo[P any](fn func(P) Node, props P, equal func(a, b P) bool) Node
+func Memo[P any](fn func(P) Node, props P, equal func(a, b P) bool, key ...Child) Node
 ```
 
 Memo is [`CP`](#func-cp) for props that are not comparable, or that compare in another way: the build is skipped when equal(old, new) reports them equal. equal must be pure.
@@ -2513,13 +3192,29 @@ tela.Memo(Chart, ChartProps{Points: pts}, func(a, b ChartProps) bool {
 })
 ```
 
+Like [`CP`](#func-cp), it takes an optional last argument, the key h.Key(id).
+
 #### func WithKey
 
 ```go
-func WithKey(n Node, k any) Node
+func WithKey[K comparable](c Component, k K) Node
 ```
 
-WithKey returns a copy of n with the key k, whatever its kind. Use it to key a node that cannot take the h.Key prop, such as a component or a fragment. k must be a non-nil comparable value, such as an ID; otherwise WithKey panics.
+WithKey returns the node of c with the key k, whatever its kind: a node that cannot take the h.Key prop (a component or a fragment), or a struct component, WithKey(Card{...}, id), which it also turns into a [`Node`](#type-node) (for h.Map and other places that want one). k is a comparable value, such as an ID: a slice or a map does not compile, and a nil interface, or one holding a value that cannot be compared, panics. A nil c or the zero Node give the zero Node; a [`Prop`](#type-prop) panics.
+
+```go
+Map(cards, func(c CardData) tela.Node {
+    return tela.WithKey(Card{Title: c.Title}, c.ID)
+})
+```
+
+#### func (Node) Build
+
+```go
+func (n Node) Build() Node
+```
+
+Build returns n itself: a Node is a Component that renders as itself.
 
 #### func (Node) IsZero
 
@@ -2675,22 +3370,88 @@ func (k PointerKind) String() string
 
 String returns "mouse", "touch" or "pen".
 
+### type Preview
+
+```go
+type Preview struct {
+    // Root is the screen. It must not be nil.
+    Root Component
+    // Wrap, when not nil, receives the node of Root and returns what is
+    // mounted instead, normally Root inside the Provider of every context
+    // it reads. It runs each time the preview builds and may not use
+    // hooks: put state in a component.
+    Wrap func(Node) Node
+}
+```
+
+Preview is one screen of a package for `tela snapshot`, `tela inspect` and [`Previews`](#type-previews): the component to show, and optionally a wrapper that supplies what the screen reads from context.
+
+Root is a [`Component`](#type-component): a node such as tela.C(Settings), or a struct component value. The local state of a preview is seeded through the fields of a struct component, with no global:
+
+```go
+type Main struct{ InitialTab string }
+
+func (m Main) Build() tela.Node {
+    tab, setTab := tela.UseState(m.InitialTab)
+    ...
+}
+
+var Previews = tela.Previews{
+    "open": {Root: Main{InitialTab: "open"}},
+}
+```
+
+State that comes from a context is seeded with Wrap, which receives the root as a node and returns it inside the providers the screen needs:
+
+```go
+var Previews = tela.Previews{
+    "mocked": {
+        Root: Main{},
+        Wrap: func(n tela.Node) tela.Node { return AppState.Provider(mockState, n) },
+    },
+}
+```
+
+A Preview is itself a Component that builds Wrap(Root): the CLI mounts exactly that, and a test mounts a preview the way the CLI does with telatest.Mount(t, Previews\["mocked"\]).
+
+**Example**
+
+```go
+// A Preview is a Component: mount it as `tela snapshot` does.
+for _, name := range inboxPreviews.Names() {
+    yaml, _ := telatest.AriaSnapshot(inboxPreviews[name])
+    fmt.Printf("%s: %s\n", name, strings.TrimPrefix(yaml, "- text: "))
+}
+// Output:
+// closed: guest sees the closed tab
+// mocked: Ana sees the open tab
+// open: guest sees the open tab
+```
+
+#### func (Preview) Build
+
+```go
+func (p Preview) Build() Node
+```
+
+Build returns the node the preview mounts: Root, or Wrap(Root) when Wrap is set. It panics when Root is nil.
+
 ### type Previews
 
 ```go
-type Previews map[string]func() Node
+type Previews map[string]Preview
 ```
 
 Previews are the named screens of a package, for `tela snapshot` and `tela inspect` (ARCHITECTURE section 17). Define one as a package-level variable called Previews:
 
 ```go
 var Previews = tela.Previews{
-    "Login":    LoginScreen,
-    "Settings": SettingsScreen,
+    "Login":    {Root: tela.C(LoginScreen)},
+    "Settings": {Root: Settings{InitialTab: "account"}},
 }
 ```
 
-Each function builds a screen as a component, so it may use hooks. The CLI renders the preview selected with --preview NAME; without the flag it renders the first name in byte order (see [`Previews.Names`](#func-previews-names)), so a name such as "1 Login" can pick the default. A package with a single screen can define `func Preview() tela.Node` instead.
+Each Root is a component, so it may use hooks. The CLI renders the preview selected with --preview NAME; without the flag it renders the first name in byte order (see [`Previews.Names`](#func-previews-names)), so a name such as "1 Login" can pick the default. A package with a single screen can define `func Preview() tela.Node` (or tela.Component) instead. See [`Preview`](#type-preview) to start a screen in a given state.
 
 **Example**
 
@@ -2698,7 +3459,10 @@ Each function builds a screen as a component, so it may use hooks. The CLI rende
 login := func() tela.Node { return core.Text("Login") }
 settings := func() tela.Node { return core.Text("Settings") }
 
-previews := tela.Previews{"Settings": settings, "Login": login}
+previews := tela.Previews{
+    "Settings": {Root: tela.C(settings)},
+    "Login":    {Root: tela.C(login)},
+}
 // `tela snapshot` renders the first name unless --preview says otherwise.
 fmt.Println(previews.Names())
 // Output: [Login Settings]
@@ -2718,7 +3482,7 @@ Names returns the preview names in the order the CLI uses: sorted by bytes. The 
 type Prop = core.Prop
 ```
 
-Prop is a property of an element: classes, typed style, key, event handlers, an image source. Built by the functions of package h.
+Prop is a property of an element: classes, typed style, key, event handlers, an image source. Built by the functions of package h. A Prop is a [`Child`](#type-child) (and, by its method set, a [`Component`](#type-component), although it renders nothing: dev mode reports one held by a field of type Component).
 
 `Prop` is an alias of `core.Prop`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
 
@@ -2727,6 +3491,14 @@ type Prop struct {
     // contains filtered or unexported fields
 }
 ```
+
+#### func (Prop) Build
+
+```go
+func (p Prop) Build() Node
+```
+
+Build returns a node that holds p: given to an element (or to a Fragment, a Provider or a Presence, which take Key only) it applies like p itself; mounted on its own it panics, since a prop renders nothing. It is what makes Prop a Child.
 
 ### type Rect
 
@@ -2795,6 +3567,24 @@ renders := tela.UseRef(0)
 renders.Current++
 ```
 
+### type SchemeColor
+
+```go
+type SchemeColor = core.SchemeColor
+```
+
+SchemeColor is the value of a theme color in the light and the dark color scheme.
+
+```go
+tela.SchemeColor{Light: tela.Hex("#fafafa"), Dark: tela.Hex("#0a0a0a")}
+```
+
+`SchemeColor` is an alias of `core.SchemeColor`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
+
+```go
+type SchemeColor = style.SchemeColor
+```
+
 ### type ScrollAlign
 
 ```go
@@ -2848,7 +3638,9 @@ Div(Class("h-96 overflow-y-auto"), OnScroll(func(e tela.ScrollEvent) {
 ```go
 type ScrollEvent struct {
     // ScrollLeft and ScrollTop are the scroll offsets: how far the
-    // content is scrolled from its start.
+    // content is scrolled from its start. In a right-to-left container
+    // (Dir("rtl")) the start is the right: ScrollLeft is 0 there and
+    // negative toward the left, as in the DOM.
     ScrollLeft, ScrollTop float32
     // ScrollWidth and ScrollHeight are the size of the scrollable content
     // (at least the client size); the largest offsets are ScrollWidth -
@@ -2932,7 +3724,7 @@ StopPropagation stops the event from bubbling (see MouseEvent).
 type Setter[T any] = core.Setter[T]
 ```
 
-Setter sets the state of one [`UseState`](#func-usestate) slot. It is a small comparable value, the same on every build of the slot, so it can be stored, passed to goroutines and put in props compared by [`CP`](#func-cp). Its methods are safe from any goroutine: they queue the update and wake the UI thread, which applies the queued updates in order before the next build. Updates to a component that has been unmounted are dropped. The zero Setter is not tied to any state; its methods panic.
+Setter sets the state of one [`UseState`](#func-usestate) slot. It is a small comparable value, the same on every build of the slot, so it can be stored, passed to goroutines and put in props compared by [`CP`](#func-cp). Its methods are safe from any goroutine: they queue the update and wake the UI thread, which applies the queued updates in order before the next build. Updates to a component that has been unmounted are dropped. The zero Setter is not tied to any state; its methods panic, and IsZero reports it (a Setter field left unset, or one read from a context default without a Provider).
 
 ```go
 setCount.Set(0)
@@ -2968,6 +3760,14 @@ func Counter() tela.Node {
 Use setCount.Update(func(n int) int { return n + 1 }) when the new state depends on the old one and several updates may be queued before the next build (from goroutines, or several events in one frame).
 
 Hooks follow React's rules: call them at the top level of a component function, in the same order on every build, never inside conditions or loops. UseState panics when called outside a component build or when the call order changed since the previous build.
+
+#### func (Setter) IsZero
+
+```go
+func (st Setter[T]) IsZero() bool
+```
+
+IsZero reports whether st is the zero Setter, which is not tied to any state: its methods panic. A Setter left unset in a struct, or read from a context default without a Provider, is zero.
 
 #### func (Setter) Set
 
@@ -3027,13 +3827,14 @@ t := &exampleT{}
 defer t.close()
 var size *tela.Value[tela.Size]
 app := telatest.Mount(t, tela.C(func() tela.Node {
-    size = tela.UseSpring(tela.Size{Width: 100, Height: 40}, tela.Size{Width: 200, Height: 120})
+    size = tela.UseSpring(tela.Size{Width: 200, Height: 120}, tela.Initial(tela.Size{Width: 100, Height: 40}))
     return Div(Class("rounded-lg bg-sky-500"), Style(
         tela.WidthFn(func() float32 { return size.Get().Width }),
         tela.HeightFn(func() float32 { return size.Get().Height })))
 }))
 // Mount settles: the spring from the initial size to the target ended.
-_, _, w, h := app.Bounds(telatest.ByClass("bg-sky-500"))
+wBox := app.Bounds(telatest.ByClass("bg-sky-500"))
+w, h := wBox.Width, wBox.Height
 fmt.Println(w, h)
 // Output: 200 120
 ```
@@ -3041,17 +3842,33 @@ fmt.Println(w, h)
 ### type StyleProp
 
 ```go
-type StyleProp = style.Op
+type StyleProp = core.StyleProp
 ```
 
 StyleProp is one typed style declaration, built by the functions below and passed to h.Style. Typed props apply after the element's classes, so they win over a class that sets the same property; use them for values that come from code (a measured width, a color from state). Lengths are logical pixels.
 
-`StyleProp` is an alias of `style.Op`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
+A StyleProp is a [`Child`](#type-child): besides h.Style(tela.Width(10)), an element takes it directly, Div(tela.Width(10), tela.Bg(c)), which is the same (and h.If(cond, tela.Opacity(0.5)) works). [`Box`](#func-box) and [`WH`](#func-wh) return a StyleProp of several declarations.
+
+`StyleProp` is an alias of `core.StyleProp`, declared in an internal package of the module. pkg.go.dev shows only the alias; the exported fields and methods of the aliased type, listed here, are part of the API:
 
 ```go
-type Op struct {
+type StyleProp struct {
     // contains filtered or unexported fields
 }
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+// A StyleProp is a child: no Style(...) around it, and If takes it.
+selected := true
+app := telatest.Mount(t, Div(TestID("swatch"), Class("size-8"),
+    tela.Bg(tela.Hex("#336699")), If(selected, tela.Opacity(0.5))),
+    telatest.Size(100, 100))
+fmt.Println(app.Bounds(telatest.ByTestID("swatch")).Width, app.PixelAt(16, 16))
+// Output: 32 {153 178 204 255}
 ```
 
 #### func BackgroundGradient
@@ -3079,7 +3896,7 @@ func BgFn(fn func() Color) StyleProp
 BgFn defers [`Bg`](#func-bg) to the paint phase: the element's background color is fn's, and a change of the Values fn reads repaints the element without building, computing styles or laying out. Like the other Fn props it wins over the background classes, and over their transitions. With a [`UseSpring`](#func-usespring) or [`Animate`](#func-animate) of a [`Color`](#type-color) it animates a background without rebuilding:
 
 ```go
-bg := tela.UseSpring(tela.Hex("#ffffff"), target)
+bg := tela.UseSpring(target) // target is a tela.Color
 Div(Class("rounded-lg p-4"), Style(tela.BgFn(bg.Get)))
 ```
 
@@ -3120,7 +3937,7 @@ for i := range 16 {
 }
 
 // With package h: Div(Class("size-8 bg-cover bg-center"), Style(tela.BgImage(photo))).
-card := core.Primitive(style.KindDiv, core.Class("size-8 bg-cover bg-center"), core.Style(tela.BgImage(photo)))
+card := core.Primitive(style.KindDiv, core.Class("size-8 bg-cover bg-center"), tela.BgImage(photo))
 _, img := core.Render(card, core.RenderOptions{Width: 32, Height: 32})
 fmt.Println(img.RGBAAt(16, 16))
 // Output: {0 0 255 255}
@@ -3149,6 +3966,30 @@ func Bottom(px float32) StyleProp
 ```
 
 Bottom sets the bottom inset of a positioned element in pixels.
+
+#### func Box
+
+```go
+func Box(x, y, w, h float32) StyleProp
+```
+
+Box places and sizes a positioned element in pixels: its Left and Top insets and its Width and Height, in one StyleProp (the typed form of "left-\[x\] top-\[y\] w-\[w\] h-[`h`](API-Reference-h)"; the element needs a position class such as absolute or relative, and a rectangle from [`ElementRef`](#type-elementref).Bounds or [`UseBounds`](#func-usebounds) fits it).
+
+```go
+Div(Class("absolute rounded-md ring-2 ring-indigo-500"), tela.Box(r.X, r.Y, r.Width, r.Height))
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+app := telatest.Mount(t, Div(Class("relative h-40 w-60"),
+    Div(TestID("marker"), Class("absolute rounded ring-2 ring-indigo-500"), tela.Box(20, 10, 80, 30))),
+    telatest.Size(240, 160))
+fmt.Println(app.Bounds(telatest.ByTestID("marker")))
+// Output: {20 10 80 30}
+```
 
 #### func BoxShadow
 
@@ -3327,7 +4168,7 @@ func TextColorFn(fn func() Color) StyleProp
 TextColorFn defers [`TextColor`](#func-textcolor) to the paint phase: a change of the Values fn reads repaints the text without building, computing styles or laying out. The element's text takes fn's color, and so does the text of its descendants that inherits the element's color: those whose classes (and the classes of the elements between) set no text color of their own, as CSS inheritance would give it. Underlines and other decorations without a color of their own follow the text. Colors that the classes derive from the text color when the style is computed (currentColor borders, outlines, ring colors) and the text of h.Input and h.Textarea keep the color their classes give. It wins over the text color classes and their transitions.
 
 ```go
-color := tela.UseTween(tela.Hex("#0f172a"), target, tela.Duration(200*time.Millisecond))
+color := tela.UseTween(target, tela.Duration(200*time.Millisecond)) // a tela.Color
 P(Style(tela.TextColorFn(color.Get)), Text("Status: "), Strong(Text("online")))
 ```
 
@@ -3380,6 +4221,29 @@ TranslateFn defers Translate to the paint phase: a change of the Values fn reads
 Style(tela.TranslateFn(func() (x, y float32) { return float32(pos.Get()), 0 }))
 ```
 
+#### func WH
+
+```go
+func WH(w, h float32) StyleProp
+```
+
+WH sets the width and the height in pixels: WH(w, h) is Width(w) and Height(h) in one StyleProp. It is named for its two arguments because Size is the type of the animatable sizes.
+
+```go
+Div(tela.WH(240, 160), Class("rounded-xl bg-white"))
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+app := telatest.Mount(t, Div(TestID("card"), Class("rounded-xl bg-white"), tela.WH(240, 160)),
+    telatest.Size(300, 200))
+fmt.Println(app.Bounds(telatest.ByTestID("card")))
+// Output: {0 0 240 160}
+```
+
 #### func Width
 
 ```go
@@ -3404,21 +4268,21 @@ func ZIndex(z int) StyleProp
 
 ZIndex sets an explicit z-index (it applies to positioned elements and flex items).
 
-#### func (StyleProp) IsZero
+#### func (StyleProp) Build
 
 ```go
-func (o StyleProp) IsZero() bool
+func (p StyleProp) Build() Node
 ```
 
-IsZero reports whether the op does nothing.
+Build returns the node of Style(p): given to an element it applies the typed style props after the classes, like h.Style(p); mounted on its own it panics, since a prop renders nothing.
 
-#### func (StyleProp) Phase
+#### func (StyleProp) Ops
 
 ```go
-func (o StyleProp) Phase() Phase
+func (p StyleProp) Ops() []style.Op
 ```
 
-Phase returns the phase in which the op takes effect: PhaseStyle for ordinary ops, PhaseLayout or PhasePaint for deferred ones.
+Ops returns the ops of p, in order. The slice must not be modified.
 
 ### type SubmitEvent
 
@@ -3467,6 +4331,132 @@ func (e SubmitEvent) StopPropagation()
 
 StopPropagation stops the event from bubbling (see MouseEvent).
 
+### type Theme
+
+```go
+type Theme struct {
+    // Colors maps token names to their values in the light and the dark
+    // scheme.
+    Colors map[string]SchemeColor
+    // Radius is the base radius in logical pixels, shadcn/ui's --radius:
+    // rounded-lg is Radius, rounded-sm 0.6 x, rounded-md 0.8 x,
+    // rounded-xl 1.4 x, rounded-2xl 1.8 x, rounded-3xl 2.2 x and
+    // rounded-4xl 2.6 x (shadcn/ui v4's theme). 0 keeps Tailwind's radius
+    // scale, which DefaultTheme does so that existing pages do not change;
+    // set 10 for shadcn/ui's look.
+    Radius float32
+    // FontSans and FontMono are font family names for font-sans (also
+    // the default text font) and font-mono (code, kbd, pre, samp); the
+    // embedded Inter and JetBrains Mono stay as fallbacks. "" keeps the
+    // defaults.
+    FontSans, FontMono string
+}
+```
+
+Theme holds an app's design tokens: semantic colors with a light and a dark value, the base radius and the font families. Classes name the colors like palette colors, with every color utility, opacity modifier, variant and transition: bg-primary, text-muted-foreground, border-border, ring-ring/50, hover:bg-primary/90, from-chart-1. A token takes the value of the color scheme of the element that uses it ([`App`](#type-app).ColorScheme, [`SetColorScheme`](#func-setcolorscheme), or the Scheme prop of an ancestor, h.Scheme), so one class serves both schemes, without dark: pairs.
+
+The token names are shadcn/ui's (v4): background, foreground, card, card-foreground, popover, popover-foreground, primary, primary-foreground, secondary, secondary-foreground, muted, muted-foreground, accent, accent-foreground, destructive, border, input, ring and chart-1 to chart-5. [`DefaultTheme`](#func-defaulttheme) holds shadcn/ui's neutral values; start from it and change what you need:
+
+```go
+theme := tela.DefaultTheme()
+theme.Colors["primary"] = tela.SchemeColor{Light: tela.OKLCH(0.55, 0.2, 264), Dark: tela.OKLCH(0.7, 0.16, 264)}
+theme.Colors["brand"] = tela.SchemeColor{Light: tela.Hex("#7c3aed"), Dark: tela.Hex("#a78bfa")} // bg-brand
+theme.Radius = 10 // shadcn/ui's 0.625rem
+tela.Main(tela.App{Title: "Notes", Root: tela.C(Notes), Theme: &theme, RootClass: "bg-background text-foreground"})
+```
+
+A token missing from Colors keeps its value in DefaultTheme, so the shadcn/ui tokens always resolve. A token name is lowercase letters, digits and dashes, and cannot be a palette color ("red-500", "white") or transparent, current or inherit; [`Run`](#func-run) panics otherwise. Tokens cannot be used inside arbitrary values (bg-\[linear-gradient(...)\]): use the utilities (from-primary, shadow-primary).
+
+#### func DefaultTheme
+
+```go
+func DefaultTheme() Theme
+```
+
+DefaultTheme returns the default theme: shadcn/ui's neutral colors (v4, converted from OKLCH to extended sRGB like the Tailwind palette), Tailwind's radius scale and the embedded fonts. It is the theme of an [`App`](#type-app) whose Theme is nil. Every call returns a new map.
+
+### type ThemeValues
+
+```go
+type ThemeValues struct {
+    // contains filtered or unexported fields
+}
+```
+
+ThemeValues are the theme's values at a component's position, from [`UseTheme`](#func-usetheme): the colors resolved for the color scheme there. Use them where classes cannot go: canvases, images tinted in Go, computed styles.
+
+#### func UseTheme
+
+```go
+func UseTheme() ThemeValues
+```
+
+UseTheme returns the theme's values for the color scheme at the component's position: the Scheme prop of the nearest element above it that has one (h.Scheme), else the app's scheme. The component builds again when that scheme or the theme ([`SetTheme`](#func-settheme)) changes. It is a hook: call it at the top level of a component.
+
+```go
+func Spark() tela.Node {
+    th := tela.UseTheme()
+    line := th.Color("chart-1")
+    return Div(Style(tela.Bg(th.Color("muted"))), ...)
+}
+```
+
+#### func (ThemeValues) Color
+
+```go
+func (t ThemeValues) Color(name string) Color
+```
+
+Color returns the value of a color token ("primary") or of a palette color ("red-500") in the scheme of the values. An unknown name is transparent; in dev mode it panics with the closest token name.
+
+#### func (ThemeValues) FontMono
+
+```go
+func (t ThemeValues) FontMono() string
+```
+
+FontMono returns the family of font-mono: the theme's FontMono, or the embedded "JetBrains Mono".
+
+#### func (ThemeValues) FontSans
+
+```go
+func (t ThemeValues) FontSans() string
+```
+
+FontSans returns the family of font-sans: the theme's FontSans, or the embedded "Inter".
+
+#### func (ThemeValues) Lookup
+
+```go
+func (t ThemeValues) Lookup(name string) (Color, bool)
+```
+
+Lookup returns the value of a color token or palette color, and whether the theme has it.
+
+#### func (ThemeValues) Radius
+
+```go
+func (t ThemeValues) Radius() float32
+```
+
+Radius returns the radius of rounded-lg in logical pixels: the theme's Radius, or Tailwind's 8 when the theme keeps Tailwind's scale.
+
+#### func (ThemeValues) Scheme
+
+```go
+func (t ThemeValues) Scheme() ColorScheme
+```
+
+Scheme returns the color scheme of the values, [`Light`](#type-colorscheme) or [`Dark`](#type-colorscheme).
+
+#### func (ThemeValues) Tokens
+
+```go
+func (t ThemeValues) Tokens() []string
+```
+
+Tokens returns the names of the theme's color tokens, sorted.
+
 ### type Value
 
 ```go
@@ -3507,6 +4497,58 @@ func Meter() tela.Node {
 
 In an event handler, [`ElementRef`](#type-elementref).Bounds gives the same rectangle without a Value: a seek bar turns the pointer's x into a fraction with e.X-ref.Bounds().X over ref.Bounds().Width.
 
+#### func UsePresenceTween
+
+```go
+func UsePresenceTween(opts ...AnimationOption) *Value[float32]
+```
+
+UsePresenceTween is the entrance and the exit of a component inside a child of an h.Presence as one [`Value`](#type-value): a number that goes from 0 to 1 when the component mounts and from 1 to 0 while its child exits, and that calls [`UsePresence`](#func-usepresence)'s done when the exit arrives, so the child unmounts then. Read it in deferred style closures and the component does not build while it moves.
+
+The options are those of [`UseTween`](#func-usetween): [`Duration`](#func-duration) (300 ms by default), [`Ease`](#func-ease), and [`OnDone`](#func-ondone), which runs after each of the two motions, before done. With spring options ([`Stiffness`](#func-stiffness), [`Damping`](#func-damping), [`Bounce`](#func-bounce), [`Velocity`](#func-velocity), [`Spring`](#func-spring)) it is a [`UseSpring`](#func-usespring) instead. The entrance starts from 0, as with [`Initial`](#func-initial); the same \*Value is returned on every build.
+
+A toast that slides up and fades in, and out again before it unmounts:
+
+```go
+func Toast() tela.Node {
+    shown := tela.UsePresenceTween(tela.Duration(250*time.Millisecond), tela.Ease(tela.EaseOut))
+    return Div(Class("fixed bottom-8 rounded-xl bg-slate-900 px-5 py-3 text-white"),
+        Style(tela.TranslateFn(func() (float32, float32) { return 0, 24 * (1 - shown.Get()) }),
+            tela.OpacityFn(shown.Get)),
+        Text("Saved"))
+}
+
+Presence(If(saved, tela.C(Toast)))
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+toast := func() tela.Node {
+    shown := tela.UsePresenceTween(tela.Duration(200*time.Millisecond), tela.Ease(tela.EaseOut))
+    return Div(Role("status"), Class("rounded-lg bg-slate-900 px-4 py-2 text-white"),
+        Style(tela.TranslateFn(func() (float32, float32) { return 0, 24 * (1 - shown.Get()) }),
+            tela.OpacityFn(shown.Get)),
+        Text("Saved"))
+}
+page := func() tela.Node {
+    saved, setSaved := tela.UseState(true)
+    return Div(
+        Button(OnClick(tela.Toggle(setSaved)), Text("Dismiss")),
+        Presence(If(saved, tela.C(toast))))
+}
+app := telatest.Mount(t, tela.C(page))
+fmt.Println(app.Count(telatest.ByRole("status", "")))
+start := app.Now()
+app.Click(telatest.ByRole("button", "Dismiss")) // waits for the exit tween
+fmt.Println(app.Count(telatest.ByRole("status", "")), app.Now()-start >= 200*time.Millisecond)
+// Output:
+// 1
+// 0 true
+```
+
 #### func UseScroll
 
 ```go
@@ -3532,21 +4574,21 @@ Reading y.Get() in the component's body instead rebuilds the component on every 
 #### func UseSpring
 
 ```go
-func UseSpring[T Animatable](initial, target T, opts ...AnimationOption) *Value[T]
+func UseSpring[T Animatable](target T, opts ...AnimationOption) *Value[T]
 ```
 
-UseSpring returns a [`Value`](#type-value) that follows target with a spring: on the first build it holds initial and, if target differs, starts moving to it; whenever a build passes a target that differs from the previous one, the spring retargets from where the value is, keeping its velocity, so an interrupted motion turns smoothly instead of stopping (Compose's animate\*AsState, Motion's useSpring). It is a Value like [`UseValue`](#func-usevalue)'s: read it in a deferred style closure ([`TranslateFn`](#func-translatefn), [`OpacityFn`](#func-opacityfn), [`WidthFn`](#func-widthfn)...) and the element animates by repainting or laying out only, without rebuilding the component; the same \*Value is returned on every build.
+UseSpring returns a [`Value`](#type-value) that follows target with a spring: on the first build it holds the [`Initial`](#func-initial) option's value (target itself when there is none, so nothing moves) and, if target differs, starts moving to it; whenever a build passes a target that differs from the previous one, the spring retargets from where the value is, keeping its velocity, so an interrupted motion turns smoothly instead of stopping (Compose's animate\*AsState, Motion's useSpring). T is the type of target, so a float32 target needs a typed value (float32(0), a float32 variable). It is a Value like [`UseValue`](#func-usevalue)'s: read it in a deferred style closure ([`TranslateFn`](#func-translatefn), [`OpacityFn`](#func-opacityfn), [`WidthFn`](#func-widthfn)...) and the element animates by repainting or laying out only, without rebuilding the component; the same \*Value is returned on every build.
 
 The options are \[AnimationOption\]s: [`Stiffness`](#func-stiffness) and [`Damping`](#func-damping), or [`Duration`](#func-duration) and [`Bounce`](#func-bounce); without them, Motion's default spring (stiffness 100, damping 10). The spring ends when it comes to rest (its speed and its distance to the target are below Motion's thresholds), at exactly the target, and from then on the app requests no frames.
 
-A panel that slides in when open changes:
+A panel that slides in when open changes, and in from the left when it mounts open:
 
 ```go
 target := float32(-320)
 if open {
     target = 0
 }
-x := tela.UseSpring(float32(-320), target, tela.Stiffness(300), tela.Damping(30))
+x := tela.UseSpring(target, tela.Initial(float32(-320)), tela.Stiffness(300), tela.Damping(30))
 return Div(Class("fixed inset-y-0 left-0 w-80 bg-white shadow-xl"),
     Style(tela.TranslateFn(func() (float32, float32) { return x.Get(), 0 })))
 ```
@@ -3565,7 +4607,7 @@ panel := func() tela.Node {
     if open {
         target = 0
     }
-    x = tela.UseSpring(float32(-320), target, tela.Stiffness(300), tela.Damping(30))
+    x = tela.UseSpring(target, tela.Stiffness(300), tela.Damping(30))
     return Div(Class("relative h-full"),
         Button(OnClick(func(tela.MouseEvent) { setOpen.Set(true) }), Text("Open")),
         Div(Class("absolute inset-y-0 left-0 w-80 bg-white shadow-xl"),
@@ -3590,18 +4632,18 @@ fmt.Println(x.Get())
 #### func UseTween
 
 ```go
-func UseTween[T Animatable](initial, target T, opts ...AnimationOption) *Value[T]
+func UseTween[T Animatable](target T, opts ...AnimationOption) *Value[T]
 ```
 
-UseTween is [`UseSpring`](#func-usespring) with a tween: the value moves to each new target in a fixed [`Duration`](#func-duration) along an [`Ease`](#func-ease) curve (default 300 ms, CSS's "ease"), like a CSS transition of the value. A new target starts a new tween from where the value is (tweens have no velocity to keep).
+UseTween is [`UseSpring`](#func-usespring) with a tween: the value moves to each new target in a fixed [`Duration`](#func-duration) along an [`Ease`](#func-ease) curve (default 300 ms, CSS's "ease"), like a CSS transition of the value. A new target starts a new tween from where the value is (tweens have no velocity to keep). Like UseSpring, it starts at the [`Initial`](#func-initial) option's value, or at target.
 
 ```go
-op := tela.UseTween(float32(0), target, tela.Duration(200*time.Millisecond), tela.Ease("ease-out"))
+op := tela.UseTween(target, tela.Duration(200*time.Millisecond), tela.Ease("ease-out"))
 Div(Class("rounded-lg bg-slate-900 p-3 text-white"),
     Style(tela.OpacityFn(op.Get)), Text("Saved"))
 ```
 
-It takes only Duration and Ease; spring options panic in dev mode.
+It takes only Duration, Ease, Initial and OnDone; spring options panic in dev mode.
 
 **Example**
 
@@ -3615,7 +4657,7 @@ toast := func() tela.Node {
     if shown {
         target = 1
     }
-    op = tela.UseTween(float32(0), target, tela.Duration(200*time.Millisecond), tela.Ease("linear"))
+    op = tela.UseTween(target, tela.Duration(200*time.Millisecond), tela.Ease("linear"))
     return Div(
         Button(OnClick(func(tela.MouseEvent) { setShown.Set(true) }), Text("Save")),
         Div(Class("rounded-lg bg-slate-900 p-3 text-white"), Style(tela.OpacityFn(op.Get)), Text("Saved")))
@@ -3649,13 +4691,11 @@ Where v.Get() is called decides what a change redoes:
 The reads are taken again on every evaluation, so a closure that stops reading a Value stops being redone by it. A progress bar fed by a goroutine, which lays out the bar again without building Download:
 
 ```go
-func Download() tela.Node {
+func Download(url string) tela.Node {
     progress := tela.UseValue(0.0) // from 0 to 1
-    tela.UseEffect(func() func() {
-        ctx, cancel := context.WithCancel(context.Background())
-        go fetch(ctx, func(done float64) { progress.Set(done) }) // any goroutine
-        return cancel
-    }, nil)
+    tela.UseGo(func(ctx context.Context) {
+        fetch(ctx, url, func(done float64) { progress.Set(done) }) // any goroutine
+    }, url)
     return Div(Class("h-2 w-64 overflow-hidden rounded-full bg-slate-200"),
         Div(Class("h-full bg-indigo-500"),
             Style(tela.WidthFn(func() float32 { return float32(256 * progress.Get()) }))))
@@ -3677,6 +4717,18 @@ card := Div(Class("rounded-xl bg-white p-6 shadow-lg"),
 
 Reading the same Value in the body instead (x := offset.Get()) would build the component on every change. Values read by the closures of another window's tree are not tracked.
 
+Because the \*Value is stable and comparable, a struct of Values is a good return value for a custom hook: the caller keeps the struct between builds, passes it in [`CP`](#func-cp) props or a context without defeating skipping, and each reader redoes only what it read.
+
+```go
+type Drag struct{ X, Y *tela.Value[float32] }
+
+func UseDrag() Drag {
+    return Drag{X: tela.UseValue(float32(0)), Y: tela.UseValue(float32(0))}
+}
+```
+
+In handlers, effects and goroutines, read a Value that may have queued changes with Latest: Get returns the value applied last, and dev mode warns about a Get that misses queued changes.
+
 #### func (*Value) Get
 
 ```go
@@ -3685,7 +4737,7 @@ func (v *Value[T]) Get() T
 
 Get returns the value. On the UI thread, while a component builds or a deferred style closure is evaluated in layout or paint, the read subscribes what is being evaluated: when the value changes, that component is built again, or that box laid out or repainted, and nothing else. Elsewhere (event handlers, effects) nothing is subscribed.
 
-Get is safe from any goroutine. It returns the value the UI thread applied last: Set and Update calls still waiting in the queue are not visible until the UI thread applies them (on its next wake or frame).
+Get is safe from any goroutine. It returns the value the UI thread applied last: Set and Update calls still waiting in the queue are not visible until the UI thread applies them (on its next wake or frame). In dev mode, a Get outside a build or a deferred closure (a handler, an effect, a goroutine) while changes are queued is reported once per call site, with Latest as the fix (ADR-085).
 
 #### func (*Value) Latest
 

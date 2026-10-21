@@ -52,6 +52,18 @@ the right call.
 | Wheel and scroll | [`OnWheel`](https://pkg.go.dev/github.com/kuronosu/tela/h#OnWheel) [`OnScroll`](https://pkg.go.dev/github.com/kuronosu/tela/h#OnScroll) | [`tela.WheelEvent`](https://pkg.go.dev/github.com/kuronosu/tela#WheelEvent), [`tela.ScrollEvent`](https://pkg.go.dev/github.com/kuronosu/tela#ScrollEvent) |
 | Text fields and forms | [`OnChange`](https://pkg.go.dev/github.com/kuronosu/tela/h#OnChange) [`OnBeforeInput`](https://pkg.go.dev/github.com/kuronosu/tela/h#OnBeforeInput) [`OnCompositionStart`](https://pkg.go.dev/github.com/kuronosu/tela/h#OnCompositionStart) [`OnCompositionUpdate`](https://pkg.go.dev/github.com/kuronosu/tela/h#OnCompositionUpdate) [`OnCompositionEnd`](https://pkg.go.dev/github.com/kuronosu/tela/h#OnCompositionEnd) [`OnSelect`](https://pkg.go.dev/github.com/kuronosu/tela/h#OnSelect) [`OnSubmit`](https://pkg.go.dev/github.com/kuronosu/tela/h#OnSubmit) | see [Forms and Text Input](Forms-and-Text-Input) |
 
+Every handler takes a `func()` or a func of its event type, so write the
+event only when the handler reads it (about four handlers in five do not):
+
+```go
+Button(OnClick(func() { setCount.Update(func(n int) int { return n + 1 }) }), Text("+1"))
+Div(OnMouseMove(func(e tela.MouseEvent) { pos.Set(e.LocalX) }))
+```
+
+A nil handler panics, naming both shapes. [`tela.Toggle`](https://pkg.go.dev/github.com/kuronosu/tela#Toggle)`(setOpen)` is a
+ready-made `func()` that flips a `bool` state with `Update`, so two clicks
+that land in one frame both count: `OnClick(tela.Toggle(setOpen))`.
+
 The fields and methods of the event types are listed in
 [API-Reference-tela](API-Reference-tela#types); the common ones are below.
 
@@ -96,10 +108,10 @@ Key events go to the focused element and bubble; with nothing focused they go
 to the outermost element of the window's content. A [`tela.KeyboardEvent`](https://pkg.go.dev/github.com/kuronosu/tela#KeyboardEvent) has:
 
 - `Key`, the **logical** key: what it means with the active layout and
-  modifiers. A [`tela.Key`](https://pkg.go.dev/github.com/kuronosu/tela#Key) is either a named key ([`tela.KeyEnter`](https://pkg.go.dev/github.com/kuronosu/tela#KeyEnter),
+  modifiers. A [`tela.KeyName`](https://pkg.go.dev/github.com/kuronosu/tela#KeyName) is either a named key ([`tela.KeyEnter`](https://pkg.go.dev/github.com/kuronosu/tela#KeyEnter),
   [`tela.KeyEscape`](https://pkg.go.dev/github.com/kuronosu/tela#KeyEscape), [`tela.KeyArrowDown`](https://pkg.go.dev/github.com/kuronosu/tela#KeyArrowDown)...) or the character the key types
   (`"a"`, `"A"`, `" "`). `Ctrl` does not change it: Ctrl+S has Key `"s"`.
-- `Code`, the **physical** key, whatever the layout: [`tela.CodeKeyS`](https://pkg.go.dev/github.com/kuronosu/tela#CodeKeyS),
+- `Code`, the **physical** key (a [`tela.KeyCode`](https://pkg.go.dev/github.com/kuronosu/tela#KeyCode)), whatever the layout: [`tela.CodeKeyS`](https://pkg.go.dev/github.com/kuronosu/tela#CodeKeyS),
   [`tela.CodeKeyW`](https://pkg.go.dev/github.com/kuronosu/tela#CodeKeyW)... Use it for positions (WASD) and `Key` for meanings
   (Ctrl+Z).
 - `Location` ([`tela.KeyLocationLeft`](https://pkg.go.dev/github.com/kuronosu/tela#KeyLocationLeft), [`tela.KeyLocationRight`](https://pkg.go.dev/github.com/kuronosu/tela#KeyLocationRight),
