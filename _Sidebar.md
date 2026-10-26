@@ -12,6 +12,9 @@
 - [Scrolling and VirtualList](Scrolling-and-VirtualList)
 - [Animation](Animation)
 - [Internationalization](Internationalization)
+- [Icons](Icons)
+- [Aria](Aria)
+- [Kit](Kit)
 - [Accessibility](Accessibility)
 - [Testing](Testing)
 - [CLI](CLI)
@@ -20,7 +23,9 @@
 
 - [package tela](API-Reference-tela)
 - [package h](API-Reference-h)
+- [package aria](API-Reference-aria)
 - [package telatest](API-Reference-telatest)
+- [package kit](API-Reference-kit)
 
 **Links**
 

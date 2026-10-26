@@ -12,7 +12,7 @@ This page is generated from the doc comments of the package; the same text is on
 
 - [Overview](#overview)
 - [Constants](#constants)
-- [Functions](#functions): [`AllowDev`](#func-allowdev) · [`AriaSnapshot`](#func-ariasnapshot) · [`ByClass`](#func-byclass) · [`ByRole`](#func-byrole) · [`ByTestID`](#func-bytestid) · [`ByText`](#func-bytext) · [`CheckDamage`](#func-checkdamage) · [`Checked`](#func-checked) · [`ClassAliases`](#func-classaliases) · [`ClassicScrollbars`](#func-classicscrollbars) · [`ColorScheme`](#func-colorscheme) · [`Dark`](#func-dark) · [`Debug`](#func-debug) · [`DebugClock`](#func-debugclock) · [`Delay`](#func-delay) · [`Dev`](#func-dev) · [`Disabled`](#func-disabled) · [`Exact`](#func-exact) · [`Expanded`](#func-expanded) · [`Focused`](#func-focused) · [`FromApp`](#func-fromapp) · [`HasClass`](#func-hasclass) · [`HasName`](#func-hasname) · [`HasText`](#func-hastext) · [`HasValue`](#func-hasvalue) · [`InstantScroll`](#func-instantscroll) · [`LayoutJSON`](#func-layoutjson) · [`Mount`](#func-mount) · [`MountApp`](#func-mountapp) · [`MountFunc`](#func-mountfunc) · [`NoDev`](#func-nodev) · [`NoSettle`](#func-nosettle) · [`Pressed`](#func-pressed) · [`ReducedMotion`](#func-reducedmotion) · [`Render`](#func-render) · [`RootClass`](#func-rootclass) · [`Scale`](#func-scale) · [`Selected`](#func-selected) · [`Size`](#func-size) · [`Steps`](#func-steps) · [`Theme`](#func-theme) · [`Timeout`](#func-timeout) · [`Tolerance`](#func-tolerance)
+- [Functions](#functions): [`ActiveDescendant`](#func-activedescendant) · [`AllowDev`](#func-allowdev) · [`AriaSnapshot`](#func-ariasnapshot) · [`ByClass`](#func-byclass) · [`ByRole`](#func-byrole) · [`ByTestID`](#func-bytestid) · [`ByText`](#func-bytext) · [`CheckDamage`](#func-checkdamage) · [`Checked`](#func-checked) · [`ClassAliases`](#func-classaliases) · [`ClassicScrollbars`](#func-classicscrollbars) · [`ColorScheme`](#func-colorscheme) · [`Controls`](#func-controls) · [`Dark`](#func-dark) · [`Debug`](#func-debug) · [`DebugClock`](#func-debugclock) · [`Delay`](#func-delay) · [`Dev`](#func-dev) · [`Disabled`](#func-disabled) · [`Exact`](#func-exact) · [`Expanded`](#func-expanded) · [`Focused`](#func-focused) · [`FromApp`](#func-fromapp) · [`HasClass`](#func-hasclass) · [`HasName`](#func-hasname) · [`HasPopup`](#func-haspopup) · [`HasText`](#func-hastext) · [`HasValue`](#func-hasvalue) · [`InstantScroll`](#func-instantscroll) · [`Invalid`](#func-invalid) · [`LayoutJSON`](#func-layoutjson) · [`Mount`](#func-mount) · [`MountApp`](#func-mountapp) · [`MountFunc`](#func-mountfunc) · [`NoActiveDescendant`](#func-noactivedescendant) · [`NoDev`](#func-nodev) · [`NoSettle`](#func-nosettle) · [`Pressed`](#func-pressed) · [`ReducedMotion`](#func-reducedmotion) · [`Render`](#func-render) · [`RootClass`](#func-rootclass) · [`Scale`](#func-scale) · [`Selected`](#func-selected) · [`Size`](#func-size) · [`Sort`](#func-sort) · [`Steps`](#func-steps) · [`Theme`](#func-theme) · [`Timeout`](#func-timeout) · [`Tolerance`](#func-tolerance)
 - [Types](#types)
   - [`type App`](#type-app): [`Mount`](#func-mount) · [`MountApp`](#func-mountapp) · [`MountFunc`](#func-mountfunc) · [`Advance`](#func-app-advance) · [`AriaGolden`](#func-app-ariagolden) · [`AriaSnapshot`](#func-app-ariasnapshot) · [`Bounds`](#func-app-bounds) · [`Click`](#func-app-click) · [`ClickAt`](#func-app-clickat) · [`Close`](#func-app-close) · [`Count`](#func-app-count) · [`Cursor`](#func-app-cursor) · [`DoubleClick`](#func-app-doubleclick) · [`Drag`](#func-app-drag) · [`DragBy`](#func-app-dragby) · [`DragFromTo`](#func-app-dragfromto) · [`Expect`](#func-app-expect) · [`ExpectAria`](#func-app-expectaria) · [`ExpectCount`](#func-app-expectcount) · [`ExpectFocused`](#func-app-expectfocused) · [`ExpectNoText`](#func-app-expectnotext) · [`ExpectRole`](#func-app-expectrole) · [`ExpectText`](#func-app-expecttext) · [`ExpectValue`](#func-app-expectvalue) · [`Fill`](#func-app-fill) · [`Focus`](#func-app-focus) · [`Golden`](#func-app-golden) · [`GoldenScales`](#func-app-goldenscales) · [`Hover`](#func-app-hover) · [`Measure`](#func-app-measure) · [`MouseDown`](#func-app-mousedown) · [`MouseMove`](#func-app-mousemove) · [`MouseUp`](#func-app-mouseup) · [`Now`](#func-app-now) · [`PixelAt`](#func-app-pixelat) · [`Press`](#func-app-press) · [`Screenshot`](#func-app-screenshot) · [`Scroll`](#func-app-scroll) · [`Stats`](#func-app-stats) · [`Type`](#func-app-type) · [`WaitFor`](#func-app-waitfor)
   - [`type ClickOption`](#type-clickoption): [`Delay`](#func-delay)
@@ -21,7 +21,7 @@ This page is generated from the doc comments of the package; the same text is on
   - [`type GoldenOption`](#type-goldenoption): [`Tolerance`](#func-tolerance)
   - [`type Locator`](#type-locator): [`ByClass`](#func-byclass) · [`ByRole`](#func-byrole) · [`ByTestID`](#func-bytestid) · [`ByText`](#func-bytext) · [`Filter`](#func-locator-filter) · [`Nth`](#func-locator-nth) · [`String`](#func-locator-string)
   - [`type Option`](#type-option): [`AllowDev`](#func-allowdev) · [`CheckDamage`](#func-checkdamage) · [`ClassAliases`](#func-classaliases) · [`ClassicScrollbars`](#func-classicscrollbars) · [`ColorScheme`](#func-colorscheme) · [`Dark`](#func-dark) · [`Debug`](#func-debug) · [`DebugClock`](#func-debugclock) · [`Dev`](#func-dev) · [`FromApp`](#func-fromapp) · [`InstantScroll`](#func-instantscroll) · [`NoDev`](#func-nodev) · [`NoSettle`](#func-nosettle) · [`ReducedMotion`](#func-reducedmotion) · [`RootClass`](#func-rootclass) · [`Scale`](#func-scale) · [`Size`](#func-size) · [`Theme`](#func-theme) · [`Timeout`](#func-timeout)
-  - [`type State`](#type-state): [`Checked`](#func-checked) · [`Disabled`](#func-disabled) · [`Expanded`](#func-expanded) · [`Focused`](#func-focused) · [`HasName`](#func-hasname) · [`HasValue`](#func-hasvalue) · [`Pressed`](#func-pressed) · [`Selected`](#func-selected)
+  - [`type State`](#type-state): [`ActiveDescendant`](#func-activedescendant) · [`Checked`](#func-checked) · [`Controls`](#func-controls) · [`Disabled`](#func-disabled) · [`Expanded`](#func-expanded) · [`Focused`](#func-focused) · [`HasName`](#func-hasname) · [`HasPopup`](#func-haspopup) · [`HasValue`](#func-hasvalue) · [`Invalid`](#func-invalid) · [`NoActiveDescendant`](#func-noactivedescendant) · [`Pressed`](#func-pressed) · [`Selected`](#func-selected) · [`Sort`](#func-sort)
   - [`type Stats`](#type-stats)
   - [`type TextOption`](#type-textoption): [`Exact`](#func-exact)
 
@@ -31,7 +31,7 @@ Package telatest tests Tela UIs without a window: it mounts a tree in a headless
 
 ```go
 func TestCounter(t *testing.T) {
-    app := telatest.Mount(t, tela.C(Counter), telatest.Size(400, 300))
+    app := telatest.Mount(t, Counter(), telatest.Size(400, 300))
     app.Click(telatest.ByRole("button", "Increment"))
     app.ExpectText("Count: 1")
     app.Golden("counter.png") // testdata/counter.png; TELA_UPDATE=1 regenerates
@@ -46,11 +46,11 @@ func TestCounter(t *testing.T) {
 
 [`App.Click`](#func-app-click), [`App.DoubleClick`](#func-app-doubleclick), [`App.Hover`](#func-app-hover), [`App.Focus`](#func-app-focus), [`App.Scroll`](#func-app-scroll), [`App.Drag`](#func-app-drag), [`App.DragBy`](#func-app-dragby), [`App.Press`](#func-app-press), [`App.Type`](#func-app-type) and [`App.Fill`](#func-app-fill) act like a user. The pointer actions move the pointer to the element's center and send pointer events through hit-testing and the gesture arena (hover and :active states, focus on press, click counts, drags). The keyboard actions send key events to the focused element (typing into a focused text field; Fill replaces a field's value like Playwright's fill).
 
-Before acting, an action waits until the element is visible, enabled, in view and not covered by another element. Before and after, the app is settled: pending state updates are applied and frames run, advancing the app's clock to each one, until nothing is dirty and no animation or scroll fling is running: transitions (hover:, focus:, dark: changes with transition classes) and finite animations run to their end, so a screenshot after an action shows the settled state. Infinite animations (animate-spin, animate-pulse) are never waited for, and use [`App.Advance`](#func-app-advance) to step them. An app that never goes quiet otherwise (a goroutine that updates state all the time) is not waited for either: the first time it is logged, and actions then run only a few frames.
+Before acting, an action waits until the element is visible, enabled, in view and not covered by another element. Before and after, the app is settled: pending state updates are applied and frames run, advancing the app's clock to each one, until nothing is dirty and no animation or scroll fling is running: transitions (hover:, focus:, dark: changes with transition classes) and finite animations run to their end, so a screenshot after an action shows the settled state. Infinite animations (animate-spin, animate-pulse) are never waited for, and use [`App.Advance`](#func-app-advance) to step them. An app that never goes quiet otherwise (a goroutine that updates state all the time) is not waited for either: the first time it is logged, and actions then run only a few frames. Both are decided in app time ([`Timeout`](#func-timeout) of it), so a slow machine never cuts a finite animation short.
 
-[`App.Advance`](#func-app-advance) moves the clock by hand: it is how a test waits for a long-press timer, an animation or a fade. To capture the frames of an animation, mount with [`NoSettle`](#func-nosettle): actions and screenshots then leave running animations where they are, and only Advance moves them.
+[`App.Advance`](#func-app-advance) moves the clock by hand: it is how a test waits for a long-press timer, an animation or a fade. To capture the frames of an animation, mount with [`NoSettle`](#func-nosettle): actions, screenshots and the queries ([`App.AriaSnapshot`](#func-app-ariasnapshot), [`App.Count`](#func-app-count), [`App.Bounds`](#func-app-bounds), [`App.Stats`](#func-app-stats), [`App.Cursor`](#func-app-cursor)) then leave running animations where they are, and only Advance moves them (ADR-097).
 
-The expectations ([`App.ExpectText`](#func-app-expecttext), [`App.ExpectNoText`](#func-app-expectnotext), [`App.ExpectRole`](#func-app-expectrole), [`App.ExpectCount`](#func-app-expectcount), [`App.ExpectFocused`](#func-app-expectfocused), [`App.ExpectValue`](#func-app-expectvalue), [`App.ExpectAria`](#func-app-expectaria) and [`App.Expect`](#func-app-expect)) retry until they hold or the [`Timeout`](#func-timeout) expires, letting a frame of app time and a moment of real time pass between tries, so state set by a goroutine arrives. [`App.Expect`](#func-app-expect) checks the states of an element ([`Checked`](#func-checked), [`Disabled`](#func-disabled), [`Expanded`](#func-expanded), [`Selected`](#func-selected), [`Pressed`](#func-pressed), [`Focused`](#func-focused), [`HasName`](#func-hasname), [`HasValue`](#func-hasvalue)) without matching strings of the aria snapshot.
+The expectations ([`App.ExpectText`](#func-app-expecttext), [`App.ExpectNoText`](#func-app-expectnotext), [`App.ExpectRole`](#func-app-expectrole), [`App.ExpectCount`](#func-app-expectcount), [`App.ExpectFocused`](#func-app-expectfocused), [`App.ExpectValue`](#func-app-expectvalue), [`App.ExpectAria`](#func-app-expectaria) and [`App.Expect`](#func-app-expect)) retry until they hold or the [`Timeout`](#func-timeout) expires, letting a frame of app time and a moment of real time pass between tries, so state set by a goroutine arrives (under [`NoSettle`](#func-nosettle) the first try does not move the clock: it handles only the work due). [`App.Expect`](#func-app-expect) checks the states of an element ([`Checked`](#func-checked), [`Disabled`](#func-disabled), [`Expanded`](#func-expanded), [`Selected`](#func-selected), [`Pressed`](#func-pressed), [`Focused`](#func-focused), [`HasName`](#func-hasname), [`HasValue`](#func-hasvalue)) without matching strings of the aria snapshot.
 
 [`App.ClickAt`](#func-app-clickat) and [`App.DragFromTo`](#func-app-dragfromto) act at window coordinates, for what a locator cannot name; [`App.Bounds`](#func-app-bounds) returns an element's box as a tela.Rect. [`App.PixelAt`](#func-app-pixelat) reads the frame, [`App.Measure`](#func-app-measure) returns the work the tree did during some actions, and [`MountFunc`](#func-mountfunc) is Mount for one component. [`MountApp`](#func-mountapp) mounts a tela.App's Root in the app's own window (its size, root class, color scheme, theme and class aliases), the App that tela.Main runs and `tela snapshot` reads from the package; [`FromApp`](#func-fromapp) gives those settings to Mount, Render and the other entry points.
 
@@ -157,10 +157,10 @@ An App must be used from the goroutine of its test; the state setters and tela.P
 func Mount(tb testing.TB, root tela.Component, opts ...Option) *App
 ```
 
-Mount shows root in a headless window and returns the running app. The window starts focused, so key events reach the focused element; it is unmounted when the test ends, running the cleanups of its effects. root is a node or a component: a struct component value, or a function component wrapped in tela.C or tela.CP (or use [`MountFunc`](#func-mountfunc)).
+Mount shows root in a headless window and returns the running app. The window starts focused, so key events reach the focused element; it is unmounted when the test ends, running the cleanups of its effects. root is a node or a component: a struct component value, or a function component through its public wrapper, a function that returns its tela.C or tela.CP node (or use [`MountFunc`](#func-mountfunc)).
 
 ```go
-app := telatest.Mount(t, tela.C(Counter), telatest.Size(400, 300))
+app := telatest.Mount(t, Counter(), telatest.Size(400, 300))
 app := telatest.Mount(t, Card{Title: "Inbox"})
 ```
 
@@ -189,7 +189,7 @@ func MountApp(tb testing.TB, app tela.App, opts ...Option) *App
 MountApp shows app.Root in a headless window configured like the app, the way [`tela.Main`](API-Reference-tela#func-main) shows it in a real one, and returns the running app. The size, root class, color scheme, theme, class aliases, scrollbar and scroll settings and Dev of the app apply (see [`FromApp`](#func-fromapp)); the options override them. It fails the test when app.Root is nil.
 
 ```go
-var App = tela.App{Title: "Notes", Width: 900, Height: 600, Root: tela.C(Notes)}
+var App = tela.App{Title: "Notes", Width: 900, Height: 600, Root: Notes()}
 
 func main() { tela.Main(App) }
 
@@ -288,7 +288,7 @@ AriaGolden compares the app's aria snapshot, with a final newline (what `tela in
 func (a *App) AriaSnapshot() string
 ```
 
-AriaSnapshot returns the app's semantics tree as a Playwright aria snapshot, the YAML that `tela inspect` prints, without a trailing newline. For a counter:
+AriaSnapshot returns the app's semantics tree as a Playwright aria snapshot, the YAML that `tela inspect` prints, without a trailing newline, after settling the app (under [`NoSettle`](#func-nosettle), handling only the work due: running animations stay where they are). For a counter:
 
 ```go
 snap := app.AriaSnapshot()
@@ -356,7 +356,7 @@ Close unmounts the app now, running the cleanups of its effects. The test does i
 func (a *App) Count(l Locator) int
 ```
 
-Count returns how many elements l matches now, after settling the app. It does not wait.
+Count returns how many elements l matches now, after settling the app (under [`NoSettle`](#func-nosettle), handling only the work due: running animations stay where they are). It does not wait.
 
 #### func (*App) Cursor
 
@@ -364,7 +364,7 @@ Count returns how many elements l matches now, after settling the app. It does n
 func (a *App) Cursor() string
 ```
 
-Cursor returns the CSS name of the mouse cursor the window shows ("default", "pointer", "not-allowed"...), after settling the app.
+Cursor returns the CSS name of the mouse cursor the window shows ("default", "pointer", "not-allowed"...), after settling the app (under [`NoSettle`](#func-nosettle), handling only the work due).
 
 #### func (*App) DoubleClick
 
@@ -766,7 +766,7 @@ Scroll moves the pointer to the center of the element l locates and scrolls the 
 func (a *App) Stats() Stats
 ```
 
-Stats returns the work counters of the app's tree, after settling it.
+Stats returns the work counters of the app's tree, after settling it (under [`NoSettle`](#func-nosettle), handling only the work due).
 
 #### func (*App) Type
 
@@ -782,7 +782,7 @@ Type types text one character at a time, as key presses and releases sent to the
 func (a *App) WaitFor(what string, cond func() bool)
 ```
 
-WaitFor waits until cond reports true, settling the app and letting a frame of app time and a moment of real time pass between tries, until the timeout (see [`Timeout`](#func-timeout)). It is for conditions the locators cannot see: a value computed from [`App.Bounds`](#func-app-bounds), or Go state that a goroutine sets. what names the condition in the failure message ("the progress bar reached 3 s"). cond runs on the test goroutine.
+WaitFor waits until cond reports true, settling the app and letting a frame of app time and a moment of real time pass between tries, until the timeout (see [`Timeout`](#func-timeout)); under [`NoSettle`](#func-nosettle) the first try handles only the work due, and the clock moves only between failed tries. It is for conditions the locators cannot see: a value computed from [`App.Bounds`](#func-app-bounds), or Go state that a goroutine sets. what names the condition in the failure message ("the progress bar reached 3 s"). cond runs on the test goroutine.
 
 ### type ClickOption
 
@@ -1111,13 +1111,13 @@ func FromApp(app tela.App) Option
 FromApp applies the settings of a [`tela.App`](API-Reference-tela#type-app) that shape what is drawn, so a test, `tela snapshot` and the window see the same app: the size when both Width and Height are set, RootClass, ColorScheme, Theme, ClassAliases, ClassicScrollbars, InstantScroll and Dev. It sets only what the app sets, so it never undoes an earlier option, and the options after it override it:
 
 ```go
-var App = tela.App{Title: "Notes", Width: 900, Height: 600, RootClass: "bg-background", Root: tela.C(Notes)}
+var App = tela.App{Title: "Notes", Width: 900, Height: 600, RootClass: "bg-background", Root: Notes()}
 
-app := telatest.Mount(t, tela.C(Notes), telatest.FromApp(App))
+app := telatest.Mount(t, Notes(), telatest.FromApp(App))
 app := telatest.Mount(t, Notes{}, telatest.FromApp(App), telatest.Size(400, 300))
 ```
 
-Title, AppID and Root say nothing about how the app looks, so FromApp ignores them; [`MountApp`](#func-mountapp) also mounts Root. The scale is not an App setting (it comes from the display): use [`Scale`](#func-scale).
+Title, AppID, Root and DevState say nothing about how the app looks, so FromApp ignores them; [`MountApp`](#func-mountapp) also mounts Root. The scale is not an App setting (it comes from the display): use [`Scale`](#func-scale).
 
 **Example**
 
@@ -1172,13 +1172,13 @@ func NoSettle() Option
 NoSettle makes the app keep its animations where they are for [`App.Screenshot`](#func-app-screenshot) and [`App.Golden`](#func-app-golden), so a test can capture the frames of a transition, a [`tela.UseSpring`](API-Reference-tela#func-usespring) or the enter and exit of an h.Presence:
 
 ```go
-app := telatest.Mount(t, tela.C(Dialog), telatest.NoSettle())
+app := telatest.Mount(t, Dialog(), telatest.NoSettle())
 app.Click(telatest.ByRole("button", "Open"))
 app.Advance(100 * time.Millisecond)
 app.Golden("dialog_100ms.png") // 100 ms into the entrance
 ```
 
-With it, Mount, the events of an action and Screenshot and Golden handle the work due (state updates, the frames they ask for) but do not run the clock until running transitions and animations end: the clock moves with [`App.Advance`](#func-app-advance), and with the waits of actions and expectations. Those keep their auto-wait: before acting, an action still waits for the app to settle (so the animations an earlier step started end first), and the expectations, [`App.AriaSnapshot`](#func-app-ariasnapshot), [`App.Count`](#func-app-count), [`App.Stats`](#func-app-stats) and [`App.Cursor`](#func-app-cursor) still settle it.
+With it, Mount, the events of an action, Screenshot and Golden and the queries [`App.AriaSnapshot`](#func-app-ariasnapshot), [`App.Count`](#func-app-count), [`App.Bounds`](#func-app-bounds), [`App.Stats`](#func-app-stats) and [`App.Cursor`](#func-app-cursor) handle the work due (state updates, the frames they ask for) but do not run the clock until running transitions and animations end: the clock moves with [`App.Advance`](#func-app-advance). The expectations poll as ever, but their first try handles only the work due, and the clock moves a frame at a time only between failed tries. What keeps its full auto-wait is the wait before an action: before acting, an action waits for the app to settle (so the animations an earlier step started end first).
 
 **Example**
 
@@ -1249,7 +1249,7 @@ Theme sets the app's theme, like tela.App.Theme: the color tokens (bg-primary, t
 func Timeout(d time.Duration) Option
 ```
 
-Timeout sets how long actions and expectations wait for their condition before they fail the test (default [`DefaultTimeout`](#constants)). It is wall-clock time, as in Playwright, while the app's clock moves one frame at a time during the wait; it also bounds how long a single action spends waiting for the app to go quiet (an animation that never ends is logged, not waited for).
+Timeout sets how long actions and expectations wait for their condition before they fail the test (default [`DefaultTimeout`](#constants)). It is wall-clock time, as in Playwright, while the app's clock moves one frame at a time during the wait. It also bounds, in app time (up to [`DefaultTimeout`](#constants)), how long a single action lets the app run before it stops waiting for it to go quiet (an animation that never ends is logged, not waited for); a finite animation runs to its end however slow the machine is.
 
 ### type State
 
@@ -1259,7 +1259,20 @@ type State struct {
 }
 ```
 
-State is one condition on an element that [`App.Expect`](#func-app-expect) checks: a toggle such as [`Checked`](#func-checked), a flag such as [`Disabled`](#func-disabled), or its [`HasName`](#func-hasname) and [`HasValue`](#func-hasvalue). They read the element's semantics node, so they test what assistive technologies are told, without matching strings of the aria snapshot.
+State is one condition on an element that [`App.Expect`](#func-app-expect) checks: a toggle such as [`Checked`](#func-checked), a flag such as [`Disabled`](#func-disabled), its [`HasName`](#func-hasname) and [`HasValue`](#func-hasvalue), or a widget property the aria snapshot does not print: [`HasPopup`](#func-haspopup), [`ActiveDescendant`](#func-activedescendant) and [`Controls`](#func-controls) (which compare the element an ID reference points to with the one a Locator finds). They read the element's semantics node, so they test what assistive technologies are told, without matching strings of the aria snapshot.
+
+#### func ActiveDescendant
+
+```go
+func ActiveDescendant(loc Locator) State
+```
+
+ActiveDescendant expects the element's aria-activedescendant to point to the element that loc locates (one element, strictness): the option a combobox or a list box keeps its virtual focus on while the keyboard focus stays on the input (h.AriaActiveDescendant sets it). Use [`NoActiveDescendant`](#func-noactivedescendant) for none. The aria snapshot does not print it.
+
+```go
+app.Expect(telatest.ByRole("combobox", "Project"),
+    telatest.ActiveDescendant(telatest.ByRole("option", "users-db")))
+```
 
 #### func Checked
 
@@ -1268,6 +1281,18 @@ func Checked(checked bool) State
 ```
 
 Checked expects the element to have aria-checked equal to checked (a checkbox, radio, switch or option; h.AriaChecked sets it). An element without the state, or with the mixed one, does not satisfy it.
+
+#### func Controls
+
+```go
+func Controls(loc Locator) State
+```
+
+Controls expects the element's aria-controls to point to the element that loc locates (one element, strictness): the list box of a combobox or the panel of a tab (h.AriaControls sets it). The aria snapshot does not print it.
+
+```go
+app.Expect(telatest.ByRole("combobox", "Project"), telatest.Controls(telatest.ByRole("listbox", "Project")))
+```
 
 #### func Disabled
 
@@ -1301,6 +1326,18 @@ func HasName(name string) State
 
 HasName expects the element's accessible name to be exactly name (white space normalized, case sensitive): what [`ByRole`](#func-byrole) matches by.
 
+#### func HasPopup
+
+```go
+func HasPopup(kind string) State
+```
+
+HasPopup expects the element's aria-haspopup to be kind: "menu", "listbox", "tree", "grid" or "dialog" (h.AriaHasPopup sets it), or "" for an element that opens no popup. As in ARIA, "true" is "menu" and "false" is "". The aria snapshot does not print it (Playwright's does not either).
+
+```go
+app.Expect(telatest.ByRole("button", "Show suggestions"), telatest.HasPopup("listbox"))
+```
+
 #### func HasValue
 
 ```go
@@ -1308,6 +1345,27 @@ func HasValue(value string) State
 ```
 
 HasValue expects the element's value to be exactly value: the text of a text field, or the value text of a range widget (the h.AriaValueText or h.AriaValueNow of a slider or progress bar, as in the aria snapshot).
+
+#### func Invalid
+
+```go
+func Invalid(invalid bool) State
+```
+
+Invalid expects the element's value to be invalid (true) or valid (false) for assistive technologies: h.AriaInvalid when it is set, else a text field's own validity (an email or url Input whose value does not parse; a ReadOnly or disabled field is never invalid by its value), as Chromium tells them.
+
+```go
+app.Fill(telatest.ByRole("textbox", "Email"), "ada@")
+app.Expect(telatest.ByRole("textbox", "Email"), telatest.Invalid(true))
+```
+
+#### func NoActiveDescendant
+
+```go
+func NoActiveDescendant() State
+```
+
+NoActiveDescendant expects the element to have no active descendant (no aria-activedescendant, or one whose element is not in the tree).
 
 #### func Pressed
 
@@ -1324,6 +1382,19 @@ func Selected(selected bool) State
 ```
 
 Selected expects the element to have aria-selected equal to selected (a tab, option, row or cell; h.AriaSelected sets it).
+
+#### func Sort
+
+```go
+func Sort(sort string) State
+```
+
+Sort expects the element's aria-sort to be sort: "ascending", "descending", "other" or "none", which is also what a header without h.AriaSort has (the ARIA default). The aria snapshot does not print it (Playwright's does not either).
+
+```go
+app.Click(telatest.ByRole("columnheader", "Name"))
+app.Expect(telatest.ByRole("columnheader", "Name"), telatest.Sort("descending"))
+```
 
 ### type Stats
 

@@ -13,7 +13,7 @@ This page is generated from the doc comments of the package; the same text is on
 - [Overview](#overview)
 - [Constants](#constants)
 - [Variables](#variables)
-- [Functions](#functions): [`Animate`](#func-animate) · [`Assets`](#func-assets) · [`BackgroundGradient`](#func-backgroundgradient) · [`Bg`](#func-bg) · [`BgFn`](#func-bgfn) · [`BgImage`](#func-bgimage) · [`BorderColor`](#func-bordercolor) · [`BorderWidth`](#func-borderwidth) · [`Bottom`](#func-bottom) · [`Bounce`](#func-bounce) · [`Box`](#func-box) · [`BoxShadow`](#func-boxshadow) · [`C`](#func-c) · [`CP`](#func-cp) · [`CreateContext`](#func-createcontext) · [`CubicBezier`](#func-cubicbezier) · [`Damping`](#func-damping) · [`DefaultTheme`](#func-defaulttheme) · [`Duration`](#func-duration) · [`Ease`](#func-ease) · [`FontSize`](#func-fontsize) · [`FontWeight`](#func-fontweight) · [`Gap`](#func-gap) · [`Height`](#func-height) · [`HeightFn`](#func-heightfn) · [`Hex`](#func-hex) · [`Initial`](#func-initial) · [`Left`](#func-left) · [`LinearGradient`](#func-lineargradient) · [`Main`](#func-main) · [`MapValue`](#func-mapvalue) · [`Margin`](#func-margin) · [`MaxHeight`](#func-maxheight) · [`MaxWidth`](#func-maxwidth) · [`Memo`](#func-memo) · [`MinHeight`](#func-minheight) · [`MinWidth`](#func-minwidth) · [`OKLCH`](#func-oklch) · [`OnDone`](#func-ondone) · [`Opacity`](#func-opacity) · [`OpacityFn`](#func-opacityfn) · [`Padding`](#func-padding) · [`PaddingXY`](#func-paddingxy) · [`Post`](#func-post) · [`RGB`](#func-rgb) · [`RGBA`](#func-rgba) · [`Radius`](#func-radius) · [`Right`](#func-right) · [`Rotate`](#func-rotate) · [`Run`](#func-run) · [`Scale`](#func-scale) · [`SetColorScheme`](#func-setcolorscheme) · [`SetTheme`](#func-settheme) · [`Spring`](#func-spring) · [`Stiffness`](#func-stiffness) · [`Stop`](#func-stop) · [`StopAt`](#func-stopat) · [`TextColor`](#func-textcolor) · [`TextColorFn`](#func-textcolorfn) · [`Toggle`](#func-toggle) · [`Top`](#func-top) · [`Translate`](#func-translate) · [`TranslateFn`](#func-translatefn) · [`UseBounds`](#func-usebounds) · [`UseCallback`](#func-usecallback) · [`UseColorScheme`](#func-usecolorscheme) · [`UseContext`](#func-usecontext) · [`UseEffect`](#func-useeffect) · [`UseEffectDo`](#func-useeffectdo) · [`UseElementRef`](#func-useelementref) · [`UseGo`](#func-usego) · [`UseID`](#func-useid) · [`UseId`](#func-useid-deprecated) · [`UseInterval`](#func-useinterval) · [`UseLayoutEffect`](#func-uselayouteffect) · [`UseMemo`](#func-usememo) · [`UseMount`](#func-usemount) · [`UseOnce`](#func-useonce) · [`UsePresence`](#func-usepresence) · [`UsePresenceTween`](#func-usepresencetween) · [`UseReducedMotion`](#func-usereducedmotion) · [`UseReducer`](#func-usereducer) · [`UseRef`](#func-useref) · [`UseScroll`](#func-usescroll) · [`UseSpring`](#func-usespring) · [`UseState`](#func-usestate) · [`UseStateSet`](#func-usestateset) · [`UseStateUpdate`](#func-usestateupdate) · [`UseTheme`](#func-usetheme) · [`UseTween`](#func-usetween) · [`UseUpdateEffect`](#func-useupdateeffect) · [`UseValue`](#func-usevalue) · [`Velocity`](#func-velocity) · [`WH`](#func-wh) · [`Width`](#func-width) · [`WidthFn`](#func-widthfn) · [`WithKey`](#func-withkey) · [`ZIndex`](#func-zindex)
+- [Functions](#functions): [`Animate`](#func-animate) · [`Assets`](#func-assets) · [`BackgroundGradient`](#func-backgroundgradient) · [`Bg`](#func-bg) · [`BgFn`](#func-bgfn) · [`BgImage`](#func-bgimage) · [`BorderColor`](#func-bordercolor) · [`BorderWidth`](#func-borderwidth) · [`Bottom`](#func-bottom) · [`Bounce`](#func-bounce) · [`Box`](#func-box) · [`BoxShadow`](#func-boxshadow) · [`C`](#func-c) · [`CP`](#func-cp) · [`CreateContext`](#func-createcontext) · [`CubicBezier`](#func-cubicbezier) · [`Damping`](#func-damping) · [`DefaultTheme`](#func-defaulttheme) · [`DevMode`](#func-devmode) · [`Duration`](#func-duration) · [`Ease`](#func-ease) · [`FontSize`](#func-fontsize) · [`FontWeight`](#func-fontweight) · [`Gap`](#func-gap) · [`Height`](#func-height) · [`HeightFn`](#func-heightfn) · [`Hex`](#func-hex) · [`Initial`](#func-initial) · [`Left`](#func-left) · [`LinearGradient`](#func-lineargradient) · [`Main`](#func-main) · [`MapValue`](#func-mapvalue) · [`Margin`](#func-margin) · [`MaxHeight`](#func-maxheight) · [`MaxWidth`](#func-maxwidth) · [`Memo`](#func-memo) · [`MergeProps`](#func-mergeprops) · [`MinHeight`](#func-minheight) · [`MinWidth`](#func-minwidth) · [`MustSVG`](#func-mustsvg) · [`OKLCH`](#func-oklch) · [`OnDone`](#func-ondone) · [`Opacity`](#func-opacity) · [`OpacityFn`](#func-opacityfn) · [`Padding`](#func-padding) · [`PaddingXY`](#func-paddingxy) · [`ParseSVG`](#func-parsesvg) · [`Post`](#func-post) · [`RGB`](#func-rgb) · [`RGBA`](#func-rgba) · [`Radius`](#func-radius) · [`Right`](#func-right) · [`Rotate`](#func-rotate) · [`Run`](#func-run) · [`Scale`](#func-scale) · [`SetColorScheme`](#func-setcolorscheme) · [`SetTheme`](#func-settheme) · [`Spring`](#func-spring) · [`Stiffness`](#func-stiffness) · [`Stop`](#func-stop) · [`StopAt`](#func-stopat) · [`StopPropagation`](#func-stoppropagation) · [`TextColor`](#func-textcolor) · [`TextColorFn`](#func-textcolorfn) · [`Toggle`](#func-toggle) · [`Top`](#func-top) · [`Translate`](#func-translate) · [`TranslateFn`](#func-translatefn) · [`UseBounds`](#func-usebounds) · [`UseCallback`](#func-usecallback) · [`UseColorScheme`](#func-usecolorscheme) · [`UseContext`](#func-usecontext) · [`UseDirection`](#func-usedirection) · [`UseEffect`](#func-useeffect) · [`UseEffectDo`](#func-useeffectdo) · [`UseElementRef`](#func-useelementref) · [`UseGo`](#func-usego) · [`UseID`](#func-useid) · [`UseInterval`](#func-useinterval) · [`UseLayoutEffect`](#func-uselayouteffect) · [`UseMemo`](#func-usememo) · [`UseMount`](#func-usemount) · [`UseOnce`](#func-useonce) · [`UsePresence`](#func-usepresence) · [`UsePresenceTween`](#func-usepresencetween) · [`UseReducedMotion`](#func-usereducedmotion) · [`UseReducer`](#func-usereducer) · [`UseRef`](#func-useref) · [`UseScroll`](#func-usescroll) · [`UseSize`](#func-usesize) · [`UseSpring`](#func-usespring) · [`UseState`](#func-usestate) · [`UseStateSet`](#func-usestateset) · [`UseStateUpdate`](#func-usestateupdate) · [`UseTheme`](#func-usetheme) · [`UseTween`](#func-usetween) · [`UseUpdateEffect`](#func-useupdateeffect) · [`UseValue`](#func-usevalue) · [`Velocity`](#func-velocity) · [`WH`](#func-wh) · [`Width`](#func-width) · [`WidthFn`](#func-widthfn) · [`WithKey`](#func-withkey) · [`ZIndex`](#func-zindex)
 - [Types](#types)
   - [`type Animatable`](#type-animatable)
   - [`type AnimationOption`](#type-animationoption): [`Bounce`](#func-bounce) · [`Damping`](#func-damping) · [`Duration`](#func-duration) · [`Ease`](#func-ease) · [`Initial`](#func-initial) · [`OnDone`](#func-ondone) · [`Spring`](#func-spring) · [`Stiffness`](#func-stiffness) · [`Velocity`](#func-velocity)
@@ -21,21 +21,21 @@ This page is generated from the doc comments of the package; the same text is on
   - [`type Callback`](#type-callback): [`UseCallback`](#func-usecallback) · [`Fn`](#func-callback-fn) · [`IsZero`](#func-callback-iszero)
   - [`type ChangeEvent`](#type-changeevent): [`DefaultPrevented`](#func-changeevent-defaultprevented) · [`PreventDefault`](#func-changeevent-preventdefault) · [`StopPropagation`](#func-changeevent-stoppropagation)
   - [`type Child`](#type-child)
-  - [`type Code`](#type-code)
   - [`type Color`](#type-color): [`Hex`](#func-hex) · [`OKLCH`](#func-oklch) · [`RGB`](#func-rgb) · [`RGBA`](#func-rgba) · [`Clamp`](#func-color-clamp) · [`IsFinite`](#func-color-isfinite) · [`IsOpaque`](#func-color-isopaque) · [`MulAlpha`](#func-color-mulalpha) · [`NRGBA8`](#func-color-nrgba8) · [`Premul8`](#func-color-premul8) · [`Premultiplied`](#func-color-premultiplied) · [`String`](#func-color-string) · [`ToOKLCH`](#func-color-tooklch) · [`ToOklab`](#func-color-tooklab) · [`WithAlpha`](#func-color-withalpha)
   - [`type ColorScheme`](#type-colorscheme): [`UseColorScheme`](#func-usecolorscheme) · [`String`](#func-colorscheme-string)
   - [`type Component`](#type-component)
   - [`type CompositionEvent`](#type-compositionevent): [`DefaultPrevented`](#func-compositionevent-defaultprevented) · [`PreventDefault`](#func-compositionevent-preventdefault) · [`StopPropagation`](#func-compositionevent-stoppropagation)
   - [`type Context`](#type-context): [`CreateContext`](#func-createcontext) · [`Provider`](#func-context-provider)
+  - [`type DevState`](#type-devstate)
   - [`type Dispatcher`](#type-dispatcher): [`UseReducer`](#func-usereducer) · [`Dispatch`](#func-dispatcher-dispatch)
   - [`type DragEvent`](#type-dragevent): [`DefaultPrevented`](#func-dragevent-defaultprevented) · [`PreventDefault`](#func-dragevent-preventdefault) · [`StopPropagation`](#func-dragevent-stoppropagation)
   - [`type Easing`](#type-easing): [`CubicBezier`](#func-cubicbezier)
-  - [`type ElementRef`](#type-elementref): [`UseElementRef`](#func-useelementref) · [`Blur`](#func-elementref-blur) · [`Bounds`](#func-elementref-bounds) · [`Focus`](#func-elementref-focus) · [`Focused`](#func-elementref-focused) · [`ScrollBy`](#func-elementref-scrollby) · [`ScrollIntoView`](#func-elementref-scrollintoview) · [`ScrollOffset`](#func-elementref-scrolloffset) · [`ScrollTo`](#func-elementref-scrollto) · [`ScrollToIndex`](#func-elementref-scrolltoindex) · [`Select`](#func-elementref-select) · [`SelectionRange`](#func-elementref-selectionrange) · [`SetSelectionRange`](#func-elementref-setselectionrange) · [`Value`](#func-elementref-value)
+  - [`type ElementRef`](#type-elementref): [`UseElementRef`](#func-useelementref) · [`Blur`](#func-elementref-blur) · [`Bounds`](#func-elementref-bounds) · [`Click`](#func-elementref-click) · [`Focus`](#func-elementref-focus) · [`Focused`](#func-elementref-focused) · [`ScrollBy`](#func-elementref-scrollby) · [`ScrollIntoView`](#func-elementref-scrollintoview) · [`ScrollOffset`](#func-elementref-scrolloffset) · [`ScrollTo`](#func-elementref-scrollto) · [`ScrollToIndex`](#func-elementref-scrolltoindex) · [`Select`](#func-elementref-select) · [`SelectionRange`](#func-elementref-selectionrange) · [`SetSelectionRange`](#func-elementref-setselectionrange) · [`Value`](#func-elementref-value)
   - [`type FocusEvent`](#type-focusevent): [`DefaultPrevented`](#func-focusevent-defaultprevented) · [`PreventDefault`](#func-focusevent-preventdefault) · [`StopPropagation`](#func-focusevent-stoppropagation)
   - [`type Gradient`](#type-gradient): [`LinearGradient`](#func-lineargradient) · [`Paint`](#func-gradient-paint)
   - [`type GradientStop`](#type-gradientstop): [`Stop`](#func-stop) · [`StopAt`](#func-stopat)
+  - [`type Icon`](#type-icon): [`MustSVG`](#func-mustsvg) · [`ParseSVG`](#func-parsesvg)
   - [`type InputEvent`](#type-inputevent): [`DefaultPrevented`](#func-inputevent-defaultprevented) · [`PreventDefault`](#func-inputevent-preventdefault) · [`StopPropagation`](#func-inputevent-stoppropagation)
-  - [`type Key`](#type-key)
   - [`type KeyCode`](#type-keycode)
   - [`type KeyLocation`](#type-keylocation): [`String`](#func-keylocation-string)
   - [`type KeyName`](#type-keyname)
@@ -49,7 +49,7 @@ This page is generated from the doc comments of the package; the same text is on
   - [`type PointerKind`](#type-pointerkind): [`String`](#func-pointerkind-string)
   - [`type Preview`](#type-preview): [`Build`](#func-preview-build)
   - [`type Previews`](#type-previews): [`Names`](#func-previews-names)
-  - [`type Prop`](#type-prop): [`Build`](#func-prop-build)
+  - [`type Prop`](#type-prop): [`MergeProps`](#func-mergeprops) · [`Build`](#func-prop-build)
   - [`type Rect`](#type-rect): [`Bottom`](#func-rect-bottom) · [`Contains`](#func-rect-contains) · [`Right`](#func-rect-right)
   - [`type Ref`](#type-ref): [`UseRef`](#func-useref)
   - [`type SchemeColor`](#type-schemecolor)
@@ -59,11 +59,12 @@ This page is generated from the doc comments of the package; the same text is on
   - [`type Setter`](#type-setter): [`UseState`](#func-usestate) · [`IsZero`](#func-setter-iszero) · [`Set`](#func-setter-set) · [`Update`](#func-setter-update)
   - [`type Shadow`](#type-shadow)
   - [`type Size`](#type-size)
+  - [`type StopHandler`](#type-stophandler): [`StopPropagation`](#func-stoppropagation)
   - [`type StyleProp`](#type-styleprop): [`BackgroundGradient`](#func-backgroundgradient) · [`Bg`](#func-bg) · [`BgFn`](#func-bgfn) · [`BgImage`](#func-bgimage) · [`BorderColor`](#func-bordercolor) · [`BorderWidth`](#func-borderwidth) · [`Bottom`](#func-bottom) · [`Box`](#func-box) · [`BoxShadow`](#func-boxshadow) · [`FontSize`](#func-fontsize) · [`FontWeight`](#func-fontweight) · [`Gap`](#func-gap) · [`Height`](#func-height) · [`HeightFn`](#func-heightfn) · [`Left`](#func-left) · [`Margin`](#func-margin) · [`MaxHeight`](#func-maxheight) · [`MaxWidth`](#func-maxwidth) · [`MinHeight`](#func-minheight) · [`MinWidth`](#func-minwidth) · [`Opacity`](#func-opacity) · [`OpacityFn`](#func-opacityfn) · [`Padding`](#func-padding) · [`PaddingXY`](#func-paddingxy) · [`Radius`](#func-radius) · [`Right`](#func-right) · [`Rotate`](#func-rotate) · [`Scale`](#func-scale) · [`TextColor`](#func-textcolor) · [`TextColorFn`](#func-textcolorfn) · [`Top`](#func-top) · [`Translate`](#func-translate) · [`TranslateFn`](#func-translatefn) · [`WH`](#func-wh) · [`Width`](#func-width) · [`WidthFn`](#func-widthfn) · [`ZIndex`](#func-zindex) · [`Build`](#func-styleprop-build) · [`Ops`](#func-styleprop-ops)
   - [`type SubmitEvent`](#type-submitevent): [`DefaultPrevented`](#func-submitevent-defaultprevented) · [`PreventDefault`](#func-submitevent-preventdefault) · [`StopPropagation`](#func-submitevent-stoppropagation)
   - [`type Theme`](#type-theme): [`DefaultTheme`](#func-defaulttheme)
   - [`type ThemeValues`](#type-themevalues): [`UseTheme`](#func-usetheme) · [`Color`](#func-themevalues-color) · [`FontMono`](#func-themevalues-fontmono) · [`FontSans`](#func-themevalues-fontsans) · [`Lookup`](#func-themevalues-lookup) · [`Radius`](#func-themevalues-radius) · [`Scheme`](#func-themevalues-scheme) · [`Tokens`](#func-themevalues-tokens)
-  - [`type Value`](#type-value): [`UseBounds`](#func-usebounds) · [`UsePresenceTween`](#func-usepresencetween) · [`UseScroll`](#func-usescroll) · [`UseSpring`](#func-usespring) · [`UseTween`](#func-usetween) · [`UseValue`](#func-usevalue) · [`Get`](#func-value-get) · [`Latest`](#func-value-latest) · [`Set`](#func-value-set) · [`Update`](#func-value-update)
+  - [`type Value`](#type-value): [`UseBounds`](#func-usebounds) · [`UsePresenceTween`](#func-usepresencetween) · [`UseScroll`](#func-usescroll) · [`UseSize`](#func-usesize) · [`UseSpring`](#func-usespring) · [`UseTween`](#func-usetween) · [`UseValue`](#func-usevalue) · [`Get`](#func-value-get) · [`Latest`](#func-value-latest) · [`Set`](#func-value-set) · [`Update`](#func-value-update)
   - [`type WheelEvent`](#type-wheelevent): [`DefaultPrevented`](#func-wheelevent-defaultprevented) · [`PreventDefault`](#func-wheelevent-preventdefault) · [`StopPropagation`](#func-wheelevent-stoppropagation)
 
 ## Overview
@@ -78,7 +79,9 @@ import (
     . "github.com/kuronosu/tela/h"
 )
 
-func Counter() tela.Node {
+func Counter() tela.Node { return tela.C(counter) }
+
+func counter() tela.Node {
     count, setCount := tela.UseState(0)
     return Div(Class("flex flex-col items-center gap-6 p-10"),
         H1(Class("text-5xl font-bold"), Textf("Count: %d", count)),
@@ -89,7 +92,7 @@ func Counter() tela.Node {
 }
 
 func main() {
-    tela.Main(tela.App{Title: "Demo", Width: 800, Height: 600, Root: tela.C(Counter)})
+    tela.Main(tela.App{Title: "Demo", Width: 800, Height: 600, Root: Counter()})
 }
 ```
 
@@ -132,10 +135,14 @@ Div(Card{Title: "Inbox", Children: Fragment(Text("a"), Span(Text("b")))})
 
 Build has a value receiver. The identity of a component among its siblings is its type and its key ([`WithKey`](#func-withkey)), and the comparison that skips its build never panics: see [`Component`](#type-component).
 
-A function returning a [`Node`](#type-node) is a component too when it is wrapped in [`C`](#func-c) (no props) or [`CP`](#func-cp) (comparable props); [`CP`](#func-cp) skips like a struct component, and [`Memo`](#func-memo) does the same with a comparison function.
+A function returning a [`Node`](#type-node) is a component too when it is wrapped in [`C`](#func-c) (no props) or [`CP`](#func-cp) (comparable props); [`CP`](#func-cp) skips like a struct component, and [`Memo`](#func-memo) does the same with a comparison function. Write the wrap where the component is defined, in a public function over a private one, so that nobody who uses it writes [`C`](#func-c) or [`CP`](#func-cp):
 
 ```go
-Div(tela.C(Header), tela.CP(Badge, BadgeProps{Count: 3}))
+func Header() tela.Node { return tela.C(header) }
+
+func Badge(p BadgeProps) tela.Node { return tela.CP(badge, p) }
+
+Div(Header(), Badge(BadgeProps{Count: 3}))
 ```
 
 Calling Build, or a component function, directly runs it inside the caller, whose hook slots its hooks would take: in dev mode a hook called from a function that is neither the component being built (its Build, its function, or a function literal inside them) nor a custom hook panics with the fix. A custom hook is a function named UseXxx or useXxx that calls hooks for the component that calls it; a struct of [`Value`](#type-value) pointers is a good thing for one to return, since it is stable and comparable:
@@ -200,8 +207,8 @@ Hooks follow React's rules: call them at the top level of a component's Build or
 Dev mode reports the mistakes that compile. It is on unless the program is a release build (built with -trimpath, or installed with go install pkg@version; go run and go build in a source checkout are development builds); [`App`](#type-app).Dev overrides that, and TELA_DEV=1 or TELA_DEV=0 overrides both. telatest runs in dev mode unless telatest.NoDev says otherwise. In dev mode:
 
 - unknown classes are printed on standard error with the closest class (in telatest they fail the test);
-- unknown roles, input types and easings, hook-order changes, hooks called outside their component, a pointer given as a [`Component`](#type-component) and a [`Prop`](#type-prop) in a field of type Component panic with the fix;
-- likely mistakes are printed as warnings, once per call site: lists without keys or with duplicate keys, UseEffect(f, nil) (deprecated: use [`Once`](#variables) or [`UseMount`](#func-usemount)), dependencies that cannot be compared, a [`Value`](#type-value) read with Get in a handler while changes are queued (use Latest), a context read without a Provider whose default is not safe to use, and an h.Label that labels no field.
+- unknown roles, input types and easings, hook-order changes, hooks called outside their component, a pointer given as a [`Component`](#type-component), a [`Prop`](#type-prop) in a field of type Component and a nil dependency list (UseEffect(f, nil): use [`Once`](#variables) or [`UseMount`](#func-usemount)) panic with the fix;
+- likely mistakes are printed as warnings, once per call site: lists without keys or with duplicate keys, dependencies that cannot be compared, a [`Value`](#type-value) read with Get in a handler while changes are queued (use Latest), a context read without a Provider whose default is not safe to use, and an h.Label that labels no field.
 
 ### Text fields and forms
 
@@ -307,7 +314,7 @@ tela.UseGo(f, tela.Once)           // one goroutine for the component's lifetime
 tela.UseMemo(f, tela.Once)         // computed once
 ```
 
-Its type is unexported, so it is equal to itself on every build and is never confused with a value of yours. [`UseMount`](#func-usemount) and [`UseOnce`](#func-useonce) are the shorthands for effects and values. It replaces a single nil dependency (UseEffect(f, nil)), which still means "only on mount" but is deprecated: React reads a null list as "after every render", and a later version will reject it. With [`UseUpdateEffect`](#func-useupdateeffect), which skips the first build, Once never runs (dev mode warns).
+Its type is unexported, so it is equal to itself on every build and is never confused with a value of yours. [`UseMount`](#func-usemount) and [`UseOnce`](#func-useonce) are the shorthands for effects and values. It replaces a single nil dependency (UseEffect(f, nil)): React reads a null list as "after every render", so dev mode panics with this fix, and outside dev mode nil keeps meaning "only on mount". With [`UseUpdateEffect`](#func-useupdateeffect), which skips the first build, Once never runs (dev mode warns).
 
 ## Functions
 
@@ -361,7 +368,7 @@ fmt.Println(y.Get())
 func Assets(fsys fs.FS)
 ```
 
-Assets registers a file system that background images are loaded from: the path in a class such as bg-\[url(img/hero.jpg)\] names a file of fsys, relative to its root (a leading "/" or "./" is ignored, so url(/img/hero.jpg) is the same file; ".." is not allowed). Call it from an init function, so that the files are found the same way by [`Run`](#func-run), tela snapshot, tela inspect and telatest:
+Assets registers a file system that images are loaded from: the path in a class such as bg-\[url(img/hero.jpg)\] or mask-\[url(icons/star.svg)\], or in h.SrcPath("img/logo.svg"), names a file of fsys, relative to its root (a leading "/" or "./" is ignored, so url(/img/hero.jpg) is the same file; ".." is not allowed). Call it from an init function, so that the files are found the same way by [`Run`](#func-run), tela snapshot, tela inspect and telatest:
 
 ```go
 //go:embed img
@@ -370,7 +377,7 @@ var images embed.FS
 func init() { tela.Assets(images) }
 ```
 
-Assets may be called several times: the file systems are searched in the order they were registered and the first one that has the file wins. Files are decoded once, when first painted, and kept for the life of the process: PNG, JPEG, GIF (the first frame) and WebP, recognized by their content. A missing or undecodable file paints nothing and is reported once in the dev log, with the path and the registered file systems, like an unknown class. Remote and data: URLs are not supported.
+Assets may be called several times: the file systems are searched in the order they were registered and the first one that has the file wins. Files are decoded once, when first used, and kept for the life of the process: PNG, JPEG, GIF (the first frame), WebP and SVG (drawn as vectors), recognized by their content. A missing or undecodable file paints nothing and is reported once in the dev log, with the path and the registered file systems, like an unknown class. Remote and data: URLs are not supported.
 
 **Example**
 
@@ -392,6 +399,14 @@ fmt.Println(img.RGBAAt(16, 16))
 // Output: {255 0 0 255}
 ```
 
+### func DevMode
+
+```go
+func DevMode() bool
+```
+
+DevMode reports whether dev mode is on where it is called: in a build, the mode of the tree being built (App.Dev, telatest.NoDev); elsewhere the process default, on unless the program is a release build, with TELA_DEV=1 or TELA_DEV=0 overriding both (ADR-085, ADR-093). Component libraries use it to check their own props the way Tela checks classes and roles: panic with the fix in dev mode, fall back quietly otherwise. It is a lookup and costs nothing.
+
 ### func Main
 
 ```go
@@ -402,11 +417,11 @@ Main runs app with [`Run`](#func-run) and, when Run returns an error (no display
 
 ```go
 func main() {
-    tela.Main(tela.App{Title: "Demo", Width: 800, Height: 600, Root: tela.C(Counter)})
+    tela.Main(tela.App{Title: "Demo", Width: 800, Height: 600, Root: Counter()})
 }
 ```
 
-Main returns when the window is closed. Like Run, it must be called from the main goroutine, and it panics when app.Root is nil.
+where Counter is a function that returns tela.C(counter). Main returns when the window is closed. Like Run, it must be called from the main goroutine, and it panics when app.Root is nil.
 
 **Example**
 
@@ -575,6 +590,48 @@ theme := tela.UseContext(Theme)
 
 In dev mode, reading a context without a Provider above warns (once per context) when its default is not safe to use: nil, or holding a nil function, pointer, map, channel or interface, or a zero [`Setter`](#type-setter) or [`Callback`](#type-callback), in an exported field. Either provide the context above every reader, or give CreateContext a default that works; IsZero tells a zero Setter or Callback apart where a missing Provider is expected.
 
+### func UseDirection
+
+```go
+func UseDirection() string
+```
+
+UseDirection returns the writing direction at the component's position, "ltr" or "rtl": the one the nearest element above it with an h.Dir prop gives, else "ltr". Under h.Dir("auto") it is the direction that element resolves from its text; the first build of a component below an auto element that has not been styled yet reads "ltr", and when the element resolves to "rtl" the component builds again before the frame is laid out, so the wrong direction never reaches the screen. Content of an h.Portal follows the position where the Portal is declared. The component builds again when the direction changes (a Dir prop above it, or the text of an auto element), like with a state hook; nothing else does. It is a hook: call it at the top level of a component.
+
+Classes do not need it: the logical utilities (ms-\*, ps-\*, start-\*, rounded-s-\*...) and the rtl: and ltr: variants already follow the direction. Use it for what classes cannot do, such as the arrow keys or the drag of a slider:
+
+```go
+func Stepper() tela.Node {
+    next := "ArrowRight"
+    if tela.UseDirection() == "rtl" {
+        next = "ArrowLeft"
+    }
+    ...
+}
+```
+
+It is a string, the vocabulary of h.Dir and of Radix's useDirection, so the value passes as it is to h.Dir and to the Direction fields of kit and aria.
+
+**Example**
+
+```go
+arrow := func() tela.Node {
+    next := "ArrowRight"
+    if tela.UseDirection() == "rtl" {
+        next = "ArrowLeft"
+    }
+    return h.P(h.Textf("Next: %s", next))
+}
+app := func() tela.Node {
+    return h.Div(tela.C(arrow), h.Div(h.Dir("rtl"), tela.C(arrow)))
+}
+yaml, _ := telatest.AriaSnapshot(tela.C(app))
+fmt.Println(yaml)
+// Output:
+// - paragraph: "Next: ArrowRight"
+// - paragraph: "Next: ArrowLeft"
+```
+
 ### func UseEffect
 
 ```go
@@ -592,7 +649,7 @@ tela.UseEffect(f, tela.Once) // only after the first build (React's [])
 tela.UseMount(f)             // the same
 ```
 
-For an effect that runs once, on mount, with its cleanup on unmount (a subscription), use [`UseMount`](#func-usemount) or [`Once`](#variables); [`UseEffectDo`](#func-useeffectdo) takes an effect without a cleanup, [`UseUpdateEffect`](#func-useupdateeffect) skips the first build, and periodic and background work have [`UseInterval`](#func-useinterval) and [`UseGo`](#func-usego). A single nil dependency, UseEffect(f, nil), still means "only on mount", but it is deprecated in favor of [`Once`](#variables) (React reads a null list as "after every render"): dev mode warns about it, and a later version will reject it.
+For an effect that runs once, on mount, with its cleanup on unmount (a subscription), use [`UseMount`](#func-usemount) or [`Once`](#variables); [`UseEffectDo`](#func-useeffectdo) takes an effect without a cleanup, [`UseUpdateEffect`](#func-useupdateeffect) skips the first build, and periodic and background work have [`UseInterval`](#func-useinterval) and [`UseGo`](#func-usego). A single nil dependency, UseEffect(f, nil), is rejected in dev mode with the fix ([`Once`](#variables): React reads a null list as "after every render"); outside dev mode it keeps meaning "only on mount".
 
 Values that cannot be compared (functions, slices, maps) count as changed on every build; dev mode reports them, and a dependency count that changes between builds. Pass an ID, a comparable value or a [`Callback`](#type-callback) instead.
 
@@ -690,16 +747,6 @@ UseID returns a string that identifies this hook slot, for accessibility relatio
 id := tela.UseID()
 return Div(Label(For(id), Text("Email")), Input(ID(id)))
 ```
-
-### func UseId (deprecated)
-
-```go
-func UseId() string
-```
-
-UseId is the former name of [`UseID`](#func-useid).
-
-Deprecated: use UseID. UseId will be removed in phase 8.
 
 ### func UseInterval
 
@@ -1292,7 +1339,8 @@ type App struct {
     // the window from scrolling; CSS's overflow propagation).
     RootClass string
     // Root is the root component: a struct component value (Root: Notes{})
-    // or a function component made with [C] (Root: tela.C(Notes)). It is a
+    // or a function component made with [C] (Root: Notes(), where Notes
+    // returns tela.C(notes)). It is a
     // component of its own, so it may use hooks. A [Node] works too, but a
     // root that uses hooks must be a component.
     Root Component
@@ -1350,8 +1398,14 @@ type App struct {
     // TELA_DEV=1 or TELA_DEV=0 overrides both Dev and the default.
     //
     //	off := false
-    //	tela.Main(tela.App{Title: "Notes", Root: tela.C(Notes), Dev: &off})
+    //	tela.Main(tela.App{Title: "Notes", Root: Notes(), Dev: &off})
     Dev *bool
+    // DevState keeps state that lives outside the component tree across
+    // the reloads of tela dev: package variables, controllers, the
+    // settings of a connection. State in hooks, text fields, scroll
+    // offsets and focus is kept without it. See [DevState]; the field is
+    // ignored outside tela dev.
+    DevState DevState
 }
 ```
 
@@ -1360,7 +1414,7 @@ App describes an application window for [`Run`](#func-run).
 ```go
 tela.Run(tela.App{
     Title:             "Files",
-    Root:              Files{},          // a struct component; tela.C(Files) for a function
+    Root:              Files{},          // a struct component; Files() for a function
     ClassicScrollbars: true, // always-visible classic bars (a Windows look)
     InstantScroll:     true, // no scroll animation, no inertia
 })
@@ -1398,7 +1452,7 @@ UseCallback stores fn as the latest function of this hook slot and returns the s
 
 ```go
 onSave := tela.UseCallback(func(e tela.MouseEvent) { save(draft) })
-return tela.CP(Toolbar, ToolbarProps{OnSave: onSave}) // skips while draft changes
+return Toolbar(ToolbarProps{OnSave: onSave}) // skips while draft changes
 
 // in Toolbar:
 Button(OnClick(p.OnSave.Fn()), Text("Save"))
@@ -1495,16 +1549,6 @@ type Child interface {
     Build() Node
 }
 ```
-
-### type Code
-
-```go
-type Code = KeyCode
-```
-
-Code is the former name of [`KeyCode`](#type-keycode). It collides with the element h.Code when both packages are dot-imported.
-
-Deprecated: use KeyCode. Code will be removed in phase 8.
 
 ### type Color
 
@@ -1888,7 +1932,7 @@ var Theme = tela.CreateContext("light")
 
 func App() tela.Node {
     theme, _ := tela.UseState("dark")
-    return Theme.Provider(theme, tela.C(Page))
+    return Theme.Provider(theme, Page())
 }
 ```
 
@@ -1901,6 +1945,67 @@ func (c *Context[T]) Provider(value T, children ...Child) Node
 ```
 
 Provider returns a node that gives value to the UseContext calls of its children's subtrees. It has no box: the children become children of the provider's parent, like a Fragment, and only Key is accepted as a prop.
+
+### type DevState
+
+```go
+type DevState struct {
+    // Save returns the state to keep. Nil keeps nothing.
+    Save func() ([]byte, error)
+    // Restore receives what Save returned in the previous process. Nil
+    // ignores it.
+    Restore func([]byte) error
+}
+```
+
+DevState is the state of an app that lives outside its component tree, to keep across the reloads of tela dev: package variables, a controller object, the settings of a connection. tela dev rebuilds the app on every save and runs the new build as a new process; the state of hooks, text fields, scroll offsets and focus is carried over by Tela itself (it is in the tree), and DevState carries the rest.
+
+Before it stops the old process, tela dev calls Save and keeps the bytes (encode them with encoding/gob, JSON or anything else). In the new process it calls Restore with those bytes before the root mounts, so the first build already sees the restored values. A Save or Restore that returns an error or panics is reported as a warning and that state starts fresh; Restore is not called when Save returned no bytes, nor on the first start or after a restart with fresh state (the R key, --no-state). Both run on the UI thread, so they need no locking against the components.
+
+Outside tela dev (tela.Main, tela snapshot, tests, release builds) DevState is ignored and neither function is called.
+
+To keep the save and restore code, and encoding/gob, out of release builds, give the field a variable that only a file built with the teladev tag assigns:
+
+```go
+// app.go
+var devState tela.DevState
+
+func main() {
+    tela.Main(tela.App{Title: "Notes", Root: Notes{}, DevState: devState})
+}
+
+// devstate_dev.go
+//go:build teladev
+
+func init() {
+    devState = tela.DevState{
+        Save:    func() ([]byte, error) { return json.Marshal(current) },
+        Restore: func(b []byte) error { return json.Unmarshal(b, &current) },
+    }
+}
+```
+
+tela dev builds with that tag; go build and go install do not.
+
+**Example**
+
+A variable outside the component tree survives a tela dev reload when the app saves and restores it. The example plays both processes: in a real app tela dev calls Save before it stops the old build and Restore before the new one mounts, and the functions live in a file built only with the teladev tag (see [`tela.DevState`](#type-devstate)).
+
+```go
+selected := "inbox" // lives in a package variable, not in a hook
+
+devState := tela.DevState{
+    Save:    func() ([]byte, error) { return json.Marshal(selected) },
+    Restore: func(b []byte) error { return json.Unmarshal(b, &selected) },
+}
+_ = tela.App{Title: "Mail", DevState: devState}
+
+saved, _ := devState.Save() // the old process, before it stops
+selected = ""               // the new process starts with the zero value...
+devState.Restore(saved)     // ...and gets the state back before it mounts
+fmt.Println(selected)
+// Output: inbox
+```
 
 ### type Dispatcher
 
@@ -2082,6 +2187,7 @@ ElementRef is a handle on the element it is attached to with h.Ref, returned by 
 - Focus focuses the element, if it is focusable (a Button, an h.Input or h.Textarea, or an element with h.TabIndex, not disabled or hidden).
 - Blur removes the focus from the element if it has it.
 - Focused reports whether the element has the focus of its window.
+- Click clicks the element like HTML's element.click(): a click event with the primary button, at the center of the element, is dispatched at it (OnClick handlers run and it bubbles; the hooks of package aria see a virtual press), then, unless a handler prevented it, the activation behavior runs: a Button in a Form submits it or resets it by its h.Type, a Label focuses its control and clicks it. No pointer events and no focus change. A disabled or unmounted element ignores it. Call it in a handler or an effect: the state it sets is applied and built by the event or the frame that is running.
 - ScrollTo(x, y) and ScrollBy(dx, dy) scroll a scrolling element (overflow auto, scroll or hidden) to or by offsets, clamped to its content; ScrollOffset returns its offsets (the DOM's scrollLeft and scrollTop; in a right-to-left element x is 0 at the right and negative toward the left). They jump, or animate when the element has scroll-smooth, and do nothing (or return 0) for other elements.
 - ScrollIntoView scrolls every scrolling ancestor of the element so that it is visible, each as little as possible (block and inline "nearest").
 - Bounds returns the element's border box in window coordinates as a [`Rect`](#type-rect), moved by scrolling and transforms (getBoundingClientRect); the zero Rect before it is laid out. [`UseBounds`](#func-usebounds) follows it in a [`Value`](#type-value).
@@ -2145,7 +2251,7 @@ func Search() tela.Node {
 func (r ElementRef) Blur()
 ```
 
-Blur removes the focus from the element if it has it (HTML's blur()): nothing is focused afterwards.
+Blur removes the focus from the element if it has it (HTML's blur()): nothing is focused afterwards. Inside an active containing focus scope it does nothing: the scope keeps the focus (React Aria's FocusScope contain focuses the element again).
 
 #### func (ElementRef) Bounds
 
@@ -2155,13 +2261,23 @@ func (r ElementRef) Bounds() Rect
 
 Bounds returns the border box of the element in window coordinates and logical pixels, as it was last laid out and painted: moved by the scroll offsets of the containers around it and by its own transform and those of its ancestors, as the axis-aligned bounding box of the transformed box (getBoundingClientRect). The window's top-left corner is (0, 0). An inline element (a Span in a paragraph) has the union of its fragments, and an element with display: contents that of its children. It is the zero Rect for an element that is not mounted, is display: none, or has not been laid out yet. Call it from event handlers and effects; UseBounds gives a Value that follows it.
 
+#### func (ElementRef) Click
+
+```go
+func (r ElementRef) Click()
+```
+
+Click clicks the element like HTML's element.click(): a click event (the primary button, a click count of 1, at the center of the element's bounds, made by no pointer: the hooks of package aria see a virtual press) is dispatched at it and bubbles, then, unless a handler prevented it, the activation behavior of the Button or Label at or above it runs (a Button in a Form submits it or resets it by its Type; a Label focuses its control and clicks it). There are no pointer events, no :active state and no focus change of its own. It does nothing for an unmounted element or a disabled one (or one inside a disabled element).
+
+Call it on the UI thread, in a handler or an effect: the updates the click makes are applied and built by the event or the frame that is running (after the passive effects, by the host's next step, which the updates wake); called from elsewhere on the UI thread, it applies and builds them before it returns, as a real click does.
+
 #### func (ElementRef) Focus
 
 ```go
 func (r ElementRef) Focus()
 ```
 
-Focus focuses the element, if it is focusable (HTML's focus()): OnBlur runs on the element that loses the focus and OnFocus on this one.
+Focus focuses the element, if it is focusable (HTML's focus()): OnBlur runs on the element that loses the focus and OnFocus on this one, before it returns. Called from a handler or an effect, the updates those handlers make are applied and built by the event or the frame that is running (after the passive effects, by the host's next step), as for Click.
 
 #### func (ElementRef) Focused
 
@@ -2319,7 +2435,9 @@ type Gradient struct {
     // box, from its top-left corner. The default is 50% 50%.
     CenterX, CenterY LP
 
-    // Interp is the color space of the interpolation, Oklab by default.
+    // Interp is the color space of the interpolation. The zero value is
+    // Oklab, the default of Tailwind's named gradient utilities; gradients
+    // written as CSS functions default to sRGB, as in CSS (ADR-158).
     Interp gfx.ColorSpace
 
     Stops []ColorStop
@@ -2375,6 +2493,48 @@ func StopAt(c Color, percent float32) GradientStop
 
 StopAt returns a gradient stop at a percentage (0 to 100) of the gradient line.
 
+### type Icon
+
+```go
+type Icon struct {
+    SVG string
+}
+```
+
+Icon is an SVG icon, shown with h.Icon. Its SVG field holds the text of an SVG document, so that icons can be package-level data:
+
+```go
+var Check = tela.Icon{SVG: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 6 9 17l-5-5"/></svg>`}
+```
+
+The document is parsed the first time an icon with that text is drawn and the result is cached by the text for the life of the process (in a cache bounded by size), so drawing it again, at any size or color, never parses it again. Icon is comparable. ParseSVG and MustSVG check the text when the icon is created.
+
+Icons are drawn as vectors at the device scale, with currentColor as the element's text color; see h.Icon.
+
+#### func MustSVG
+
+```go
+func MustSVG(data []byte) Icon
+```
+
+MustSVG is ParseSVG for documents known to be valid, such as embedded files: it panics on error.
+
+```go
+//go:embed logo.svg
+var logoSVG []byte
+var Logo = tela.MustSVG(logoSVG)
+```
+
+#### func ParseSVG
+
+```go
+func ParseSVG(data []byte) (Icon, error)
+```
+
+ParseSVG parses data as an SVG document and returns it as an Icon. The parsed document is cached, so the first draw does not parse it again. It returns the parse error of malformed XML, a root that is not svg, or a document beyond Tela's limits on size.
+
 ### type InputEvent
 
 ```go
@@ -2426,16 +2586,6 @@ func (e InputEvent) StopPropagation()
 ```
 
 StopPropagation stops the event from bubbling (see MouseEvent).
-
-### type Key
-
-```go
-type Key = KeyName
-```
-
-Key is the former name of [`KeyName`](#type-keyname). It collides with h.Key when both packages are dot-imported.
-
-Deprecated: use KeyName. Key will be removed in phase 8.
 
 ### type KeyCode
 
@@ -3122,11 +3272,17 @@ func C(fn func() Node, key ...Child) Node
 
 C returns a node that builds fn as a component with its own state: a component boundary (ARCHITECTURE section 7). Calling fn() directly instead runs it inside the caller's build, so its hooks would take the caller's slots: dev mode panics when a hook is called from a function that is neither the component being built (or a function literal inside it) nor a custom hook named UseXxx or useXxx, and says to wrap it.
 
+Call C where the component is defined, in a public function over a private one, so that its users write Header() and not tela.C(header):
+
 ```go
-Div(tela.C(Header), tela.C(Body))
+func Header() tela.Node { return tela.C(header) }
+
+func header() tela.Node { ... }
+
+Div(Header(), Body())
 ```
 
-The optional last argument is the component's key, h.Key(id), for a component in a list: tela.C(Row, Key(id)) is tela.WithKey(tela.C(Row), id). Anything else but Key panics.
+The optional last argument is the component's key, h.Key(id), for a component in a list: tela.C(row, Key(id)) is tela.WithKey(tela.C(row), id). Anything else but Key panics.
 
 A C component builds whenever its parent builds, since fn may capture values that changed; use [`CP`](#func-cp) for automatic skipping. Only the very same node (one kept in a variable or a [`UseMemo`](#func-usememo)) is not built again.
 
@@ -3144,14 +3300,16 @@ type CardProps struct {
     OnOpen tela.Callback[func(tela.MouseEvent)]
 }
 
-func Card(p CardProps) tela.Node { ... }
+func Card(p CardProps) tela.Node { return tela.CP(card, p) }
 
-tela.CP(Card, CardProps{Title: "Inbox", OnOpen: onOpen})
+func card(p CardProps) tela.Node { ... }
+
+Card(CardProps{Title: "Inbox", OnOpen: onOpen})
 ```
 
-Give CP a named function and pass everything it uses in its props: variables captured by a closure are not compared, so dev mode reports anonymous functions once per call site. Keep props comparable by passing [`Callback`](#type-callback) values instead of funcs, and IDs instead of slices or maps; a props value whose == panics counts as changed.
+Call CP where the component is defined, as above, so that its users never write it. Give CP a named function and pass everything it uses in its props: variables captured by a closure are not compared, so dev mode reports anonymous functions once per call site. Keep props comparable by passing [`Callback`](#type-callback) values instead of funcs, and IDs instead of slices or maps; a props value whose == panics counts as changed.
 
-The optional last argument is the component's key, h.Key(id), for the items of a list: tela.CP(Row, RowProps{...}, Key(row.ID)) is tela.WithKey(tela.CP(Row, RowProps{...}), row.ID). Anything else but Key panics; the key is not a prop of the component and is not compared with the props.
+The optional last argument is the component's key, h.Key(id), for the items of a list: tela.CP(row, RowProps{...}, Key(row.ID)) is tela.WithKey(tela.CP(row, RowProps{...}), row.ID). Anything else but Key panics; the key is not a prop of the component and is not compared with the props.
 
 **Example (key)**
 
@@ -3187,9 +3345,11 @@ func Memo[P any](fn func(P) Node, props P, equal func(a, b P) bool, key ...Child
 Memo is [`CP`](#func-cp) for props that are not comparable, or that compare in another way: the build is skipped when equal(old, new) reports them equal. equal must be pure.
 
 ```go
-tela.Memo(Chart, ChartProps{Points: pts}, func(a, b ChartProps) bool {
-    return slices.Equal(a.Points, b.Points)
-})
+func Chart(p ChartProps) tela.Node {
+    return tela.Memo(chart, p, func(a, b ChartProps) bool {
+        return slices.Equal(a.Points, b.Points)
+    })
+}
 ```
 
 Like [`CP`](#func-cp), it takes an optional last argument, the key h.Key(id).
@@ -3386,7 +3546,7 @@ type Preview struct {
 
 Preview is one screen of a package for `tela snapshot`, `tela inspect` and [`Previews`](#type-previews): the component to show, and optionally a wrapper that supplies what the screen reads from context.
 
-Root is a [`Component`](#type-component): a node such as tela.C(Settings), or a struct component value. The local state of a preview is seeded through the fields of a struct component, with no global:
+Root is a [`Component`](#type-component): a node such as Settings(), a function that returns tela.C(settings), or a struct component value. The local state of a preview is seeded through the fields of a struct component, with no global:
 
 ```go
 type Main struct{ InitialTab string }
@@ -3446,7 +3606,7 @@ Previews are the named screens of a package, for `tela snapshot` and `tela inspe
 
 ```go
 var Previews = tela.Previews{
-    "Login":    {Root: tela.C(LoginScreen)},
+    "Login":    {Root: LoginScreen()},
     "Settings": {Root: Settings{InitialTab: "account"}},
 }
 ```
@@ -3490,6 +3650,46 @@ Prop is a property of an element: classes, typed style, key, event handlers, an 
 type Prop struct {
     // contains filtered or unexported fields
 }
+```
+
+#### func MergeProps
+
+```go
+func MergeProps(props ...Child) Prop
+```
+
+MergeProps returns one [`Prop`](#type-prop) that applies props in order, for a place that takes a single one: kit's Props field of type [`Child`](#type-child), or a hook's result next to your own props. Event handlers accumulate (every handler of an event runs, in order); the other props are set by the last one that sets them, as when they are given one after the other to an element. Nil and the zero Prop are skipped.
+
+It takes only props, and style props such as tela.Width. A [`Node`](#type-node) or another [`Component`](#type-component) is not a prop and cannot be merged into one: dev mode panics, naming the argument, and otherwise it is ignored.
+
+```go
+kit.Button{Children: Text("Save"), Props: tela.MergeProps(
+    TestID("save"), OnMouseEnter(prefetch), AriaLabel("Save the draft"))}
+```
+
+**Example**
+
+Several props where one is taken: a kit component's Props field.
+
+```go
+t := &exampleT{}
+defer t.close()
+page := func() tela.Node {
+    return Div(
+        Button(Class("rounded border px-3"), Text("Save"),
+            tela.MergeProps(
+                TestID("save"),
+                AriaLabel("Save the draft"),
+                OnClick(func() { fmt.Println("clicked") }),
+                OnClick(func() { fmt.Println("and again") }),
+            )))
+}
+app := telatest.Mount(t, tela.C(page))
+app.Click(telatest.ByTestID("save"))
+app.ExpectRole("button", "Save the draft")
+// Output:
+// clicked
+// and again
 ```
 
 #### func (Prop) Build
@@ -3838,6 +4038,29 @@ w, h := wBox.Width, wBox.Height
 fmt.Println(w, h)
 // Output: 200 120
 ```
+
+### type StopHandler
+
+```go
+type StopHandler func()
+```
+
+StopHandler is the handler tela.StopPropagation returns. It is a named func() type, so every h.On… handler prop accepts it: the prop calls e.StopPropagation() on the event and then the function.
+
+#### func StopPropagation
+
+```go
+func StopPropagation(f func()) StopHandler
+```
+
+StopPropagation turns f into a handler that stops the event from bubbling to the ancestors' handlers and then calls f: the one-line form of a handler that begins with e.StopPropagation(). It works in every handler prop (OnClick, OnKeyDown, OnPointerDown, OnChange...), whatever the event type, and f does not take the event:
+
+```go
+Button(OnClick(tela.StopPropagation(ctrl.Remove)), Text("Delete")) // the row's OnClick does not run
+Div(OnKeyDown(tela.StopPropagation(close)))
+```
+
+A handler that needs the event, to stop propagation only for some events, calls e.StopPropagation() itself. The press hook of the aria package (aria.UsePress) stops propagation by default, as React Aria does. StopPropagation(nil) panics.
 
 ### type StyleProp
 
@@ -4362,7 +4585,7 @@ theme := tela.DefaultTheme()
 theme.Colors["primary"] = tela.SchemeColor{Light: tela.OKLCH(0.55, 0.2, 264), Dark: tela.OKLCH(0.7, 0.16, 264)}
 theme.Colors["brand"] = tela.SchemeColor{Light: tela.Hex("#7c3aed"), Dark: tela.Hex("#a78bfa")} // bg-brand
 theme.Radius = 10 // shadcn/ui's 0.625rem
-tela.Main(tela.App{Title: "Notes", Root: tela.C(Notes), Theme: &theme, RootClass: "bg-background text-foreground"})
+tela.Main(tela.App{Title: "Notes", Root: Notes(), Theme: &theme, RootClass: "bg-background text-foreground"})
 ```
 
 A token missing from Colors keeps its value in DefaultTheme, so the shadcn/ui tokens always resolve. A token name is lowercase letters, digits and dashes, and cannot be a palette color ("red-500", "white") or transparent, current or inherit; [`Run`](#func-run) panics otherwise. Tokens cannot be used inside arbitrary values (bg-\[linear-gradient(...)\]): use the utilities (from-primary, shadow-primary).
@@ -4510,7 +4733,9 @@ The options are those of [`UseTween`](#func-usetween): [`Duration`](#func-durati
 A toast that slides up and fades in, and out again before it unmounts:
 
 ```go
-func Toast() tela.Node {
+func Toast() tela.Node { return tela.C(toast) }
+
+func toast() tela.Node {
     shown := tela.UsePresenceTween(tela.Duration(250*time.Millisecond), tela.Ease(tela.EaseOut))
     return Div(Class("fixed bottom-8 rounded-xl bg-slate-900 px-5 py-3 text-white"),
         Style(tela.TranslateFn(func() (float32, float32) { return 0, 24 * (1 - shown.Get()) }),
@@ -4518,7 +4743,7 @@ func Toast() tela.Node {
         Text("Saved"))
 }
 
-Presence(If(saved, tela.C(Toast)))
+Presence(If(saved, Toast()))
 ```
 
 **Example**
@@ -4571,6 +4796,49 @@ func Page() tela.Node {
 
 Reading y.Get() in the component's body instead rebuilds the component on every scrolled frame; use h.OnScroll for logic that runs once per frame of scrolling.
 
+#### func UseSize
+
+```go
+func UseSize(ref ElementRef) *Value[Size]
+```
+
+UseSize returns a [`Value`](#type-value) that follows the size of the element ref is attached to with h.Ref: its border box as laid out, like a ResizeObserver (borderBoxSize). Scrolling and transforms never change it, so it does not move while a list scrolls or a card animates its scale; it is the zero Size while the element is not mounted or not displayed, and for inline elements of a paragraph. Use it to size one element after another, or to make a popover as wide as its trigger.
+
+The Value is updated in every frame that lays out, before painting: a deferred style closure of the paint phase that reads it (TranslateFn, OpacityFn, BgFn) follows in that frame; a component that reads it rebuilds, and a WidthFn or HeightFn lays out, in the next frame. Frames that only scroll or animate transforms do not check it. The same Value is returned on every build.
+
+```go
+func Tabs() tela.Node {
+    tab := tela.UseElementRef()
+    size := tela.UseSize(tab)
+    return Div(Class("relative flex"),
+        Button(Ref(tab), Class("px-4 py-2"), Text("Overview")),
+        Div(Class("absolute bottom-0 h-0.5 bg-indigo-500"),
+            Style(tela.WidthFn(func() float32 { return size.Get().Width }))))
+}
+```
+
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+var size *tela.Value[tela.Size]
+feed := func() tela.Node {
+    card := tela.UseElementRef()
+    size = tela.UseSize(card)
+    s := size.Get() // a build reads it: the label follows the next frame
+    return Div(TestID("feed"), Class("h-40 overflow-y-auto"),
+        Div(Ref(card), Class("h-24 w-64 scale-150"), Textf("%.0f x %.0f", s.Width, s.Height)),
+        Div(Class("h-96")),
+    )
+}
+app := telatest.Mount(t, tela.C(feed))
+app.ExpectText("256 x 96") // the layout size: the scale does not count
+app.Scroll(telatest.ByTestID("feed"), 0, 80)
+fmt.Println(size.Get()) // scrolling does not change it either
+// Output: {256 96}
+```
+
 #### func UseSpring
 
 ```go
@@ -4620,7 +4888,7 @@ for range 3 {
     app.Advance(100 * time.Millisecond)
     fmt.Printf("%.1f\n", x.Get())
 }
-app.ExpectText("Open") // expectations settle: the spring comes to rest
+app.Advance(time.Second) // Advance moves the clock: the spring comes to rest
 fmt.Println(x.Get())
 // Output:
 // -140.5

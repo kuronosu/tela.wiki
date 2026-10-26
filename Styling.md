@@ -140,6 +140,10 @@ down) and at least two stops from [`tela.Stop`](https://pkg.go.dev/github.com/ku
 [`tela.StopAt`](https://pkg.go.dev/github.com/kuronosu/tela#StopAt) (a percentage of the gradient line). Colors interpolate in Oklab,
 like Tailwind v4.
 
+The same goes for `bg-linear-*`, `bg-radial-*` and `bg-conic-*` with a number or a direction. A gradient you write as CSS text
+(`bg-[linear-gradient(...)]`, `bg-linear-[to_right,#f00,#00f]`) interpolates in sRGB, as CSS does, unless it says
+`in oklab` (`bg-[linear-gradient(to_right_in_oklab,#f00,#00f)]`). Other color spaces (`in oklch`, `in hsl`) are not supported.
+
 ## Effects and background images
 
 **Background images.** `bg-[url(img/hero.jpg)]` loads a file from the file
@@ -173,6 +177,39 @@ in CSS, and `bg-[linear-gradient(to_bottom,transparent,rgb(0_0_0/0.6)),url(img/h
 stacks several layers, the first on top. `bg-blend-*` blends the layers with
 each other and with the background color.
 
+SVG files work as background images too (drawn as vectors).
+
+**Masks.** Tailwind v4's mask utilities work on any element and its
+descendants (a mask makes a stacking context). An image mask shows the
+element where the image is opaque, which tints a monochrome PNG or SVG with
+any background:
+
+```go
+Div(Class("size-5 bg-[#D97757] mask-[url(icons/claude.png)] mask-contain mask-no-repeat"))
+```
+
+`mask-[url(...)]` loads from `tela.Assets` like `bg-[url(...)]`;
+`mask-contain`, `mask-cover`, `mask-size-[...]`, the positions (`mask-center`,
+`mask-top-left`...), the repeat modes, `mask-origin-*`, `mask-clip-*`,
+`mask-luminance` and `mask-add`/`subtract`/`intersect`/`exclude` work as in
+CSS. The gradient masks fade edges and shapes: `mask-t-from-50%`,
+`mask-b-to-80%`, `mask-x-from-70%` (and `r`, `l`, `y`), `mask-linear-45
+mask-linear-from-30%`, `mask-radial-from-40% mask-radial-to-70%` with
+`mask-circle`, `mask-radial-closest-side` and `mask-radial-at-top-left`, and
+`mask-conic-from-75%`; stops take percentages, spacing numbers, lengths and
+colors, and several families intersect, as in Tailwind. Where two mask
+classes set the same value (`mask-b-from-50% mask-b-from-20%`, two angles,
+`mask-circle mask-ellipse`), the last one in the class string wins, as with
+every other class, variants included; in Tailwind the order of its
+stylesheet decides instead. The edge classes and `mask-linear-*` set the same
+linear mask, so the one written last is used: `mask-linear-from-20%
+mask-b-from-50%` fades the bottom edge.
+
+**SVG paints.** `fill-*` and `stroke-*` (colors, tokens, `/NN`,
+`fill-current`, `fill-none`) and `stroke-2`, `stroke-[1.5]` (stroke width in
+SVG units) restyle icons and SVG images; they are inherited, so a class on a
+button reaches the icons inside it.
+
 **Gradient text.** `bg-clip-text text-transparent` paints the background
 through the glyphs of the element's text, with gradients or images, over
 several lines and in inline spans:
@@ -205,11 +242,12 @@ Variants combine (`dark:md:hover:bg-slate-700`); every part must hold.
 
 | Kind | Variants |
 |---|---|
-| State | `hover:` `active:` `focus:` `focus-visible:` `focus-within:` `disabled:` `enabled:` `checked:` |
+| State | `hover:` `active:` `focus:` `focus-visible:` `focus-within:` `disabled:` `enabled:` `checked:` (an element whose `AriaChecked` is true, such as a checkbox or switch made with the [`aria`](Aria) hooks; also `group-checked:` and `peer-checked:`) |
+| ARIA | `aria-busy:` `aria-checked:` `aria-disabled:` `aria-expanded:` `aria-hidden:` `aria-invalid:` `aria-pressed:` `aria-readonly:` `aria-required:` `aria-selected:`: they match when the element's `AriaBusy(true)`, `AriaChecked(true)`... prop is set (Tailwind's `[aria-x="true"]`), not an implicit state; `aria-[checked=true]:` is `aria-checked:`; `aria-[sort=ascending]:` and `aria-[sort=descending]:` match `AriaSort`; other arbitrary selectors such as `aria-[sort=other]:` are not supported |
 | Structure | `first:` `last:` `only:` `odd:` `even:` |
 | Text fields | `read-only:` `placeholder-shown:` `invalid:` `placeholder:` (style the placeholder text) `selection:` (style the selected text) |
 | Ancestors and siblings | `group-hover:` and the other state variants after `group-`, on a descendant of an element with the class `group`; `peer-*` for the following siblings of an element with the class `peer` (named groups and peers are not supported) |
-| Environment | `dark:` `motion-reduce:` `motion-safe:` and the breakpoints `sm:` `md:` `lg:` `xl:` `2xl:` (by window width) |
+| Environment | `dark:` `motion-reduce:` `motion-safe:` and the breakpoints `sm:` `md:` `lg:` `xl:` `2xl:` (window width at least), `max-sm:` … `max-2xl:` (window width below the breakpoint), `min-[600px]:` and `max-[40rem]:` (px, rem or em); they stack: `md:max-xl:flex-row` applies from 768 to 1279 px |
 | Direction | `rtl:` `ltr:`: the element's direction, set with [`Dir`](https://pkg.go.dev/github.com/kuronosu/tela/h#Dir) on it or an ancestor (see [Right to left](#right-to-left)) |
 
 ```go
@@ -285,12 +323,11 @@ package main
 import (
 	"testing"
 
-	"github.com/kuronosu/tela"
 	"github.com/kuronosu/tela/telatest"
 )
 
 func TestPanelDark(t *testing.T) {
-	app := telatest.Mount(t, tela.C(Panel), telatest.Size(200, 100), telatest.Dark())
+	app := telatest.Mount(t, Panel(), telatest.Size(200, 100), telatest.Dark())
 
 	img := app.Screenshot()
 
@@ -325,7 +362,7 @@ root box that fills the window: `RootClass: "bg-white dark:bg-zinc-950"`.
 
 ## Responsive layout
 
-The breakpoint variants look at the window width, so one tree adapts:
+The breakpoint variants (`md:`, `max-md:`, `min-[600px]:`...) look at the window width, so one tree adapts:
 
 ```go
 func Gallery() tela.Node {
@@ -365,7 +402,10 @@ Button(Class("flex items-center gap-2"),
 ```
 
 With [`i18n`](Internationalization), the direction comes from the locale:
-`Dir(i18n.Dir(i18n.UseLocale()).String())`.
+`Dir(i18n.Dir(i18n.UseLocale()).String())`. A component reads the direction at
+its position with [`tela.UseDirection`](Hooks#environment-usecolorscheme-usereducedmotion-and-usedirection)
+(`"ltr"` or `"rtl"`), for what classes cannot mirror, such as arrow keys; the
+kit's components already do.
 
 ## See also
 
