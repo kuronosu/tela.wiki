@@ -44,14 +44,16 @@ CGO_ENABLED=0 go run ./cmd/tela snapshot -o counter.png ./examples/counter
 | `tela new` | Creates an app in a new directory (see [tela new](#tela-new)) |
 | `tela snapshot` | Renders a screen to a PNG |
 | `tela inspect` | Prints a screen's aria snapshot (YAML) or layout tree (JSON) |
+| `tela lint` | Checks the Go source for the mistakes that dev mode reports at run time: unknown classes, roles and aria tokens, duplicate or missing keys, misused hooks (see [tela lint](#tela-lint)) |
 | `tela dev` | Runs an app and reloads it on every save, keeping the window and the state |
+| `tela mcp` | Serves a package's screen to agents over the Model Context Protocol: snapshot, screenshot, click, fill... on an instance that stays up and rebuilds on edits (see [tela mcp](#tela-mcp)) |
 | `tela icons gen` | Generates a Go package of `tela.Icon` variables from a directory of SVG files (see [Icons](Icons)) |
 | `tela version` | Prints the version of the tela module the binary was built from, its VCS revision when known, and the Go version and platform |
 | `tela help [command]` | Shows the help |
 
 Exit codes: 0 on success, 1 on failure (the message says what and how to fix
-it), 2 on a usage error. `tela lint`, `tela add` and `tela mcp`
-are planned, not available yet.
+it), 2 on a usage error. `tela lint` exits 1 when it reports something, and 2 when
+a package cannot be loaded. `tela add` is planned, not available yet.
 
 ## What a package must define
 
@@ -65,7 +67,8 @@ import (
 	. "github.com/kuronosu/tela/h"
 )
 
-// Preview is a single screen.
+// Preview is a single screen. A func() tela.Node Preview is mounted as
+// tela.C(Preview), so it may use hooks itself.
 func Preview() tela.Node { return Login() }
 
 // or Previews, several named screens.
@@ -344,6 +347,157 @@ Add-MpPreference -ExclusionPath "$env:TEMP\tela-dev", "$(go env GOCACHE)"
 `tela dev` never changes these settings itself; whether to exclude them is
 your call.
 
+## tela lint
+
+```text
+tela lint [-json] [-tests] [packages]
+```
+
+Dev mode finds a typo in a class only on a screen that renders it. `tela lint`
+finds it in the source, so it fails in CI with dev mode off (ADR-173). It
+checks the packages (default `./...`, written as for `go build`; it needs the
+`go` command in `PATH`) and calls the runtime's own checks, so the messages and
+the "did you mean" are the ones of dev mode.
+
+```text
+$ tela lint ./...
+ui/home.go:42:31: class: unknown class "rounded-xxl"; did you mean "rounded-2xl"?
+ui/home.go:57:12: role: Role("buton"): unknown ARIA role "buton"; did you mean "button"?
+ui/list.go:23:3: hooks: hook tela.UseState is called conditionally (inside an if); ...
+```
+
+Only **constant** strings are checked: a literal, a `const`, a concatenation of
+constants (also through dot imports, renamed imports and `const` names).
+Anything computed (`"p-" + strconv.Itoa(n)`) is skipped, never guessed.
+
+| Rule | Checks |
+|---|---|
+| `class` | The classes of `h.Class` and `h.Exit`; the `Class` and `...Class` fields of the `kit` components, the string fields of the `kit` recipes (`kit.Style` and the `...Style` structs, also when assigned: `s.Button.Root = "..."`), `tela.App.RootClass`, `telatest.RootClass`; the values of `ClassAliases`. Unknown, unsupported and invalid classes are reported at the class inside the string. The class aliases (`tela.App.ClassAliases`, `telatest.ClassAliases`) and the theme colors (map literals of `tela.SchemeColor`, such as `Theme.Colors` and `theme.Colors["brand"] = ...`) declared in the linted packages are known: lint `./...` when you use them, and write the color names as constants (a name built at run time cannot be known) |
+| `role` | `h.Role` with a role that is not a WAI-ARIA 1.2 role |
+| `aria` | `h.AriaCurrent`, `h.AriaSort`, `h.AriaHasPopup`, `h.AriaOrientation` and `h.AriaAutoComplete` with a value outside their tokens |
+| `prop` | `h.Dir`, `h.Type` (against the types of the `h.Input` or `h.Button` it is given to) and the `Type` of `kit.Button` and `kit.Input`, and `tela.Ease`, with a value they do not take |
+| `key` | Two siblings with the same constant `h.Key` (or `tela.WithKey`, or the key of `tela.C`, `tela.CP`, `tela.Memo`), and an `h.Map` or `h.MapIndex` whose function returns elements without a `Key`. Dev mode only warns about these, so their severity is `warning` |
+| `hooks` | A hook (`Use...` of `tela`, `aria`, `kit`, `i18n`, or a custom hook of your code) called conditionally, in a loop, after an early return, from a function that is neither a component nor a custom hook, or in a function literal that is not a component; and a component (a function or `Build` method that uses hooks) called directly instead of through `tela.C`, `tela.CP` or an element. A function with the shape `func() tela.Node` or `func(P) tela.Node` is given the benefit of the doubt. A function is a custom hook when it is named `UseXxx` or `useXxx` and calls a hook |
+
+Each finding is `file:line:col: rule: message`, sorted by position, with paths
+relative to the current directory. The exit status is 0 when nothing is
+reported, 1 when something is, and 2 on a usage error or when a package cannot
+be loaded (a package that does not type-check is reported on standard error and
+skipped).
+
+```text
+//tela:ignore class -- tests the dev-mode error
+Div(Class("rounded-xxl"))
+```
+
+A `//tela:ignore rule` comment on the line of a finding, or alone on the line
+above it, silences it. Several rules are separated by commas, with or without
+spaces (`class,role` or `class, role`); text after the list is a reason (by
+convention after `--`), and a `//tela:ignore` without rules (bare, or with
+only a reason: `//tela:ignore -- generated`) covers every rule.
+
+| Flag | Does |
+|---|---|
+| `-json` | Prints the findings as a JSON array of `{file, line, col, rule, severity, message, suggestion}` (`suggestion` only when the message proposes a replacement; `severity` is `error` or `warning`; `[]` when there is nothing) |
+| `-tests` | Lints the `_test.go` files too (by default they are skipped: tests often use a wrong class on purpose) |
+
+Limits: only the files that the current platform and build tags select are read;
+aliases and theme colors come from the linted packages, so lint `./...` when you
+use them; a theme color whose name is built at run time is unknown, so a class
+that uses it is reported (write the names as constants, or silence it with
+`//tela:ignore class`); the `Type` of the `aria` options and the `Variant` and
+`Size` of the `kit` components are not checked.
+
+Run it in CI after `go vet`:
+
+```bash
+CGO_ENABLED=0 go run github.com/kuronosu/tela/cmd/tela@latest lint ./...
+```
+
+## tela mcp
+
+```text
+tela mcp [--size WxH] [--scale N] [--dark] [--preview NAME] [-v] [pkg]
+```
+
+A [Model Context Protocol](https://modelcontextprotocol.io) server over
+standard input and output (ADR-174): an agent drives the package's screen, the
+one `tela snapshot` renders, through tools, the way Playwright MCP drives a
+browser. The screen is mounted headlessly with `telatest` in a process that
+stays up between calls, so a call answers in milliseconds. `<pkg>` defaults to
+`.` and may not exist yet when the server starts: the agent can write it and
+call `snapshot`.
+
+Add it to your client with the command line that starts it. For Claude Code:
+
+```bash
+claude mcp add tela -- tela mcp ./myapp
+```
+
+or in a client's JSON configuration (`.mcp.json`, Claude Desktop, Cursor...):
+
+```json
+{
+  "mcpServers": {
+    "tela": { "command": "tela", "args": ["mcp", "./myapp"] }
+  }
+}
+```
+
+Before each call the server checks the package's sources (the files `tela dev`
+watches, plus the package's own `_test.go` files). When they changed, it
+rebuilds and mounts the screen afresh, so the state is reset, and the result
+says so. A compile error is the result of that call, with the findings of
+`tela lint`; the last good build keeps answering the other tools until the
+source compiles again. A rebuild also reports the lint findings of the new
+source, and every result carries the dev errors and warnings the screen logged
+(an unknown class at run time with its "did you mean", a list without keys).
+
+| Tool | Does |
+|---|---|
+| `snapshot` | The aria snapshot (the YAML of `tela inspect`), each element that can be acted on marked `[ref=eN]` |
+| `screenshot` | A PNG of the window, or of one element (`ref`) with an 8 px margin |
+| `click` | Clicks an element, or a point (`x`, `y`); `button: "right"`, `double: true` |
+| `hover` | Moves the pointer over an element |
+| `fill` | Replaces the text of a field; `submit: true` presses Enter after |
+| `press` | Presses a key or combo in Playwright's syntax (`Enter`, `Shift+Tab`, `Control+a`), on the focused element or on one it focuses first |
+| `scroll` | Scrolls the wheel over an element by `dx`, `dy` |
+| `drag` | Drags `from` an element or point `to` another, or by `dx`, `dy` |
+| `resize` | Changes the window's `width` and `height` or `scale`, keeping the state |
+| `open` | Mounts another `preview`, `dark` mode, size or scale afresh; without arguments, lists the previews |
+| `wait` | Advances the app's clock by `ms` (timers, animations), or waits for a `text` to appear or `textGone` to go |
+| `inspect` | The layout tree of `tela inspect --layout`, whole or of one element |
+| `lint` | `tela lint -json` on the package |
+
+An element is named by the `ref` of the latest snapshot, or by `role` and
+`name`, `text` or `testId` (`telatest`'s locators; `nth` picks one of several).
+Every tool that acts answers with the new snapshot. A ref stays with its element
+across actions and rebuilds while the element keeps its role and name (and,
+until the next remount, its position when only the name changed, as a
+counter's label does), so `screenshot {"ref": "e5"}` right after an edit shows
+the same element rebuilt; a ref whose element is gone is an error that asks
+for a new snapshot. A failed action (an element
+not found, a disabled button, a panic in a handler) is an error result of that
+call: the instance keeps running, and after a panic it mounts the screen afresh.
+
+```text
+→ snapshot {}
+Built and mounted in 1.1s.
+- heading "Settings" [level=1] [ref=e1]
+- switch "Weekly digest" [ref=e12]
+- button "Save changes" [disabled] [ref=e32]
+→ click {"ref": "e12"}
+Clicked switch "Weekly digest" [ref=e12].
+- switch "Weekly digest" [checked] [ref=e12]
+- button "Save changes" [ref=e32]
+```
+
+With `-v` the server logs the protocol, the builds and the instance's output on
+standard error; standard output carries only protocol messages. The instance is
+a test binary built with `go test -c` from a generated `_test.go` file in an
+overlay (nothing is written into the package), so the server works in any
+module that requires Tela.
+
 ## tela icons gen
 
 ```text
@@ -396,7 +550,8 @@ fading ones. The CLI does not draw overlays.
 ## For agents
 
 The loop is *write, `tela snapshot`, look at the PNG, `tela inspect` when
-something is off, fix*. Unknown classes arrive with suggestions, `inspect
+something is off, fix*, or the same loop through the tools of
+[`tela mcp`](#tela-mcp), on a screen that stays up between edits. Unknown classes arrive with suggestions, `inspect
 --layout` shows why a box is where it is, and `inspect` shows what a screen
 reader would announce. The same data is available from Go with
 [`telatest.Render`](https://pkg.go.dev/github.com/kuronosu/tela/telatest#Render), [`telatest.AriaSnapshot`](https://pkg.go.dev/github.com/kuronosu/tela/telatest#AriaSnapshot) and [`telatest.LayoutJSON`](https://pkg.go.dev/github.com/kuronosu/tela/telatest#LayoutJSON); see
