@@ -1417,7 +1417,7 @@ Div(OnContextMenu(func(e tela.MouseEvent) { openMenu(e.X, e.Y) }))
 func OnDoubleClick[F ~func() | ~func(tela.MouseEvent)](handler F) tela.Prop
 ```
 
-OnDoubleClick calls handler on the second click of a double click: two clicks within 500 ms and 5 px (300 ms and 100 px for touch). The first click is not delayed: OnClick runs for both, with e.ClickCount 1 and 2.
+OnDoubleClick calls handler on the second click of a double click: two clicks within the OS's double-click time (the Windows setting; 500 ms where the OS does not report one) and 5 px, as for double clicks on a title bar Tela draws; 300 ms and 100 px for touch. The first click is not delayed: OnClick runs for both, with e.ClickCount 1 and 2.
 
 ```go
 Div(OnDoubleClick(func() { setEditing.Set(true) }), Text(title))
@@ -2127,7 +2127,7 @@ It lays out like Text, inside paragraphs next to other text and inline elements.
 func Textarea(children ...tela.Child) tela.Node
 ```
 
-Textarea returns a multi-line text field: like Input, but Enter inserts a line break, its text wraps, and it scrolls vertically (overflow auto) when the text is taller than it. It is Rows lines tall (2 by default) and about 20 characters wide unless classes size it; field-sizing-content makes it grow with its text (between min-h-\* and max-h-\*). It takes no children: give its text with Value, DefaultValue or BindValue.
+Textarea returns a multi-line text field: like Input, but Enter inserts a line break, its text wraps, and it scrolls vertically (overflow auto) when the text is taller than it. With text-nowrap (or whitespace-pre) its lines do not wrap, and it also scrolls horizontally when a line is wider than it. It is Rows lines tall (2 by default) and about 20 characters wide unless classes size it; field-sizing-content makes it grow with its text (between min-h-\* and max-h-\*). It takes no children: give its text with Value, DefaultValue or BindValue.
 
 ```go
 Textarea(Rows(4), Placeholder("Write a message"), Bind(msg, setMsg),
