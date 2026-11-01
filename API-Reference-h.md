@@ -11,7 +11,7 @@ This page is generated from the doc comments of the package; the same text is on
 ## Index
 
 - [Overview](#overview)
-- [Functions](#functions): [`A`](#func-a) · [`Alt`](#func-alt) · [`AnimateLayout`](#func-animatelayout) · [`AriaActiveDescendant`](#func-ariaactivedescendant) · [`AriaAutoComplete`](#func-ariaautocomplete) · [`AriaBusy`](#func-ariabusy) · [`AriaChecked`](#func-ariachecked) · [`AriaControls`](#func-ariacontrols) · [`AriaCurrent`](#func-ariacurrent) · [`AriaDescribedBy`](#func-ariadescribedby) · [`AriaDescription`](#func-ariadescription) · [`AriaDisabled`](#func-ariadisabled) · [`AriaExpanded`](#func-ariaexpanded) · [`AriaHasPopup`](#func-ariahaspopup) · [`AriaHidden`](#func-ariahidden) · [`AriaInvalid`](#func-ariainvalid) · [`AriaLabel`](#func-arialabel) · [`AriaLabelledBy`](#func-arialabelledby) · [`AriaLevel`](#func-arialevel) · [`AriaModal`](#func-ariamodal) · [`AriaMultiSelectable`](#func-ariamultiselectable) · [`AriaOrientation`](#func-ariaorientation) · [`AriaPressed`](#func-ariapressed) · [`AriaReadOnly`](#func-ariareadonly) · [`AriaRequired`](#func-ariarequired) · [`AriaSelected`](#func-ariaselected) · [`AriaSort`](#func-ariasort) · [`AriaValueMax`](#func-ariavaluemax) · [`AriaValueMin`](#func-ariavaluemin) · [`AriaValueNow`](#func-ariavaluenow) · [`AriaValueText`](#func-ariavaluetext) · [`AutoComplete`](#func-autocomplete) · [`AutoFocus`](#func-autofocus) · [`Bind`](#func-bind) · [`BindValue`](#func-bindvalue) · [`Button`](#func-button) · [`Class`](#func-class) · [`Code`](#func-code) · [`DefaultValue`](#func-defaultvalue) · [`Dir`](#func-dir) · [`Disabled`](#func-disabled) · [`Div`](#func-div) · [`Em`](#func-em) · [`Exit`](#func-exit) · [`For`](#func-for) · [`Form`](#func-form) · [`Fragment`](#func-fragment) · [`H1`](#func-h1) · [`H2`](#func-h2) · [`H3`](#func-h3) · [`H4`](#func-h4) · [`H5`](#func-h5) · [`H6`](#func-h6) · [`Href`](#func-href) · [`ID`](#func-id) · [`Icon`](#func-icon) · [`If`](#func-if) · [`IfElse`](#func-ifelse) · [`Img`](#func-img) · [`Inert`](#func-inert) · [`Input`](#func-input) · [`ItemHeight`](#func-itemheight) · [`ItemKey`](#func-itemkey) · [`Key`](#func-key) · [`Label`](#func-label) · [`LayoutID`](#func-layoutid) · [`Map`](#func-map) · [`MapIndex`](#func-mapindex) · [`MapKeyed`](#func-mapkeyed) · [`MaxLength`](#func-maxlength) · [`Name`](#func-name) · [`Nodes`](#func-nodes) · [`OnBeforeInput`](#func-onbeforeinput) · [`OnBlur`](#func-onblur) · [`OnChange`](#func-onchange) · [`OnClick`](#func-onclick) · [`OnCompositionEnd`](#func-oncompositionend) · [`OnCompositionStart`](#func-oncompositionstart) · [`OnCompositionUpdate`](#func-oncompositionupdate) · [`OnContextMenu`](#func-oncontextmenu) · [`OnDoubleClick`](#func-ondoubleclick) · [`OnDrag`](#func-ondrag) · [`OnDragEnd`](#func-ondragend) · [`OnDragStart`](#func-ondragstart) · [`OnFocus`](#func-onfocus) · [`OnKeyDown`](#func-onkeydown) · [`OnKeyUp`](#func-onkeyup) · [`OnLongPress`](#func-onlongpress) · [`OnMouseDown`](#func-onmousedown) · [`OnMouseEnter`](#func-onmouseenter) · [`OnMouseLeave`](#func-onmouseleave) · [`OnMouseMove`](#func-onmousemove) · [`OnMouseUp`](#func-onmouseup) · [`OnPointerCancel`](#func-onpointercancel) · [`OnPointerDown`](#func-onpointerdown) · [`OnPointerEnter`](#func-onpointerenter) · [`OnPointerLeave`](#func-onpointerleave) · [`OnPointerMove`](#func-onpointermove) · [`OnPointerUp`](#func-onpointerup) · [`OnScroll`](#func-onscroll) · [`OnSelect`](#func-onselect) · [`OnSubmit`](#func-onsubmit) · [`OnWheel`](#func-onwheel) · [`Overscan`](#func-overscan) · [`P`](#func-p) · [`Placeholder`](#func-placeholder) · [`Portal`](#func-portal) · [`Presence`](#func-presence) · [`Range`](#func-range) · [`ReadOnly`](#func-readonly) · [`Ref`](#func-ref) · [`Role`](#func-role) · [`Rows`](#func-rows) · [`Scale`](#func-scale) · [`Scheme`](#func-scheme) · [`Span`](#func-span) · [`SpellCheck`](#func-spellcheck) · [`Src`](#func-src) · [`SrcBytes`](#func-srcbytes) · [`SrcFS`](#func-srcfs) · [`SrcPath`](#func-srcpath) · [`Strong`](#func-strong) · [`Style`](#func-style) · [`TabIndex`](#func-tabindex) · [`TestID`](#func-testid) · [`Text`](#func-text) · [`TextFn`](#func-textfn) · [`Textarea`](#func-textarea) · [`Textf`](#func-textf) · [`Tint`](#func-tint) · [`Type`](#func-type) · [`Value`](#func-value) · [`VirtualList`](#func-virtuallist) · [`WindowControl`](#func-windowcontrol) · [`WindowDrag`](#func-windowdrag) · [`WindowNoDrag`](#func-windownodrag)
+- [Functions](#functions): [`A`](#func-a) · [`Alt`](#func-alt) · [`AnimateLayout`](#func-animatelayout) · [`AriaActiveDescendant`](#func-ariaactivedescendant) · [`AriaAutoComplete`](#func-ariaautocomplete) · [`AriaBusy`](#func-ariabusy) · [`AriaChecked`](#func-ariachecked) · [`AriaControls`](#func-ariacontrols) · [`AriaCurrent`](#func-ariacurrent) · [`AriaDescribedBy`](#func-ariadescribedby) · [`AriaDescription`](#func-ariadescription) · [`AriaDisabled`](#func-ariadisabled) · [`AriaExpanded`](#func-ariaexpanded) · [`AriaHasPopup`](#func-ariahaspopup) · [`AriaHidden`](#func-ariahidden) · [`AriaInvalid`](#func-ariainvalid) · [`AriaLabel`](#func-arialabel) · [`AriaLabelledBy`](#func-arialabelledby) · [`AriaLevel`](#func-arialevel) · [`AriaModal`](#func-ariamodal) · [`AriaMultiSelectable`](#func-ariamultiselectable) · [`AriaOrientation`](#func-ariaorientation) · [`AriaPressed`](#func-ariapressed) · [`AriaReadOnly`](#func-ariareadonly) · [`AriaRequired`](#func-ariarequired) · [`AriaRowCount`](#func-ariarowcount) · [`AriaRowIndex`](#func-ariarowindex) · [`AriaSelected`](#func-ariaselected) · [`AriaSort`](#func-ariasort) · [`AriaValueMax`](#func-ariavaluemax) · [`AriaValueMin`](#func-ariavaluemin) · [`AriaValueNow`](#func-ariavaluenow) · [`AriaValueText`](#func-ariavaluetext) · [`AutoComplete`](#func-autocomplete) · [`AutoFocus`](#func-autofocus) · [`Bind`](#func-bind) · [`BindValue`](#func-bindvalue) · [`Button`](#func-button) · [`Class`](#func-class) · [`Code`](#func-code) · [`DefaultValue`](#func-defaultvalue) · [`Dir`](#func-dir) · [`Disabled`](#func-disabled) · [`Div`](#func-div) · [`Em`](#func-em) · [`Exit`](#func-exit) · [`For`](#func-for) · [`Form`](#func-form) · [`Fragment`](#func-fragment) · [`H1`](#func-h1) · [`H2`](#func-h2) · [`H3`](#func-h3) · [`H4`](#func-h4) · [`H5`](#func-h5) · [`H6`](#func-h6) · [`Href`](#func-href) · [`ID`](#func-id) · [`Icon`](#func-icon) · [`If`](#func-if) · [`IfElse`](#func-ifelse) · [`Img`](#func-img) · [`Inert`](#func-inert) · [`Input`](#func-input) · [`ItemHeight`](#func-itemheight) · [`ItemKey`](#func-itemkey) · [`Key`](#func-key) · [`Label`](#func-label) · [`LayoutID`](#func-layoutid) · [`Map`](#func-map) · [`MapIndex`](#func-mapindex) · [`MapKeyed`](#func-mapkeyed) · [`MaxLength`](#func-maxlength) · [`Name`](#func-name) · [`Nodes`](#func-nodes) · [`OnBeforeInput`](#func-onbeforeinput) · [`OnBlur`](#func-onblur) · [`OnChange`](#func-onchange) · [`OnClick`](#func-onclick) · [`OnCompositionEnd`](#func-oncompositionend) · [`OnCompositionStart`](#func-oncompositionstart) · [`OnCompositionUpdate`](#func-oncompositionupdate) · [`OnContextMenu`](#func-oncontextmenu) · [`OnDoubleClick`](#func-ondoubleclick) · [`OnDrag`](#func-ondrag) · [`OnDragEnd`](#func-ondragend) · [`OnDragStart`](#func-ondragstart) · [`OnFocus`](#func-onfocus) · [`OnKeyDown`](#func-onkeydown) · [`OnKeyUp`](#func-onkeyup) · [`OnLongPress`](#func-onlongpress) · [`OnMouseDown`](#func-onmousedown) · [`OnMouseEnter`](#func-onmouseenter) · [`OnMouseLeave`](#func-onmouseleave) · [`OnMouseMove`](#func-onmousemove) · [`OnMouseUp`](#func-onmouseup) · [`OnPointerCancel`](#func-onpointercancel) · [`OnPointerDown`](#func-onpointerdown) · [`OnPointerEnter`](#func-onpointerenter) · [`OnPointerLeave`](#func-onpointerleave) · [`OnPointerMove`](#func-onpointermove) · [`OnPointerUp`](#func-onpointerup) · [`OnScroll`](#func-onscroll) · [`OnSelect`](#func-onselect) · [`OnSubmit`](#func-onsubmit) · [`OnWheel`](#func-onwheel) · [`Overscan`](#func-overscan) · [`P`](#func-p) · [`Placeholder`](#func-placeholder) · [`Portal`](#func-portal) · [`Presence`](#func-presence) · [`Range`](#func-range) · [`ReadOnly`](#func-readonly) · [`Ref`](#func-ref) · [`Role`](#func-role) · [`Rows`](#func-rows) · [`Scale`](#func-scale) · [`Scheme`](#func-scheme) · [`Span`](#func-span) · [`SpellCheck`](#func-spellcheck) · [`Src`](#func-src) · [`SrcBytes`](#func-srcbytes) · [`SrcFS`](#func-srcfs) · [`SrcPath`](#func-srcpath) · [`Strong`](#func-strong) · [`Style`](#func-style) · [`TabIndex`](#func-tabindex) · [`TestID`](#func-testid) · [`Text`](#func-text) · [`TextFn`](#func-textfn) · [`Textarea`](#func-textarea) · [`Textf`](#func-textf) · [`Tint`](#func-tint) · [`Type`](#func-type) · [`Value`](#func-value) · [`VirtualList`](#func-virtuallist) · [`WindowControl`](#func-windowcontrol) · [`WindowDrag`](#func-windowdrag) · [`WindowNoDrag`](#func-windownodrag)
 
 ## Overview
 
@@ -394,6 +394,30 @@ AriaRequired marks a field the user must fill in (aria-required): a text field, 
 Input(ID("email"), AriaRequired(true), Class("border aria-required:border-indigo-400"))
 ```
 
+### func AriaRowCount
+
+```go
+func AriaRowCount(n int) tela.Prop
+```
+
+AriaRowCount sets the total number of rows of a Role("table"), "grid" or "treegrid" that has only some of them in the tree, such as a virtualized one: the rows that exist, header and footer included, or -1 when the total is unknown. Pair it with AriaRowIndex on the rows that are built.
+
+```go
+Div(Role("table"), AriaRowCount(10_001), header, VirtualList(...))
+```
+
+### func AriaRowIndex
+
+```go
+func AriaRowIndex(i int) tela.Prop
+```
+
+AriaRowIndex sets the position, from 1, of a Role("row") among the rows of its table, for a table that has only some of its rows in the tree.
+
+```go
+Div(Role("row"), AriaRowIndex(i+2), cells) // the header is row 1
+```
+
 ### func AriaSelected
 
 ```go
@@ -762,7 +786,7 @@ func Card(title string, children ...tela.Child) tela.Node {
 Panel{Title: "Inbox", Children: Fragment(Text("a"), Span(Text("b")))}
 ```
 
-Fragment(c) is also a node of one component, for a function that must return a tela.Node: return Fragment(Panel{...}).
+A struct component is a tela.Node itself, so a function that returns one needs no Fragment: return Panel{...}.
 
 ### func H1
 
@@ -883,7 +907,11 @@ Div(
 )
 ```
 
-The result is a [`tela.Child`](API-Reference-tela#type-child), so it goes wherever one does: the children of an element, Fragment, Presence, Portal and a Provider, and a field of type tela.Child or tela.Component. It is not a [`tela.Node`](API-Reference-tela#type-node): a function component that returns it wraps it, return Fragment(If(...)).
+The result is a [`tela.Child`](API-Reference-tela#type-child), so it goes wherever one does: the children of an element, Fragment, Presence, Portal and a Provider, a field of type tela.Child or tela.Node, and the result of a function or a Build that returns a tela.Node (a Child is assignable to a Node):
+
+```go
+func Busy(on bool) tela.Node { return If(on, Spinner{}) }
+```
 
 Every argument of a call is evaluated: If(user != nil, Text(user.Name)) dereferences a nil user. Use an ordinary if for that case.
 
@@ -929,7 +957,7 @@ for _, loading := range []bool{true, false} {
 func IfElse(cond bool, a, b tela.Child) tela.Child
 ```
 
-IfElse returns a when cond holds and b otherwise: two nodes, two struct components or two props. A branch that is itself empty (the nil child, the zero Node, the result of an [`If`](#func-if) that is off) renders nothing.
+IfElse returns a when cond holds and b otherwise: two nodes, two struct components or two props. A branch that is itself empty (nil, the result of an [`If`](#func-if) that is off) renders nothing.
 
 ```go
 Div(IfElse(open, Class("h-64"), Class("h-0")),
@@ -1071,7 +1099,7 @@ list := func() tela.Node {
     todos, s := tela.UseState([]todoItem{{1, "Write"}, {2, "Test"}})
     set = s
     return VirtualList(len(todos), func(int) float32 { return 30 },
-        func(i int) tela.Node { return Fragment(todos[i]) },
+        func(i int) tela.Node { return todos[i] },
         // The state of an item follows its ID, not its position.
         ItemKey(func(i int) int { return todos[i].ID }), Class("h-24"))
 }
@@ -1150,7 +1178,7 @@ fmt.Println(x0 < x1)
 func Map[T any](items []T, f func(T) tela.Node) tela.Node
 ```
 
-Map returns the nodes of f applied to every item, as one list. Give each node a Key (the item's ID, not its index) so that reordering, inserting and removing keeps their state; dev mode (see tela.App.Dev) warns about a list of two or more nodes without keys, and about duplicate keys, once per call site of Map.
+Map returns the nodes of f applied to every item, as one list. Give each node a Key (the item's ID, not its index) so that reordering, inserting and removing keeps their state; dev mode (see tela.App.Dev) warns about a list of two or more nodes without keys, and about duplicate keys, once per call site of Map. f may return a struct component; to key one, use [`MapKeyed`](#func-mapkeyed) or tela.WithKey.
 
 ```go
 Map(todos, func(t Todo) tela.Node {
@@ -1216,13 +1244,13 @@ fmt.Println(yaml)
 ### func MapKeyed
 
 ```go
-func MapKeyed[T any, K comparable](items []T, key func(T) K, render func(T) tela.Component) tela.Node
+func MapKeyed[T any, K comparable](items []T, key func(T) K, render func(T) tela.Node) tela.Node
 ```
 
 MapKeyed returns the components of render applied to every item, as one keyed list: each is keyed by key(item), so reordering, inserting and removing items keeps the state of the component of every item that stays. It replaces Map(items, func(t T) tela.Node { return tela.WithKey(tela.CP(...), t.ID) }): render returns a node or a struct component, which MapKeyed keys (tela.WithKey), and K is any comparable type, so a slice or a map as a key does not compile. Dev mode warns about duplicate keys, once per call site, as it does for Map.
 
 ```go
-MapKeyed(todos, func(t Todo) int { return t.ID }, func(t Todo) tela.Component {
+MapKeyed(todos, func(t Todo) int { return t.ID }, func(t Todo) tela.Node {
     return TodoRow{Todo: t}
 })
 ```
@@ -1727,6 +1755,28 @@ Overscan sets how many items a [`VirtualList`](#func-virtuallist) builds beyond 
 VirtualList(len(rows), estimate, render, Overscan(10))
 ```
 
+**Example**
+
+```go
+t := &exampleT{}
+defer t.close()
+// Three rows fit in the list; Overscan adds items beyond each side of
+// the visible ones (five by default), so a short scroll finds them
+// already built.
+for _, overscan := range []int{0, 2, 5} {
+    rows := VirtualList(1_000_000,
+        func(int) float32 { return 40 },
+        func(i int) tela.Node { return Div(Class("h-10"), Textf("Row %d", i)) },
+        Class("h-[120px]"), Overscan(overscan))
+    app := telatest.Mount(t, rows, telatest.Size(200, 120))
+    fmt.Println(overscan, app.Count(telatest.ByRole("listitem", "")))
+}
+// Output:
+// 0 3
+// 2 5
+// 5 8
+```
+
 ### func P
 
 ```go
@@ -1835,14 +1885,14 @@ fmt.Println(app.Count(telatest.ByRole("dialog", "")))
 ### func Range
 
 ```go
-func Range[R ~func(int) tela.Node | ~func(int) tela.Component](n int, render R) tela.Node
+func Range(n int, render func(i int) tela.Node) tela.Node
 ```
 
-Range returns render(0) to render(n-1) as one list keyed by index: n items with no data behind them, such as skeleton rows, a star rating or the cells of a fixed grid. The index is the key, so no missing-key warning is given (a static range does not reorder), and a node that render keys itself is keyed by its index instead. render returns a tela.Node or a tela.Component, so a struct component needs no Fragment. n is 0 or more: a negative n panics in dev mode and renders nothing otherwise.
+Range returns render(0) to render(n-1) as one list keyed by index: n items with no data behind them, such as skeleton rows, a star rating or the cells of a fixed grid. The index is the key, so no missing-key warning is given (a static range does not reorder), and a node that render keys itself is keyed by its index instead. render returns any tela.Node, a struct component included. n is 0 or more: a negative n panics in dev mode and renders nothing otherwise.
 
 ```go
 Range(5, func(i int) tela.Node { return Span(Textf("%d", i)) })
-Range(5, func(i int) tela.Component { return Star{Filled: i < rating} })
+Range(5, func(i int) tela.Node { return Star{Filled: i < rating} })
 ```
 
 For data that changes, use [`MapKeyed`](#func-mapkeyed) with the item's ID: an index as the key moves the state of a component to the wrong item when items are inserted or removed.
@@ -2187,12 +2237,12 @@ Value makes a text field controlled: it shows s, and after every event it shows 
 ### func VirtualList
 
 ```go
-func VirtualList[R ~func(int) tela.Node | ~func(int) tela.Component](count int, estimateSize func(i int) float32, renderItem R, props ...tela.Prop) tela.Node
+func VirtualList(count int, estimateSize func(i int) float32, renderItem func(i int) tela.Node, props ...tela.Prop) tela.Node
 ```
 
 VirtualList is a vertical scrolling list of count items that builds, lays out and paints only the items in view, plus a few more on each side (see [`Overscan`](#func-overscan)), so a list of 100,000 rows costs about as much as one screenful of them (TanStack Virtual's model). The node is the scrolling element itself: props style it like a Div (Class, Style, Ref, handlers, Key, Role and the Aria props), and it is overflow-y-auto unless a class sets another overflow. Give it a height (h-96, flex-1 in a column, h-screen): the items it builds are bounded by what the window shows, but only a list that scrolls by itself keeps its position stable and supports ScrollToIndex.
 
-estimateSize(i) estimates the height of item i in logical pixels, before it is built; renderItem(i) returns it, as a tela.Node or as a tela.Component (renderItem is a func(i int) tela.Node or a func(i int) tela.Component, so a struct component row needs no wrapper). Each item is measured once it is laid out, and the measurement replaces the estimate (per index; a new estimateSize function resets them), so items may have any height and the scrollbar, OnScroll's ScrollHeight and the aria tree reflect the whole list. When a measurement changes the size of an item above the top of the list's viewport, the scroll offset moves by the difference in the same frame: the content on screen does not jump.
+estimateSize(i) estimates the height of item i in logical pixels, before it is built; renderItem(i) returns it, any tela.Node (a struct component row needs no wrapper; a prop panics). Each item is measured once it is laid out, and the measurement replaces the estimate (per index; a new estimateSize function resets them), so items may have any height and the scrollbar, OnScroll's ScrollHeight and the aria tree reflect the whole list. When a measurement changes the size of an item above the top of the list's viewport, the scroll offset moves by the difference in the same frame: the content on screen does not jump.
 
 Items are keyed by their index unless ItemKey says otherwise: an item component's state follows its index, so give the list [`ItemKey`](#func-itemkey) when items are inserted, removed or reordered, and the state must follow the item. For rows of one height, [`ItemHeight`](#func-itemheight) sets it, skips measuring and makes estimateSize unnecessary (it may be nil). The list has the role "list" and its items "listitem", for the semantics tree and the aria snapshot; Role on the list replaces its role (the items are then not listitems), and an item's own role goes on the element renderItem returns. renderItem runs inside the list's build, so it must not call hooks; return a component (a struct component such as Row{Item: it}, or a node from tela.C or tela.CP) for items with state, so that a list rebuilt by its parent skips the items whose props did not change. Scrolling never rebuilds the items that stay in view: a scroll inside the built items only repaints, and a scroll past them builds the entering items and unmounts the leaving ones. The focused item stays mounted while it is scrolled away, so Tab goes on from it.
 
@@ -2205,7 +2255,7 @@ return Div(Class("flex h-screen flex-col"),
         Text("Go to 5000")),
     VirtualList(100_000,
         func(int) float32 { return 40 },
-        func(i int) tela.Component { return Row{Index: i} },
+        func(i int) tela.Node { return Row{Index: i} },
         Ref(list), Class("flex-1 rounded-lg border")),
 )
 ```

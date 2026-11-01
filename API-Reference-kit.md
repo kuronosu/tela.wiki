@@ -1796,12 +1796,12 @@ open := true
 // A controlled dialog shows the state it is given and reports what the
 // user asked for, here an Escape; the app decides whether it closes.
 app := telatest.MountFunc(t, func() tela.Node {
-    return h.Fragment(kit.Dialog{
+    return kit.Dialog{
         Open:         &open,
         OnOpenChange: func(next bool) { fmt.Println("asked to open:", next) },
         Title:        h.Text("Welcome"),
         Description:  h.Text("Controlled by the app's own state."),
-    })
+    }
 })
 app.Press("Escape")
 fmt.Println("still open:", app.Count(telatest.ByRole("dialog", "Welcome")) == 1)
@@ -3630,8 +3630,8 @@ defer t.close()
 style := kit.DefaultStyle()
 style.Button.Variants["glass"] = "bg-white/10 text-white backdrop-blur hover:bg-white/20"
 page := func() tela.Node {
-    return h.Fragment(kit.StyleProvider{Style: &style, Children: h.Div(h.Class("bg-slate-900 p-6"),
-        kit.Button{Variant: "glass", Children: h.Text("Glass")})})
+    return kit.StyleProvider{Style: &style, Children: h.Div(h.Class("bg-slate-900 p-6"),
+        kit.Button{Variant: "glass", Children: h.Text("Glass")})}
 }
 app := telatest.MountFunc(t, page)
 fmt.Println(app.Count(telatest.ByClass("backdrop-blur")))
@@ -3768,6 +3768,10 @@ Tab is one tab of a [`Tabs`](#type-tabs): its key, its label in the list and the
 type Table[T any] struct {
     // Rows are the data, in the order to show them when unsorted.
     Rows []T
+    // RowHeight, in logical pixels, makes the table virtual (see Long
+    // tables): every row is that tall, 37 with the default look (a line of
+    // text-sm, p-2 and the 1 px border). 0, the default, builds every row.
+    RowHeight float32
     // RowKey returns a comparable key that is unique among Rows (an ID);
     // nil keys rows by position.
     RowKey func(row T) any
@@ -3854,6 +3858,14 @@ The table is a CSS grid, one track per column from its Width. A column of Width 
 Rows are keyed by RowKey, so the state of the components in a row's cells follows the row when the order changes. Without RowKey a row's key is its position in the sorted rows.
 
 The look is the pinned shadcn commit's table, with the deviations in [`TableStyle`](#type-tablestyle). A table has no row selection or editing; Selected only styles the rows it names, with aria-selected.
+
+##### Long tables
+
+Every row is built, laid out and painted, however far it is from the visible ones, so a table of thousands of rows (or one rebuilt by a parent that animates) pays for all of them in each frame that is not a scroll. RowHeight makes the table virtual: only the rows in view, and a few more on each side, exist (h.VirtualList), at a cost that does not depend on the number of rows. The rows are all RowHeight tall, and the table needs a height of its own (Class: "h-96", "max-h-96" or "flex-1" in a column). Because a row is no longer a part of one grid, the columns must not depend on their content: give them px, fr or minmax() Widths (an "auto" column takes the same share as "1fr"), and there are no Sticky columns. The header stays above the rows, the table scrolls sideways when the columns are wider than it, a classic scrollbar (tela.App.ClassicScrollbars, the class scrollbar-classic) takes width from the rows but not from the header and the footer, which are outside the list that scrolls: they end where the rows end (the rows tell the table their width, and the header and footer take the difference as padding at their end, in either text direction, in the frame after the scrollbar appears or goes), so the columns line up with overlay and classic bars. The table has aria-rowcount and its rows aria-rowindex, since most of them are not in the tree. Sorting, Selected, RowProps, RowKey (state follows the row), the footer and Empty work as in a plain table.
+
+```go
+kit.Table[Order]{Rows: orders, RowHeight: 37, Class: "h-96", ...}
+```
 
 **Example**
 
@@ -4189,9 +4201,14 @@ TextareaStyle is the recipe of [`Textarea`](#type-textarea) (shadcn/ui's Textare
 
 ```go
 type TitleBar struct {
-    // Variant is the look: Default (the platform's), Windows, GNOME or
-    // MacOS, or one the active [Style] adds.
+    // Variant is the look: Default (the platform's), Windows, GNOME,
+    // MacOS or Plain, or one the active [Style] adds. Plain is the
+    // platform's arrangement with no background, border or outline of its
+    // own, and quiet window controls: for an app whose own surface shows.
     Variant Variant
+    // Look is the look whose arrangement Plain follows: Windows, GNOME or
+    // MacOS. Empty is the platform's. It is read only with Variant Plain.
+    Look Variant
     // Title is the window's name, truncated when there is no room.
     Title tela.Component
     // Leading is drawn at the start, before the title: a menu button, the
@@ -4241,6 +4258,8 @@ func Notes() tela.Node {
 
 The bar draws [`WindowControls`](#type-windowcontrols) at the side the platform keeps them (the end, in the reading direction, and the start on macOS; ControlsSide overrides it), so under h.Dir("rtl") the whole bar mirrors. Its look is the platform's by default (Windows, GNOME or MacOS: the title at the start on Windows, centered on the others; Variant picks another), it dims while the window is not focused, and loses its outline while the window is maximized or fullscreen.
 
+Variant Plain is the bar of an app with a design of its own: the platform's arrangement (heights, the title at the start or centered, the controls at the end or, as dots, at the start), and nothing else. It has no background, border or outline, so the surface under it shows (give the bar one with Class: "bg-sidebar"), and its window controls are ghost buttons in the app's theme colors. Look picks another platform's arrangement.
+
 To show the bar only where the window has no title bar of its own, read the window state and leave it out otherwise:
 
 ```go
@@ -4264,7 +4283,9 @@ type TitleBarStyle struct {
     // Root is what every look has: the width, no text selection.
     Root string
     // Variants are the looks of the bar: Windows, GNOME and MacOS. Their
-    // heights are 32, 47 and 40 px, the ones of the OS's own bars.
+    // heights are 32, 47 and 40 px, the ones of the OS's own bars. Plain
+    // is added to the platform's look, after it, and takes away its
+    // background and borders.
     Variants map[Variant]string
     // Windowed and Maximized are added to the bar while the window is
     // neither maximized nor fullscreen, and while it is: the outline a
@@ -5045,6 +5066,13 @@ const (
     // MacOS is Aqua's: the red, yellow and green dots at the start of the
     // bar, whose glyphs show when the pointer is over them.
     MacOS Variant = "macos"
+    // Plain is the platform's arrangement and glyphs drawn quietly (ADR-201):
+    // ghost buttons that follow the app's theme tokens, for an app with a
+    // design of its own. On a [TitleBar] it also draws no background, no
+    // border and no outline. The platform decides what Plain arranges
+    // (Look picks another), so the controls are at the end on Windows and
+    // GNOME and at the start, as dots, on macOS.
+    Plain Variant = "plain"
 )
 ```
 
@@ -5060,9 +5088,13 @@ TabsLine is the Variant of a [`Tabs`](#type-tabs) list that draws no background 
 
 ```go
 type WindowControls struct {
-    // Variant is the look: Default (the platform's), Windows, GNOME or
-    // MacOS, or one the active [Style] adds.
+    // Variant is the look: Default (the platform's), Windows, GNOME,
+    // MacOS or Plain, or one the active [Style] adds.
     Variant Variant
+    // Look is the look whose arrangement and glyphs Plain follows:
+    // Windows, GNOME or MacOS. Empty is the platform's. It is read only
+    // with Variant Plain.
+    Look Variant
     // HideMinimize and HideMaximize leave a button out, for a window that
     // cannot be minimized or maximized (a dialog, a fixed-size window).
     // Close is always there.
@@ -5098,6 +5130,8 @@ Each button is a real button with the window-control prop of h.WindowControl, so
 
 Without a window, as in tela snapshot, the buttons draw and do nothing.
 
+Variant Plain draws the same arrangement and glyphs as the platform's look in ghost buttons: the glyphs in the muted foreground, a hover in the accent color and a destructive hover on close (on macOS, small neutral dots that turn destructive on close). Look picks another arrangement.
+
 The glyphs, the names and the look are all slots and recipes: the icon and label fields replace one, and [`WindowControlsStyle`](#type-windowcontrolsstyle) restyles a look or adds one.
 
 #### func (WindowControls) Build
@@ -5114,7 +5148,10 @@ Build returns the group of buttons.
 type WindowControlsStyle struct {
     // Root is the group the buttons are in.
     Root string
-    // Variants are the looks of the group: Windows, GNOME and MacOS.
+    // Variants are the looks of the group: Windows, GNOME and MacOS, and
+    // the quiet ones of Plain under "plain-windows", "plain-gnome" and
+    // "plain-macos". Button, close, inactive and icon recipes follow the
+    // same keys (the icons use the platform's).
     Variants map[Variant]string
     // Button is what every button has: layout, transition and focus ring.
     Button string

@@ -13,12 +13,14 @@ scheme and your own recipes.
 import "github.com/kuronosu/tela/kit"
 ```
 
-![The kit gallery: the Button page](https://raw.githubusercontent.com/kuronosu/tela/main/docs/images/kit.png)
+![The kit gallery: the Introduction](https://raw.githubusercontent.com/kuronosu/tela/main/docs/images/kit.png)
 
 The whole kit is on show in
 [`examples/kit`](https://github.com/kuronosu/tela/tree/main/examples/kit), a
-gallery with a page per component, light and dark, in the default style and in a
-second one made of a few edits (see [Customization](#customization-in-three-levels)).
+gallery that opens on an Introduction and has a page per component, light and dark, in
+the default style and in a second one made of a few edits (see
+[Customization](#customization-in-three-levels)), and in English, Spanish and
+Arabic (the header's Language menu; Arabic lays the whole window out right to left).
 Run it with `go run ./examples/kit`, or render one page with
 `tela snapshot --preview Calendar ./examples/kit`.
 
@@ -79,8 +81,9 @@ A struct component compares its fields to skip a build, so one given a func
 (`OnClick`) or a slice builds on every parent build. That is cheap, and
 `tela.UseCallback` makes it skippable when it matters.
 
-One Go wrinkle: a function component returns `tela.Node`, and a kit component is
-not one, so wrap it: `return Fragment(kit.Button{...})`.
+A kit component is a `tela.Node`, like any struct component: a function or a
+`Build` returns it as it is, `return kit.Button{...}`, and `Fragment` is only for
+several siblings.
 
 ## Controlled and uncontrolled
 
@@ -172,7 +175,7 @@ var rounded = func() *kit.Style {
 }()
 
 func App() tela.Node {
-	return Fragment(kit.StyleProvider{Style: rounded, Children: Dashboard{}})
+	return kit.StyleProvider{Style: rounded, Children: Dashboard{}}
 }
 ```
 
@@ -380,7 +383,12 @@ with the title centered and round buttons; `kit.MacOS`: the three dots at the
 start), chosen by `runtime.GOOS`; `Variant` picks another, and the looks are
 recipes (`Style.TitleBar`, `Style.WindowControls`) you can edit or add to. The bar
 dims while the window is not focused and drops its outline while it is maximized
-or fullscreen; under `h.Dir("rtl")` it mirrors. It does not hide itself: to show
+or fullscreen; under `h.Dir("rtl")` it mirrors. `Variant: kit.Plain`
+is for an app with a design of its own: the platform's arrangement (`Look` picks
+another) with no background, border or outline, so the surface under the bar
+shows (give it one with `Class: "bg-sidebar"`), and ghost window controls that
+follow the theme tokens (muted glyphs, an accent hover, a destructive hover on
+close; small neutral dots on macOS). It does not hide itself: to show
 it only where the OS draws no title bar, wrap it in
 `If(tela.UseWindow().State().ClientSideDecorations, ...)`. `State` overrides the
 window's state, for previews and tests (`tela snapshot` has no window: the bar is
@@ -447,6 +455,15 @@ return Div(Dir(f.Dir().String()),
 	kit.Slider{AriaLabel: "Volume", Direction: "ltr"},   // always left to right
 )
 ```
+
+What kit defaults to English (the date pickers' placeholder and month buttons, a
+dialog's close button, the alert dialog's Cancel and Continue) is a field of the
+component (`Placeholder`, `PreviousLabel`, `NextLabel`, `CloseLabel`, `Cancel`,
+`Action`): fill it from your catalog. The gallery's **Internationalization** page
+shows catalogs, plurals and formats next to the date picker with its labels from the
+catalog (`tela dev --preview Internationalization ./examples/kit`), and the Language
+menu in its header turns every other page into Spanish or right-to-left Arabic; see
+[Internationalization](Internationalization).
 
 ## Testing a screen made of kit components
 
