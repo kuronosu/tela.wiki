@@ -53,7 +53,7 @@ CGO_ENABLED=0 go run ./cmd/tela snapshot -o counter.png ./examples/counter
 
 Exit codes: 0 on success, 1 on failure (the message says what and how to fix
 it), 2 on a usage error. `tela lint` exits 1 when it reports something, and 2 when
-a package cannot be loaded. `tela add` is planned, not available yet.
+a package cannot be loaded. `tela add` is deferred, not available.
 
 ## What a package must define
 
@@ -159,7 +159,7 @@ func main() { tela.Main(App) }
 |---|---|
 | `Width`, `Height` | The size of the window, unless `--size` is given (both must be set; otherwise 960x640) |
 | `RootClass`, `ColorScheme`, `Theme`, `ClassAliases` | Applied, as in the window; the app's `ColorScheme` overrides `--dark`, as it overrides the system in a window |
-| `ClassicScrollbars`, `InstantScroll`, `Dev` | Applied (`Dev` false silences the dev messages) |
+| `ClassicScrollbars`, `InstantScroll`, `NativeMenus`, `IgnoreTextScale`, `Dev` | Applied (`Dev` false silences the dev messages) |
 | `Root` | The screen when the package has no `Preview` or `Previews`; otherwise ignored |
 | `Title`, `AppID`, `DevState` | Ignored (`DevState` is for `tela dev`) |
 | `MinWidth`, `MinHeight`, `MaxWidth`, `MaxHeight`, `FixedSize`, `Frameless`, `AlwaysOnTop`, `Hidden`, `Icon`, `TitleBar`, `Backdrop`, `Placement`, `OnClose` | Ignored: they shape the OS window, not its content. The windows a `tela.Window` opens are not rendered (the main window only), and the `desktop` calls return an error (no running app) |
@@ -331,7 +331,7 @@ and inlining in the app's package, to build faster (panics keep their
 
 Keys, when standard input is a terminal: `r` reloads keeping state, `R`
 reloads with fresh state, `q` quits (as does closing the window or Ctrl+C).
-Linux (Wayland, X11) and Windows; macOS comes with its backend.
+Linux (Wayland, X11), Windows and macOS (Cocoa, macOS 13 or later).
 
 **Windows and desktop services under `tela dev`** (ADR-184): the window is the
 host's and the app runs in a child process, and everything about windows and
@@ -522,7 +522,7 @@ module that requires Tela.
 ## tela icons gen
 
 ```text
-tela icons gen -pkg <name> [-o outdir] [-r] [-prefix text] [-suffix text] [-skip-invalid] [-minify=false] [-source text] [-license name] [-license-file file] <dir>
+tela icons gen -pkg <name> [-o outdir] [-r] [-prefix text] [-suffix text] [-skip-invalid] [-minify=false] [-source text] [-license name] [-license-file file] [-deprecated file] <dir>
 ```
 
 Reads the `*.svg` files of `<dir>` and writes `outdir/icons_gen.go` with one
@@ -565,7 +565,7 @@ fading ones. The CLI does not draw overlays.
 | `TELA_DEV=1`, `TELA_DEV=0` | Turns dev mode on or off, whatever the build and `tela.App.Dev` say (by default it is on unless the binary is a release build: built with `-trimpath` or installed with `go install pkg@version`). Dev mode reports unknown classes, hook misuse and other mistakes with the fix |
 | `TELA_DEBUG=...` | Debug overlays (above) |
 | `TELA_UPDATE=1` | `go test` writes goldens instead of comparing them; review the diff |
-| `TELA_BACKEND=...` | Chooses the window backend: `wayland`, `x11` (Linux) or `win32` (Windows), or `headless`. By default Wayland is tried first, then X11 |
+| `TELA_BACKEND=...` | Chooses the window backend: `wayland`, `x11` (Linux), `win32` (Windows) or `cocoa` (macOS), or `headless`. On Linux, Wayland is tried first by default, then X11 |
 | `TELA_CHECK_DAMAGE=1` | In `telatest`, compares every frame with a full rendering (slow) |
 
 ## For agents

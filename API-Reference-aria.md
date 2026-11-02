@@ -165,9 +165,9 @@ A controlled control shows what the caller passes: a change that the caller does
 
 Interactions: [`UsePress`](#func-usepress) (mouse, touch, pen and keyboard as one press), [`UseHover`](#func-usehover) (mouse and pen) and [`UseFocusRing`](#func-usefocusring) (the focus, and whether to show it). Focus: [`UseFocusScope`](#func-usefocusscope) (contain, restore and auto-focus the focus, and a [`FocusManager`](#type-focusmanager) that moves it). Controls: [`UseButton`](#func-usebutton) (which can submit or reset its Form), [`UseToggleButton`](#func-usetogglebutton), [`UseCheckbox`](#func-usecheckbox) and [`UseSwitch`](#func-useswitch), which add the role, the aria state, the tab stop and the toggle state to a press. Choices and ranges: [`UseRadioGroup`](#func-useradiogroup) (one checked radio, which the arrow keys move and check), [`UseToggleGroup`](#func-usetogglegroup) (a segmented control or a toolbar of toggle buttons), [`UseSlider`](#func-useslider) (one or more thumbs on a track, dragged by repainting), [`UseProgressBar`](#func-useprogressbar) and [`UseMeter`](#func-usemeter). Dates: [`UseCalendar`](#func-usecalendar) and [`UseRangeCalendar`](#func-userangecalendar), with the [`Date`](#type-date) type. Colors: [`UseColorState`](#func-usecolorstate) (the color that a picker shares, as an [`HSB`](#type-hsb) that keeps the hue), [`UseColorArea`](#func-usecolorarea), [`UseColorSlider`](#func-usecolorslider) and [`UseColorField`](#func-usecolorfield), with the [`HSB`](#type-hsb) and [`HSL`](#type-hsl) types, [`ToHSB`](#func-tohsb), [`ToHSL`](#func-tohsl), [`ParseHexColor`](#func-parsehexcolor) and [`FormatHexColor`](#func-formathexcolor). Positioning: [`UseFloating`](#func-usefloating).
 
-Overlays: [`UseOverlay`](#func-useoverlay) (Escape and a press outside close the top overlay; a modal one makes the rest of the window inert), [`UseDialog`](#func-usedialog) (role, name and focus), [`UsePopover`](#func-usepopover) (a floating overlay next to its trigger), [`UseOverlayTrigger`](#func-useoverlaytrigger) (the open state and the trigger's props), [`UseMenuTrigger`](#func-usemenutrigger) (a trigger that opens with press, long press or keys) and [`UseTooltipTrigger`](#func-usetooltiptrigger) (hover and focus with React Aria's delays and warm-up).
+Overlays: [`UseOverlay`](#func-useoverlay) (Escape and a press outside close the top overlay; a modal one makes the rest of the window inert), [`UseDialog`](#func-usedialog) (role, name and focus), [`UsePopover`](#func-usepopover) (a floating overlay next to its trigger), [`UseOverlayTrigger`](#func-useoverlaytrigger) (the open state and the trigger's props), [`UseMenuTrigger`](#func-usemenutrigger) (a trigger that opens with press, long press or keys), [`UseContextMenuTrigger`](#func-usecontextmenutrigger) (an area that opens a menu at a right click, a long press or Shift+F10) and [`UseTooltipTrigger`](#func-usetooltiptrigger) (hover and focus with React Aria's delays and warm-up).
 
-Collections, keyed lists of items with a focused key and a selection: [`UseListBox`](#func-uselistbox), [`UseMenu`](#func-usemenu) (the menu of [`UseMenuTrigger`](#func-usemenutrigger)), [`UseTabs`](#func-usetabs), [`UseSelect`](#func-useselect) (a button that opens a list box) and [`UseCombobox`](#func-usecombobox) (a text field that filters one, with the [`Contains`](#func-contains) and [`StartsWith`](#func-startswith) filters), with the [`Selection`](#type-selection) type for what is selected.
+Collections, keyed lists of items with a focused key and a selection: [`UseListBox`](#func-uselistbox), [`UseMenu`](#func-usemenu) (the menu of [`UseMenuTrigger`](#func-usemenutrigger)), [`UseMenuBar`](#func-usemenubar) (a row of menus), [`UseTabs`](#func-usetabs), [`UseSelect`](#func-useselect) (a button that opens a list box) and [`UseCombobox`](#func-usecombobox) (a text field that filters one, with the [`Contains`](#func-contains) and [`StartsWith`](#func-startswith) filters), with the [`Selection`](#type-selection) type for what is selected.
 
 ### Overlays
 
@@ -1429,10 +1429,10 @@ page := func() tela.Node {
 app := telatest.MountFunc(t, page)
 field := telatest.ByRole("textbox", "Hex")
 app.Focus(field)
-app.Press("Control+a")
+app.Press("ControlOrMeta+a")
 app.Type("ff8800\n") // Enter commits; so does leaving the field
 app.ExpectText("color #ff8800")
-app.Press("Control+a")
+app.Press("ControlOrMeta+a")
 app.Type("oops\n") // not a color: reverted
 fmt.Println(app.AriaSnapshot())
 // Output:
@@ -2022,7 +2022,7 @@ func UseContextMenuTrigger(o ContextMenuTriggerOptions) ContextMenuTriggerResult
 
 UseContextMenuTrigger holds the open state of a context menu and returns the props of its area, which opens the menu at the pointer (the contextmenu event of the platform, Radix UI's ContextMenu):
 
-- a right click, at the pointer (the focus stays where it was, and the menu itself takes it),
+- a right click, or a Control+click under the Mac flavor, at the pointer (the focus stays where it was, and the menu itself takes it),
 - a touch or a pen that stays down for 500 ms, at the finger, with the first item focused (Radix's rule; a mouse button held down is not a long press here, so it clicks what it is on as usual),
 - Shift+F10 and the ContextMenu key, with the first item focused, at the top-left corner of the area.
 
@@ -3343,7 +3343,7 @@ page := func() tela.Node {
 }
 app := telatest.MountFunc(&exampleTB{}, page, telatest.Size(300, 200))
 app.Click(telatest.ByRole("option", "cherry"))
-app.Press("Control+a")
+app.Press("ControlOrMeta+a")
 app.ExpectText("3 selected")
 fmt.Println("3 selected")
 // Output: 3 selected

@@ -30,7 +30,7 @@ This page is generated from the doc comments of the package; the same text is on
   - [`type DataTransfer`](#type-datatransfer): [`ClearData`](#func-datatransfer-cleardata) · [`Files`](#func-datatransfer-files) · [`Get`](#func-datatransfer-get) · [`GetData`](#func-datatransfer-getdata) · [`HTML`](#func-datatransfer-html) · [`Has`](#func-datatransfer-has) · [`Image`](#func-datatransfer-image) · [`Set`](#func-datatransfer-set) · [`SetData`](#func-datatransfer-setdata) · [`SetDragImage`](#func-datatransfer-setdragimage) · [`SetFiles`](#func-datatransfer-setfiles) · [`SetHTML`](#func-datatransfer-sethtml) · [`SetImage`](#func-datatransfer-setimage) · [`SetText`](#func-datatransfer-settext) · [`Text`](#func-datatransfer-text) · [`Types`](#func-datatransfer-types)
   - [`type DevState`](#type-devstate)
   - [`type Dispatcher`](#type-dispatcher): [`UseReducer`](#func-usereducer) · [`Dispatch`](#func-dispatcher-dispatch)
-  - [`type DragEvent`](#type-dragevent): [`DefaultPrevented`](#func-dragevent-defaultprevented) · [`PreventDefault`](#func-dragevent-preventdefault) · [`StopPropagation`](#func-dragevent-stoppropagation)
+  - [`type DragEvent`](#type-dragevent): [`CmdOrCtrl`](#func-dragevent-cmdorctrl) · [`DefaultPrevented`](#func-dragevent-defaultprevented) · [`PreventDefault`](#func-dragevent-preventdefault) · [`StopPropagation`](#func-dragevent-stoppropagation)
   - [`type DropEffect`](#type-dropeffect)
   - [`type Easing`](#type-easing): [`CubicBezier`](#func-cubicbezier)
   - [`type ElementRef`](#type-elementref): [`UseElementRef`](#func-useelementref) · [`Blur`](#func-elementref-blur) · [`Bounds`](#func-elementref-bounds) · [`Click`](#func-elementref-click) · [`Focus`](#func-elementref-focus) · [`Focused`](#func-elementref-focused) · [`ScrollBy`](#func-elementref-scrollby) · [`ScrollIntoView`](#func-elementref-scrollintoview) · [`ScrollOffset`](#func-elementref-scrolloffset) · [`ScrollTo`](#func-elementref-scrollto) · [`ScrollToIndex`](#func-elementref-scrolltoindex) · [`Select`](#func-elementref-select) · [`SelectionRange`](#func-elementref-selectionrange) · [`SetSelectionRange`](#func-elementref-setselectionrange) · [`Value`](#func-elementref-value)
@@ -42,13 +42,13 @@ This page is generated from the doc comments of the package; the same text is on
   - [`type KeyCode`](#type-keycode)
   - [`type KeyLocation`](#type-keylocation): [`String`](#func-keylocation-string)
   - [`type KeyName`](#type-keyname)
-  - [`type KeyboardEvent`](#type-keyboardevent): [`DefaultPrevented`](#func-keyboardevent-defaultprevented) · [`PreventDefault`](#func-keyboardevent-preventdefault) · [`StopPropagation`](#func-keyboardevent-stoppropagation)
+  - [`type KeyboardEvent`](#type-keyboardevent): [`CmdOrCtrl`](#func-keyboardevent-cmdorctrl) · [`DefaultPrevented`](#func-keyboardevent-defaultprevented) · [`PreventDefault`](#func-keyboardevent-preventdefault) · [`StopPropagation`](#func-keyboardevent-stoppropagation)
   - [`type MouseButton`](#type-mousebutton): [`String`](#func-mousebutton-string)
   - [`type MouseButtons`](#type-mousebuttons): [`Has`](#func-mousebuttons-has)
-  - [`type MouseEvent`](#type-mouseevent): [`DefaultPrevented`](#func-mouseevent-defaultprevented) · [`PreventDefault`](#func-mouseevent-preventdefault) · [`StopPropagation`](#func-mouseevent-stoppropagation)
+  - [`type MouseEvent`](#type-mouseevent): [`CmdOrCtrl`](#func-mouseevent-cmdorctrl) · [`DefaultPrevented`](#func-mouseevent-defaultprevented) · [`PreventDefault`](#func-mouseevent-preventdefault) · [`StopPropagation`](#func-mouseevent-stoppropagation)
   - [`type Node`](#type-node): [`C`](#func-c) · [`CP`](#func-cp) · [`Memo`](#func-memo) · [`WithKey`](#func-withkey)
   - [`type Point`](#type-point)
-  - [`type PointerEvent`](#type-pointerevent): [`DefaultPrevented`](#func-pointerevent-defaultprevented) · [`PreventDefault`](#func-pointerevent-preventdefault) · [`StopPropagation`](#func-pointerevent-stoppropagation)
+  - [`type PointerEvent`](#type-pointerevent): [`CmdOrCtrl`](#func-pointerevent-cmdorctrl) · [`DefaultPrevented`](#func-pointerevent-defaultprevented) · [`PreventDefault`](#func-pointerevent-preventdefault) · [`StopPropagation`](#func-pointerevent-stoppropagation)
   - [`type PointerKind`](#type-pointerkind): [`String`](#func-pointerkind-string)
   - [`type Preview`](#type-preview): [`Build`](#func-preview-build)
   - [`type Previews`](#type-previews): [`Names`](#func-previews-names)
@@ -69,7 +69,7 @@ This page is generated from the doc comments of the package; the same text is on
   - [`type ThemeValues`](#type-themevalues): [`UseTheme`](#func-usetheme) · [`Color`](#func-themevalues-color) · [`FontMono`](#func-themevalues-fontmono) · [`FontSans`](#func-themevalues-fontsans) · [`Lookup`](#func-themevalues-lookup) · [`Radius`](#func-themevalues-radius) · [`Scheme`](#func-themevalues-scheme) · [`Tokens`](#func-themevalues-tokens)
   - [`type TitleBarColors`](#type-titlebarcolors)
   - [`type Value`](#type-value): [`UseBounds`](#func-usebounds) · [`UsePresenceTween`](#func-usepresencetween) · [`UseScroll`](#func-usescroll) · [`UseSize`](#func-usesize) · [`UseSpring`](#func-usespring) · [`UseTween`](#func-usetween) · [`UseValue`](#func-usevalue) · [`Get`](#func-value-get) · [`Latest`](#func-value-latest) · [`Set`](#func-value-set) · [`Update`](#func-value-update)
-  - [`type WheelEvent`](#type-wheelevent): [`DefaultPrevented`](#func-wheelevent-defaultprevented) · [`PreventDefault`](#func-wheelevent-preventdefault) · [`StopPropagation`](#func-wheelevent-stoppropagation)
+  - [`type WheelEvent`](#type-wheelevent): [`CmdOrCtrl`](#func-wheelevent-cmdorctrl) · [`DefaultPrevented`](#func-wheelevent-defaultprevented) · [`PreventDefault`](#func-wheelevent-preventdefault) · [`StopPropagation`](#func-wheelevent-stoppropagation)
   - [`type Window`](#type-window): [`Build`](#func-window-build)
   - [`type WindowControl`](#type-windowcontrol): [`String`](#func-windowcontrol-string)
   - [`type WindowHandle`](#type-windowhandle): [`UseWindow`](#func-usewindow) · [`Close`](#func-windowhandle-close) · [`Focus`](#func-windowhandle-focus) · [`Hide`](#func-windowhandle-hide) · [`IsZero`](#func-windowhandle-iszero) · [`Maximize`](#func-windowhandle-maximize) · [`Minimize`](#func-windowhandle-minimize) · [`Placement`](#func-windowhandle-placement) · [`SetFullscreen`](#func-windowhandle-setfullscreen) · [`Show`](#func-windowhandle-show) · [`State`](#func-windowhandle-state) · [`ToggleMaximize`](#func-windowhandle-togglemaximize) · [`Unmaximize`](#func-windowhandle-unmaximize)
@@ -183,7 +183,7 @@ Hooks keep state and run code across builds, with React's names and semantics:
 
 ### Scrolling
 
-An element with overflow-auto or overflow-scroll (per axis: overflow-x-\*, overflow-y-\*) scrolls with the wheel, the touchpad (with a kinetic fling when the fingers lift), touch, the keyboard (arrows, Page Up/Down, Home/End, Space) and its scrollbars; overflow-hidden scrolls only from code. The window itself scrolls like a browser page when the content is taller or wider than it ([`App`](#type-app).RootClass "overflow-hidden" turns that off); h-screen and h-full on the outer element still mean the window's height. Wheel scrolling chains to the scrolling ancestors at an edge unless overscroll-contain stops it. Scrollbars are thin overlay bars that appear while scrolling; [`App`](#type-app).ClassicScrollbars (or the class scrollbar-classic) draws always-visible classic bars that take space. User scrolling animates; [`App`](#type-app).InstantScroll (or scroll-instant on an element) turns animation and flings off, scroll-smooth turns them back on, and the system's reduced-motion setting always does. Code scrolls with [`ElementRef`](#type-elementref)'s ScrollTo, ScrollBy and ScrollIntoView (animated with scroll-smooth, like CSS), and h.OnScroll and h.OnWheel observe it:
+An element with overflow-auto or overflow-scroll (per axis: overflow-x-\*, overflow-y-\*) scrolls with the wheel, the touchpad (with a kinetic fling when the fingers lift, except on X11), touch, the keyboard (arrows, Page Up/Down, Home/End, Space) and its scrollbars; overflow-hidden scrolls only from code. The window itself scrolls like a browser page when the content is taller or wider than it ([`App`](#type-app).RootClass "overflow-hidden" turns that off); h-screen and h-full on the outer element still mean the window's height. Wheel scrolling chains to the scrolling ancestors at an edge unless overscroll-contain stops it. Scrollbars are thin overlay bars that appear while scrolling; [`App`](#type-app).ClassicScrollbars (or the class scrollbar-classic) draws always-visible classic bars that take space. User scrolling animates; [`App`](#type-app).InstantScroll (or scroll-instant on an element) turns animation and flings off, scroll-smooth turns them back on, and the system's reduced-motion setting always does. Code scrolls with [`ElementRef`](#type-elementref)'s ScrollTo, ScrollBy and ScrollIntoView (animated with scroll-smooth, like CSS), and h.OnScroll and h.OnWheel observe it:
 
 ```go
 list := tela.UseElementRef()
@@ -596,7 +596,7 @@ Quit quits the app: Run returns (and Main with it) after unmounting every window
 func Run(app App) error
 ```
 
-Run opens a window, shows app.Root and runs the event loop until the app quits: the main window is closed (unless App.OnClose says otherwise) or [`Quit`](#func-quit) is called. The windows unmount before Run returns, running the cleanups of their effects. It must be called from the main goroutine, normally from main. The window is drawn by Tela's own renderer on the native backend: Wayland or X11 on Linux, Win32 and Cocoa elsewhere; [`Window`](#type-window) components open more windows.
+Run opens a window, shows app.Root and runs the event loop until the app quits: the main window is closed (unless App.OnClose says otherwise) or [`Quit`](#func-quit) is called. The windows unmount before Run returns, running the cleanups of their effects. It must be called from the main goroutine, normally from main. The window is drawn by Tela's own renderer on the native backend: Wayland or X11 on Linux, Win32 on Windows and Cocoa on macOS 13 or later; [`Window`](#type-window) components open more windows.
 
 Run returns an error when the platform cannot open a window (for example, no display is available). It panics when app.Root is nil. [`Main`](#func-main) runs it and handles the error.
 
@@ -1568,8 +1568,8 @@ type App struct {
     // [Window] follows it; a menu's own Native setting (kit.NativeOn,
     // kit.NativeOff) wins over it, so a menu can stay drawn while the
     // others are native. Windows has native menus now (context menus, and
-    // menu bars on windows with a title bar of the OS), macOS will in
-    // phase 14; Linux never does, and a frameless Windows window has no
+    // menu bars on windows with a title bar of the OS), macOS will with
+    // its desktop integration; Linux never does, and a frameless Windows window has no
     // menu bar: there the menus are drawn as if this were false.
     //
     // What a native menu cannot show (icons, descriptions, custom content,
@@ -1667,7 +1667,7 @@ tela.App{
 }
 ```
 
-The material follows the dark or light title bar, which follows the app's color scheme. A \[Frameless\] window with a client-area backdrop extends the window frame over its content (DwmExtendFrameIntoClientArea), which Windows 11 may answer by no longer showing the snap layouts flyout over the app's maximize button; keep a frameless window without a backdrop if that matters.
+The material follows the dark or light title bar, which follows the app's color scheme. A frameless window with a client-area backdrop extends the window frame over its content (DwmExtendFrameIntoClientArea), which Windows 11 may answer by no longer showing the snap layouts flyout over the app's maximize button; keep a frameless window without a backdrop if that matters.
 
 Windows 10, Linux and headless ignore Backdrop, and so does Windows 11 before 22H2: the window stays as without it, so an app that leaves its root transparent should still give it a background color for them (a dark: class pair, or a background only where the backdrop is missing). Changing the field of an open [`Window`](#type-window) updates the window.
 
@@ -2554,6 +2554,14 @@ type DragEvent struct {
     // contains filtered or unexported fields
 }
 ```
+
+#### func (DragEvent) CmdOrCtrl
+
+```go
+func (e DragEvent) CmdOrCtrl() bool
+```
+
+CmdOrCtrl reports whether the primary modifier of shortcuts is held (see MouseEvent.CmdOrCtrl).
 
 #### func (DragEvent) DefaultPrevented
 
@@ -3547,7 +3555,7 @@ Named keys: the values of KeyboardEvent.Key that are not characters (W3C UI Even
 type KeyboardEvent = core.KeyboardEvent
 ```
 
-KeyboardEvent is passed to h.OnKeyDown and h.OnKeyUp: the logical Key, the physical Code, its Location, Repeat for a keydown generated while the key is held, and the modifiers held after the event (Shift, Ctrl, Alt, Meta; Meta is the Windows, Command or Super key). StopPropagation stops the bubbling; PreventDefault cancels the key's default action (Tab's focus move, the click of Enter or Space on a button, the text a key types into a text field). Typed text reaches text fields (h.Input, h.Textarea), which report it with h.OnChange.
+KeyboardEvent is passed to h.OnKeyDown and h.OnKeyUp: the logical Key, the physical Code, its Location, Repeat for a keydown generated while the key is held, and the modifiers held after the event (Shift, Ctrl, Alt, Meta; Meta is the Windows, Command or Super key). CmdOrCtrl reports the platform's shortcut modifier: Command (Meta) on a Mac, Ctrl elsewhere (ADR-221); MouseEvent, PointerEvent, WheelEvent and DragEvent have it too. StopPropagation stops the bubbling; PreventDefault cancels the key's default action (Tab's focus move, the click of Enter or Space on a button, the text a key types into a text field). Typed text reaches text fields (h.Input, h.Textarea), which report it with h.OnChange.
 
 ```go
 OnKeyDown(func(e tela.KeyboardEvent) {
@@ -3555,7 +3563,7 @@ OnKeyDown(func(e tela.KeyboardEvent) {
     case e.Key == tela.KeyArrowDown:
         e.PreventDefault()
         setIndex.Update(func(i int) int { return min(i+1, n-1) })
-    case e.Ctrl && e.Key == "a":
+    case e.CmdOrCtrl() && e.Key == "a": // Cmd+A on a Mac, Ctrl+A elsewhere
         selectAll()
     }
 })
@@ -3585,6 +3593,14 @@ type KeyboardEvent struct {
     // contains filtered or unexported fields
 }
 ```
+
+#### func (KeyboardEvent) CmdOrCtrl
+
+```go
+func (e KeyboardEvent) CmdOrCtrl() bool
+```
+
+CmdOrCtrl reports whether the primary modifier of shortcuts is held: Meta (Command) under the Mac flavor, Ctrl under the others, so e.CmdOrCtrl() \&\& e.Key == "s" is Command+S on a Mac and Ctrl+S elsewhere. The flavor is the one of the app that dispatched the event: the OS's, or another platform's in a test (telatest.PlatformKeys; Config.Flavor in this package); an event built by hand follows the OS. It tests only that modifier, like React Aria's isCtrlKeyPressed and Playwright's ControlOrMeta, and is named after Electron's CmdOrCtrl accelerator modifier (ADR-221).
 
 #### func (KeyboardEvent) DefaultPrevented
 
@@ -3709,6 +3725,14 @@ type MouseEvent struct {
     // contains filtered or unexported fields
 }
 ```
+
+#### func (MouseEvent) CmdOrCtrl
+
+```go
+func (e MouseEvent) CmdOrCtrl() bool
+```
+
+CmdOrCtrl reports whether the primary modifier of shortcuts is held: Meta (Command) under the Mac flavor, Ctrl under the others. The flavor is the one of the app that dispatched the event: the OS's, or another platform's in a test (telatest.PlatformKeys; Config.Flavor in this package); an event built by hand follows the OS. It tests only that modifier, like React Aria's isCtrlKeyPressed and Playwright's ControlOrMeta, and is named after Electron's CmdOrCtrl accelerator modifier (ADR-221).
 
 #### func (MouseEvent) DefaultPrevented
 
@@ -3957,6 +3981,14 @@ type PointerEvent struct {
     // contains filtered or unexported fields
 }
 ```
+
+#### func (PointerEvent) CmdOrCtrl
+
+```go
+func (e PointerEvent) CmdOrCtrl() bool
+```
+
+CmdOrCtrl reports whether the primary modifier of shortcuts is held (see MouseEvent.CmdOrCtrl).
 
 #### func (PointerEvent) DefaultPrevented
 
@@ -5075,7 +5107,7 @@ theme.Radius = 10 // shadcn/ui's 0.625rem
 tela.Main(tela.App{Title: "Notes", Root: Notes(), Theme: &theme, RootClass: "bg-background text-foreground"})
 ```
 
-A token missing from Colors keeps its value in DefaultTheme, so the shadcn/ui tokens always resolve. A token name is lowercase letters, digits and dashes, and cannot be a palette color ("red-500", "white") or transparent, current or inherit; [`Run`](#func-run) panics otherwise. Tokens cannot be used inside arbitrary values (bg-\[linear-gradient(...)\]): use the utilities (from-primary, shadow-primary).
+A token missing from Colors keeps its value in DefaultTheme, so the shadcn/ui tokens always resolve. A token name is lowercase letters, digits and dashes, and cannot be a palette color ("red-500", "white") or transparent, current or inherit; [`Run`](#func-run) panics otherwise. A token cannot be written bare inside an arbitrary value (bg-\[linear-gradient(...)\]): write var(--color-primary) there (ADR-202), or use the utilities (from-primary, shadow-primary).
 
 #### func DefaultTheme
 
@@ -5589,6 +5621,14 @@ type WheelEvent struct {
     // contains filtered or unexported fields
 }
 ```
+
+#### func (WheelEvent) CmdOrCtrl
+
+```go
+func (e WheelEvent) CmdOrCtrl() bool
+```
+
+CmdOrCtrl reports whether the primary modifier of shortcuts is held (see MouseEvent.CmdOrCtrl).
 
 #### func (WheelEvent) DefaultPrevented
 
